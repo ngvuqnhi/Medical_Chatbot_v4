@@ -1,0 +1,8 @@
+# configs/paths_config.yaml
+data:
+  raw: "data/raw/Final_Augmented_dataset_Diseases_and_Symptoms.csv"
+  processed: "data/processed/encoded_data.csv"
+  
+models:
+  decision_tree: "models/decision_tree_model.pkl"
+  label_encoder: "data/processed/label_encoder.pkl"
