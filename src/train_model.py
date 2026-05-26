@@ -5,22 +5,27 @@ from sklearn.metrics import accuracy_score, classification_report
 from config_loader import PATHS
 import os
 import joblib
+from imblearn.over_sampling import SMOTE
 
 def decision_tree_training():
 
-    df = pd.read_csv(PATHS["data"]["processed"])
+    df = pd.read_csv(PATHS["data"]["processed"]["encoded_data"])
 
 
     X = df.drop(columns=["diseases","diseases_encoded"])
     y = df["diseases_encoded"]
 
-    X_train, X_test, y_train, y_test = train_test_split(X, y, train_size=0.8, test_size=0.2, random_state=0)
+    X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.2, random_state=42)
+    
+    # Áp dụng SMOTE
+    smote = SMOTE(random_state=42)
+    X_resampled, y_resampled = smote.fit_resample(X_train, y_train)
+    
+    pred_symptom_model = DecisionTreeClassifier(random_state=42)
+    pred_symptom_model.fit(X_resampled, y_resampled)  # Huấn luyện mô hình với dữ liệu SMOTE
 
-    pred_symptom_model = DecisionTreeClassifier(class_weight="balanced", random_state=1)
-    
-    pred_symptom_model.fit(X=X_train, y=y_train)
-    
     y_pred = pred_symptom_model.predict(X_test)
+
     print("\nKiem tra")
     print("Accuracy:", accuracy_score(y_test, y_pred))
     print("\nClassification Report:")
@@ -34,8 +39,6 @@ def decision_tree_training():
     os.makedirs(os.path.dirname(model_path), exist_ok=True)
     joblib.dump(pred_symptom_model, model_path)
 
-    
-    
 
 if __name__ == "__main__":
     decision_tree_training()

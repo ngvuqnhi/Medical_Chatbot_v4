@@ -1,8 +1,23 @@
 # configs/paths_config.yaml
 data:
   raw: "data/raw/Final_Augmented_dataset_Diseases_and_Symptoms.csv"
-  processed: "data/processed/encoded_data.csv"
+  processed: 
+    encoded_data: "data/processed/encoded_data.csv"
+    label_encoder: "data/processed/label_encoder.pkl"
+    disease_labels: "data/processed/disease_labels.csv"
+    symptoms_labels: "data/processed/symptoms_labels.csv"
   
 models:
   decision_tree: "models/decision_tree_model.pkl"
-  label_encoder: "data/processed/label_encoder.pkl"
+  random_forest: "models/random_forest_model.pkl"
+  symptoms_desc_embeddings: "models/symptoms_desc_embeddings.pkl"
+  old_symptoms_desc_embeddings: "models/old_symptoms_desc_embeddings.pkl"
+  intent_desc_embeddings: "models/intent_desc_embeddings.pkl"
+  disease_embeddings: "models/disease_embeddings.pkl"
+gui:
+  templates: "gui/templates" # Folder templates để mở index.html
+  static: gui/static
+
+dict:
+  response: "data/data_dict/response.json"
+  info: "data/data_dict/diseases_info.json"

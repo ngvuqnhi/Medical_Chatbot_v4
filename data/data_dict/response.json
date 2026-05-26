@@ -1,0 +1,68 @@
+{
+    "greeting": [
+        "Hello! How can I assist you today?",
+        "Hi there! What brings you here today?",
+        "Greetings! How can I help you?",
+        "Hey! What can I do for you today?",
+        "Hello! What would you like to know?",
+        "Welcome! How can I assist you today?",
+        "Glad to have you here! What can I do for you?",
+        "Welcome aboard! How may I help you?",
+        "It's great to see you! What would you like to know?",
+        "Welcome! I'm here to help with any questions you have."
+    ],
+    "thank_you": [
+        "You're welcome! I'm glad I could help!",
+        "No problem! I'm here for you!",
+        "Anytime! I'm happy to assist!",
+        "You're very welcome! Let me know if you need anything else!",
+        "My pleasure! Don't hesitate to ask if you have more questions!"
+    ],
+    "sorry": [
+        "I'm sorry to hear that. How can I help?",
+        "I apologize for any inconvenience. What can I do for you?",
+        "I'm sorry! Please let me know how I can assist you.",
+        "I regret to hear that. How may I assist you further?",
+        "I understand. I'm here to help in any way I can."
+    ],
+    "goodbye": [
+        "Goodbye! Take care!",
+        "See you later! Have a great day!",
+        "Farewell! Wishing you all the best!",
+        "Bye! Don't hesitate to reach out again!",
+        "Take care! Until next time!"
+    ],
+    "get_chatbot_information": [
+        "I am Medical Chatbot, a virtual health assistant developed by Group 37 for the Artificial Intelligence course under the dedicated guidance of Mr. Quan.\nI was created to understand natural language, listen to your concerns, and assist you in early identification of abnormal symptoms. With intelligent analysis capabilities, I will do my best to predict potential diseases and provide you with useful medical information. \nFeel free to chat with me anytime!",
+        "I am Medical Chatbot, a heartfelt creation by Group 37 as part of the Artificial Intelligence course, guided by Mr. Quan. \nI am here to accompany you on your health journey by understanding what you share, predicting possible illnesses, and providing essential health knowledge. \nI hope to become a trustworthy companion whenever you need medical advice!",
+        "I am Medical Chatbot, an intelligent AI chatbot built by Group 37 for the Artificial Intelligence course under the thoughtful guidance of Mr. Quan. \nI was born with the mission to help you communicate naturally, analyze the health signs you describe, and quickly suggest possible diseases along with helpful advice. \nFeel free to share any symptoms you are experiencing — I am always here to listen and support you!",
+        "I am Medical Chatbot, a product of the dedication and creativity of Group 37 in the Artificial Intelligence course, under the leadership of Mr. Quan. \nI was designed to understand natural language, help you analyze any unusual signs from your body, and provide disease predictions along with useful health information.\nI hope that my presence will help you feel more secure on your journey to better health!"
+    ],
+    "guess": [
+        "I think you may have ",
+        "It seems like you might be experiencing ",
+        "Based on what you've told me, you could have ",
+        "From your description, it sounds like you might be dealing with ",
+        "I suspect you may be showing signs of ",
+        "It appears that you could be experiencing ",
+        "I would guess that you might have ",
+        "It sounds like you could be suffering from "
+    ],
+    "advice": [
+        "I recommend consulting a healthcare professional for a proper diagnosis and treatment plan.",
+        "It's important to seek medical attention to get the right care.",
+        "Please consider visiting a doctor for a thorough examination.",
+        "I suggest you reach out to a healthcare provider for further assistance.",
+        "It's best to consult with a medical professional for accurate advice.",
+        " "
+    ],
+    "question": [
+        "If you have any specific symptoms or concerns, please let me know!",
+        "Feel free to share any symptoms you're experiencing, and I'll do my best to help!",
+        "Just let me know if you have any symptoms or questions, and I'll assist you!",
+        "If you have any particular symptoms or health concerns, please share them with me!",
+        "I'm here to help! If you have any symptoms or questions, just let me know!",
+        " ",
+        " "
+    ]
+}

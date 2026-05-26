@@ -1,0 +1,1007 @@
+{
+    "panic disorder": {
+        "description": "A psychiatric condition characterized by recurrent, unexpected panic attacks—sudden periods of intense fear or discomfort accompanied by palpitations, shortness of breath, and feelings of losing control.",
+        "causes": "Genetic predisposition; imbalance of neurotransmitters such as serotonin and norepinephrine; chronic stress; history of traumatic events.",
+        "treatment": "Cognitive Behavioral Therapy (CBT); selective serotonin reuptake inhibitors (SSRIs) or benzodiazepines; breathing and relaxation techniques."
+    },
+    "vaginitis": {
+        "description": "Inflammation of the vaginal lining, causing itching, burning, unusual discharge, or unpleasant odor.",
+        "causes": "Bacterial overgrowth (e.g., Gardnerella vaginalis); yeast infection (Candida species); protozoan infection (Trichomonas vaginalis); pH disturbances due to antibiotics or hormonal changes.",
+        "treatment": "Topical or oral antifungals for yeast; metronidazole or clindamycin for bacterial vaginosis; antiprotozoals for Trichomonas; maintain proper hygiene and avoid douching."
+    },
+    "transient ischemic attack": {
+        "description": "A brief episode of neurological dysfunction caused by temporary cerebral ischemia, presenting with sudden weakness, speech difficulty, or visual disturbance lasting less than one hour.",
+        "causes": "Small blood clots blocking cerebral arteries; atherosclerosis; cardiac arrhythmias such as atrial fibrillation.",
+        "treatment": "Antiplatelet agents (aspirin, clopidogrel); control of hypertension, hyperlipidemia, and diabetes; carotid endarterectomy or stenting if indicated."
+    },
+    "pyelonephritis": {
+        "description": "Acute infection of the renal pelvis and kidney parenchyma, manifesting with high fever, flank pain, chills, dysuria, and cloudy or foul-smelling urine.",
+        "causes": "Ascending bacterial infection, most often Escherichia coli from the lower urinary tract; predisposed by urinary tract obstruction or stones.",
+        "treatment": "Intravenous or oral antibiotics (e.g., ceftriaxone, fluoroquinolones); hydration; management of underlying obstruction or calculi if present."
+    },
+    "chronic pain disorder": {
+        "description": "Persistent pain lasting beyond normal tissue healing time (usually over 3–6 months), significantly impacting daily functioning and quality of life.",
+        "causes": "Past injury or inflammation (e.g., arthritis); neuropathic mechanisms; psychological factors such as stress or depression; dysregulation of pain pathways.",
+        "treatment": "Nonsteroidal anti-inflammatory drugs (NSAIDs); opioids for severe cases; antidepressants (tricyclics) or anticonvulsants (gabapentin); physical therapy; psychological interventions."
+    },
+    "problems during pregnancy": {
+        "description": "Complications arising during gestation, including bleeding, abdominal pain, preeclampsia, and gestational diabetes, which may threaten maternal or fetal health.",
+        "causes": "Premature rupture of membranes; placenta previa or abruption; hypertensive disorders; insulin resistance in pregnancy.",
+        "treatment": "Close prenatal monitoring; dietary and activity modifications; antihypertensive medications; insulin therapy if needed; surgical intervention (e.g., cesarean delivery) when indicated."
+    },
+    "fibromyalgia": {
+        "description": "A chronic syndrome marked by widespread musculoskeletal pain, fatigue, sleep disturbances, and cognitive difficulties.",
+        "causes": "Central sensitization with neurotransmitter imbalances (serotonin, norepinephrine); genetic susceptibility; psychological stressors.",
+        "treatment": "SNRIs (duloxetine, milnacipran); anticonvulsants (pregabalin); low-impact exercise (yoga, swimming); cognitive behavioral therapy; stress management."
+    },
+    "acute pancreatitis": {
+        "description": "Sudden inflammation of the pancreas presenting with severe epigastric pain radiating to the back, nausea, and vomiting; may lead to systemic complications.",
+        "causes": "Gallstones; excessive alcohol intake; hypertriglyceridemia; certain medications; abdominal trauma; autoimmune causes.",
+        "treatment": "Nil per os (NPO); aggressive IV fluid resuscitation; analgesics (often opioids); treat underlying cause (e.g., cholecystectomy for gallstones); monitor for complications."
+    },
+    "asthma": {
+        "description": "A chronic inflammatory airway disease characterized by reversible bronchoconstriction, wheezing, dyspnea, and cough.",
+        "causes": "Genetic predisposition; environmental allergens (pollen, dust mites); air pollutants; respiratory infections; exercise or stress triggers.",
+        "treatment": "Short-acting beta-agonists (albuterol) for relief; inhaled corticosteroids for control; leukotriene modifiers; avoidance of triggers; regular monitoring of lung function."
+    },
+    "infectious gastroenteritis": {
+        "description": "Infection of the gastrointestinal tract causing diarrhea, vomiting, abdominal cramps, and sometimes fever and dehydration.",
+        "causes": "Viruses (rotavirus, norovirus); bacteria (Salmonella, E. coli); parasites (Giardia lamblia); transmitted via contaminated food or water.",
+        "treatment": "Oral rehydration solutions; antimotility agents if appropriate; antibiotics or antiparasitics when a bacterial or parasitic etiology is confirmed; nutritional support."
+    },
+    "acute sinusitis": {
+        "description": "Acute inflammation of the paranasal sinuses, typically presenting with facial pain or pressure, nasal congestion, purulent nasal discharge, and reduced sense of smell.",
+        "causes": "Most often viral upper respiratory infections; secondary bacterial infection (e.g., Streptococcus pneumoniae, Haemophilus influenzae) in some cases; allergies or anatomical obstruction may predispose.",
+        "treatment": "Supportive care with saline nasal irrigation, intranasal decongestants, analgesics; antibiotics (e.g., amoxicillin–clavulanate) reserved for suspected bacterial cases; intranasal corticosteroids if significant inflammation persists."
+    },
+    "chalazion": {
+        "description": "A chronic, painless granulomatous inflammation of a meibomian (oil) gland in the eyelid, presenting as a localized eyelid swelling or nodule.",
+        "causes": "Obstruction of the meibomian gland duct leading to lipid retention and subsequent granulomatous reaction; may follow blepharitis or prior stye.",
+        "treatment": "Warm compresses applied several times daily; gentle eyelid massage; if persistent, intralesional corticosteroid injection or surgical incision and curettage."
+    },
+    "vaginal yeast infection": {
+        "description": "Overgrowth of Candida species in the vaginal mucosa, causing itching, burning, thick white (“cottage cheese”) discharge, and erythema.",
+        "causes": "Antibiotic use disrupting normal flora; hormonal changes (e.g., pregnancy, oral contraceptives); diabetes mellitus; immunosuppression.",
+        "treatment": "Topical azole antifungals (e.g., clotrimazole, miconazole) for 3–7 days or single-dose oral fluconazole; maintain proper genital hygiene; avoid irritants."
+    },
+    "ingrown toe nail": {
+        "description": "Penetration of the toenail edge into the adjacent nail fold, leading to pain, erythema, swelling, and possible secondary infection.",
+        "causes": "Improper nail trimming (rounding corners); tight-fitting footwear; toe trauma; genetic nail shape.",
+        "treatment": "Warm foot soaks; proper nail trimming straight across; placement of a small cotton wick under the nail edge; topical antibiotics if infected; partial nail avulsion if refractory."
+    },
+    "corneal disorder": {
+        "description": "Any condition affecting the structure or clarity of the cornea, leading to visual impairment, pain, photophobia, or tearing.",
+        "causes": "Infectious (bacterial, viral, fungal, protozoal), degenerative (keratoconus, dystrophies), traumatic (abrasions, lacerations), or inflammatory (ulcers, keratitis).",
+        "treatment": "Depends on etiology: topical antimicrobials for infection, lubricating drops for dry or degenerative conditions, collagen cross-linking for keratoconus, surgical intervention (e.g., corneal transplant) in advanced cases."
+    },
+    "stroke": {
+        "description": "Sudden onset of focal neurological deficit due to interruption of cerebral blood flow, resulting in brain tissue ischemia or hemorrhage.",
+        "causes": "Ischemic: thrombotic or embolic arterial occlusion (e.g., atherosclerosis, atrial fibrillation); Hemorrhagic: intracerebral bleeding from hypertension, aneurysm rupture.",
+        "treatment": "Ischemic: rapid reperfusion with IV thrombolytics (tPA) or mechanical thrombectomy; antiplatelet or anticoagulant therapy; risk factor control. Hemorrhagic: blood pressure management, neurosurgical intervention if indicated; supportive care and rehabilitation."
+    },
+    "hyperkalemia": {
+        "description": "Elevated serum potassium concentration, often above 5.0 mEq/L, which can cause muscle weakness, cardiac arrhythmias, or arrest.",
+        "causes": "Renal failure; medications (ACE inhibitors, potassium-sparing diuretics); metabolic acidosis; tissue breakdown (rhabdomyolysis, hemolysis).",
+        "treatment": "Stabilize myocardium with IV calcium gluconate; shift potassium intracellularly with insulin plus glucose and/or β2-agonists; remove excess potassium via diuretics, ion-exchange resins, or dialysis."
+    },
+    "cornea infection": {
+        "description": "Infection of the corneal epithelium and stroma (keratitis), presenting with pain, redness, photophobia, tearing, and possible visual loss.",
+        "causes": "Bacterial (Pseudomonas, Staphylococcus), viral (herpes simplex), fungal (Fusarium, Candida), Acanthamoeba (in contact‐lens wearers).",
+        "treatment": "Prompt initiation of topical antimicrobial therapy specific to organism (e.g., fortified antibiotic drops, antiviral eye drops, antifungal agents); cycloplegics for pain; avoid corticosteroids until infection controlled."
+    },
+    "chronic sinusitis": {
+        "description": "Inflammation of the paranasal sinuses persisting for 12 weeks or longer, often with nasal obstruction, facial pressure, and discolored rhinorrhea.",
+        "causes": "Allergic rhinitis; persistent infection; nasal polyps; anatomical variations (e.g., deviated septum) causing poor drainage.",
+        "treatment": "Intranasal corticosteroids; saline irrigation; short courses of antibiotics for acute exacerbations; surgical sinus drainage (functional endoscopic sinus surgery) if medical management fails."
+    },
+    "conductive hearing loss": {
+        "description": "Hearing impairment caused by reduced transmission of sound through the external or middle ear, leading to decreased sound intensity reaching the inner ear.",
+        "causes": "Cerumen impaction; otitis media with effusion; tympanic membrane perforation; otosclerosis; ossicular chain disruption.",
+        "treatment": "Address underlying cause: cerumen removal; treat middle ear infections; surgical repair of tympanic membrane or ossicular chain (e.g., tympanoplasty, stapedectomy); hearing aids if persistent."
+    },
+    "marijuana abuse": {
+        "description": "A pattern of problematic cannabis use leading to clinically significant impairment or distress, characterized by inability to control use despite negative consequences.",
+        "causes": "Genetic vulnerability; psychosocial factors such as peer influence and stress; availability and social acceptance of cannabis; underlying mental health conditions.",
+        "treatment": "Motivational enhancement therapy; cognitive behavioral therapy (CBT); contingency management; support groups; in some cases, medications for comorbid conditions."
+    },
+    "bursitis": {
+        "description": "Inflammation of a bursa (fluid-filled sac) that cushions bones, tendons, and muscles near joints, causing localized pain, swelling, and limited movement.",
+        "causes": "Repetitive motion or overuse (e.g., throwing, kneeling); direct trauma; infection (septic bursitis); systemic inflammatory diseases like rheumatoid arthritis or gout.",
+        "treatment": "Rest and avoidance of aggravating activities; ice and NSAIDs for pain and inflammation; physical therapy and gentle stretching; corticosteroid injection for persistent cases; antibiotics if septic."
+    },
+    "actinic keratosis": {
+        "description": "Rough, scaly or crusty skin lesions on sun-exposed areas, representing dysplastic epidermal proliferation with potential to progress to squamous cell carcinoma.",
+        "causes": "Chronic ultraviolet (UV) radiation exposure damaging keratinocytes; fair skin; age over 50; immunosuppression; genetic predisposition.",
+        "treatment": "Cryotherapy with liquid nitrogen; topical fluorouracil or imiquimod creams; photodynamic therapy; chemical peels; lesion excision if atypical."
+    },
+    "acute otitis media": {
+        "description": "Rapid-onset infection of the middle ear, presenting with ear pain, fever, hearing loss, and a bulging, erythematous tympanic membrane.",
+        "causes": "Eustachian tube dysfunction often following viral upper respiratory infection; bacteria such as Streptococcus pneumoniae, Haemophilus influenzae, Moraxella catarrhalis.",
+        "treatment": "Pain management with acetaminophen or ibuprofen; watchful waiting 48–72 hours in mild cases; antibiotic therapy (amoxicillin or amoxicillin–clavulanate) for severe or persistent symptoms; tympanostomy tubes for recurrent infections."
+    },
+    "chronic obstructive pulmonary disease (copd)": {
+        "description": "A progressive lung disease characterized by airflow limitation and persistent respiratory symptoms such as dyspnea, chronic cough, and sputum production.",
+        "causes": "Long-term exposure to noxious particles or gases, primarily tobacco smoke; air pollution; occupational dusts and chemicals; alpha-1 antitrypsin deficiency in some cases.",
+        "treatment": "Smoking cessation; inhaled bronchodilators (β2-agonists, anticholinergics); inhaled corticosteroids for frequent exacerbations; pulmonary rehabilitation; oxygen therapy; surgical interventions (e.g., lung volume reduction) if indicated."
+    },
+    "spondylosis": {
+        "description": "Degenerative osteoarthritis of the spinal vertebrae and intervertebral discs causing neck or back pain, stiffness, and possible nerve root compression.",
+        "causes": "Age-related wear and tear of spinal structures; decreased disc hydration; osteophyte formation; previous spinal injury.",
+        "treatment": "Physical therapy and exercise; NSAIDs for pain relief; muscle relaxants; heat/ice therapy; epidural steroid injections for radicular pain; surgery (e.g., decompression) for severe neurologic compromise."
+    },
+    "injury to the shoulder": {
+        "description": "Traumatic or overuse damage to shoulder structures (muscles, tendons, ligaments, or joint), presenting with pain, weakness, limited range of motion, or swelling.",
+        "causes": "Falls; sports injuries (e.g., dislocation, rotator cuff tear); repetitive overhead activities; degenerative changes; direct blows.",
+        "treatment": "RICE (rest, ice, compression, elevation); NSAIDs; physical therapy focusing on strengthening and mobility; corticosteroid injections for persistent inflammation; surgical repair for severe tears or instability."
+    },
+    "heart block": {
+        "description": "Impaired conduction of electrical impulses through the atrioventricular (AV) node or His–Purkinje system, leading to bradycardia and possible syncope.",
+        "causes": "Degeneration of conduction system with age; ischemic heart disease; medications (beta-blockers, calcium channel blockers); myocarditis; congenital defects.",
+        "treatment": "Observation for asymptomatic first-degree block; adjust or discontinue offending medications; atropine or temporary pacing for acute high-grade block; permanent pacemaker implantation for symptomatic second- or third-degree block."
+    },
+    "attention deficit hyperactivity disorder (adhd)": {
+        "description": "A neurodevelopmental disorder characterized by persistent patterns of inattention, hyperactivity, and impulsivity that impair functioning or development.",
+        "causes": "Genetic factors; neuroanatomical and neurotransmitter differences (dopamine pathways); prenatal exposures (e.g., tobacco, alcohol); psychosocial influences.",
+        "treatment": "Behavioral therapy and parent training; stimulant medications (methylphenidate, amphetamines); non-stimulants (atomoxetine, guanfacine); educational interventions and accommodations."
+    },
+    "injury to the arm": {
+        "description": "Damage to the soft tissues, bones, or joints of the arm resulting in pain, swelling, deformity, or functional impairment.",
+        "causes": "Fractures or sprains from falls or trauma; overuse injuries like tendonitis; direct blow; repetitive strain.",
+        "treatment": "Immobilization (slings, splints); pain control with NSAIDs; physical therapy for strength and range of motion; surgical fixation for fractures or severe soft tissue damage."
+    },
+    "complex regional pain syndrome": {
+        "description": "A chronic pain condition affecting a limb after injury, surgery, stroke or heart attack, characterized by burning pain, swelling, stiffness, and changes in skin color and temperature.",
+        "causes": "Aberrant inflammatory response and autonomic dysregulation following tissue or nerve injury; possible central sensitization of pain pathways.",
+        "treatment": "Multimodal approach with physical therapy; pain management using NSAIDs, anticonvulsants (gabapentin), or low-dose opioids; sympathetic nerve blocks; cognitive behavioral therapy; neuromodulation (spinal cord stimulation) in refractory cases."
+    },
+    "injury to the trunk": {
+        "description": "Traumatic damage to the torso’s soft tissues, bones (ribs, spine), or internal organs, presenting with pain, bruising, or compromised organ function.",
+        "causes": "Blunt trauma (falls, motor vehicle accidents); penetrating injuries (stab, gunshot); crush injuries; sports-related impacts.",
+        "treatment": "Initial trauma assessment (ABC—airway, breathing, circulation); imaging to identify fractures or internal bleeding; pain control; surgical repair of organ injury or stabilization of fractures; respiratory support if rib injuries."
+    },
+    "vulvodynia": {
+        "description": "Chronic vulvar pain lasting at least three months, without an identifiable cause, characterized by burning, stinging, rawness, or throbbing.",
+        "causes": "Unknown; may involve heightened nerve sensitivity, hormonal factors, inflammation, or pelvic floor muscle dysfunction.",
+        "treatment": "Topical lidocaine; oral neuromodulators (amitriptyline, gabapentin); pelvic floor physical therapy; cognitive behavioral therapy; avoidance of irritants and tight clothing."
+    },
+    "concussion": {
+        "description": "A mild traumatic brain injury caused by a blow or jolt to the head, resulting in temporary brain dysfunction, headache, confusion, and sometimes loss of consciousness.",
+        "causes": "Direct impact to head or rapid acceleration/deceleration forces in sports injuries, falls, or vehicle collisions.",
+        "treatment": "Physical and cognitive rest until acute symptoms resolve; gradual return-to-activity protocol; symptom management (analgesics for headache); monitoring for post-concussion syndrome."
+    },
+    "neuralgia": {
+        "description": "Sharp, shooting, or burning pain along the distribution of one or more nerves, often intermittent and severe.",
+        "causes": "Nerve compression or irritation (e.g., trigeminal neuralgia from vascular compression), post-herpetic nerve damage, metabolic conditions (diabetic neuropathy).",
+        "treatment": "Anticonvulsants (carbamazepine, gabapentin); tricyclic antidepressants (amitriptyline); local nerve blocks; microvascular decompression surgery for trigeminal neuralgia."
+    },
+    "bipolar disorder": {
+        "description": "A mood disorder marked by alternating episodes of mania/hypomania (elevated mood, increased energy) and depression (low mood, loss of interest).",
+        "causes": "Genetic predisposition; neurotransmitter imbalances; environmental stressors; sleep dysregulation.",
+        "treatment": "Mood stabilizers (lithium, valproate); atypical antipsychotics; psychotherapy (CBT, family-focused therapy); lifestyle regulation (sleep hygiene)."
+    },
+    "hypoglycemia": {
+        "description": "A condition where blood glucose levels fall below normal (<70 mg/dL), causing symptoms like sweating, trembling, confusion, and in severe cases, seizures.",
+        "causes": "Excessive insulin or hypoglycemic medication use; prolonged fasting; heavy exercise; certain endocrine disorders.",
+        "treatment": "Immediate ingestion of fast-acting carbohydrates (glucose tablets, juice); adjustment of diabetes medications; glucagon injection for severe episodes; dietary counseling."
+    },
+    "hiatal hernia": {
+        "description": "Protrusion of the stomach through the esophageal hiatus of the diaphragm into the chest cavity, potentially causing reflux symptoms.",
+        "causes": "Weakening of diaphragmatic muscle with age; increased intra-abdominal pressure from obesity, pregnancy, or heavy lifting.",
+        "treatment": "Lifestyle modifications (weight loss, head-of-bed elevation, dietary changes); proton pump inhibitors or H2 blockers for reflux; surgical repair (fundoplication) if symptomatic or complicated."
+    },
+    "allergy": {
+        "description": "An abnormal immune response to typically harmless substances (allergens), resulting in symptoms like sneezing, itching, rash, or anaphylaxis.",
+        "causes": "IgE-mediated hypersensitivity to environmental antigens (pollen, dust mites, food proteins, insect venom).",
+        "treatment": "Allergen avoidance; antihistamines; intranasal corticosteroids; leukotriene receptor antagonists; allergen immunotherapy (desensitization) for long-term management."
+    },
+    "chronic otitis media": {
+        "description": "Persistent inflammation of the middle ear with or without perforation of the tympanic membrane, leading to chronic ear discharge and hearing loss.",
+        "causes": "Recurrent acute infections; Eustachian tube dysfunction; cholesteatoma formation.",
+        "treatment": "Aural toilet (regular cleaning of discharge); topical antibiotic/steroid ear drops; tympanoplasty to repair perforation; mastoidectomy if cholesteatoma is present."
+    },
+    "lymphedema": {
+        "description": "Chronic swelling of a limb or other body part due to accumulation of protein-rich lymphatic fluid, leading to pain, heaviness, and risk of infection.",
+        "causes": "Congenital malformation of lymphatic vessels (primary); damage or obstruction from surgery, radiation, infection (e.g., filariasis), or trauma (secondary).",
+        "treatment": "Complete decongestive therapy (manual lymphatic drainage, compression bandaging); skin care and infection prevention; exercise; pneumatic compression pumps; surgical options for refractory cases."
+    },
+    "acute bronchospasm": {
+        "description": "Sudden constriction of bronchial smooth muscle causing airway narrowing, wheezing, dyspnea, and cough.",
+        "causes": "Asthma exacerbation; inhalation of irritants (allergens, cold air, pollutants); anaphylaxis; exercise-induced bronchoconstriction.",
+        "treatment": "Inhaled short-acting β₂-agonists (albuterol); anticholinergic bronchodilators; systemic corticosteroids if severe; identify and avoid triggers; oxygen therapy if hypoxic."
+    },
+    "sciatica": {
+        "description": "Pain radiating along the path of the sciatic nerve—from the lower back through the buttock and down the leg—often accompanied by numbness or tingling.",
+        "causes": "Compression or irritation of a lumbar nerve root from herniated disc, spinal stenosis, spondylolisthesis, or piriformis syndrome.",
+        "treatment": "NSAIDs or acetaminophen for pain; physical therapy with stretching and core strengthening; epidural steroid injections; surgical decompression if refractory or with neurologic deficit."
+    },
+    "degenerative disc disease": {
+        "description": "Age-related deterioration of intervertebral discs causing chronic back or neck pain and possible radiculopathy.",
+        "causes": "Disc dehydration and loss of height; annular tears; mechanical stress; genetic predisposition; smoking accelerates degeneration.",
+        "treatment": "Physical therapy and exercise; NSAIDs; heat/ice therapy; epidural steroid injections; cognitive behavioral therapy; surgical fusion or disc replacement if conservative measures fail."
+    },
+    "diverticulosis": {
+        "description": "Presence of multiple small pouches (diverticula) protruding from the colon wall, usually asymptomatic but risk of inflammation.",
+        "causes": "Chronic low-fiber diet leading to high colonic pressures; age-related weakening of colonic wall; constipation.",
+        "treatment": "High-fiber diet and bulk-forming agents; increased fluid intake; exercise; in uncomplicated cases, no antibiotics; management of acute diverticulitis if it occurs."
+    },
+    "pain after an operation": {
+        "description": "Postoperative pain at the surgical site or referred areas, which can be acute or evolve into chronic pain if poorly managed.",
+        "causes": "Tissue trauma from incision and manipulation; nerve injury; inflammation; individual pain sensitivity.",
+        "treatment": "Multimodal analgesia (NSAIDs, acetaminophen, opioids as needed); regional anesthesia (nerve blocks, epidurals); early mobilization; physiotherapy; psychological support."
+    },
+    "fungal infection of the skin": {
+        "description": "Superficial dermatophyte or yeast infection causing itching, scaling, redness, and sometimes vesicles in affected skin areas.",
+        "causes": "Dermatophyte fungi (Trichophyton, Microsporum) or yeasts (Malassezia) thriving in warm, moist environments; person-to-person contact or fomites.",
+        "treatment": "Topical antifungals (azoles, allylamines) for mild cases; oral antifungal therapy (terbinafine, itraconazole) for extensive or resistant infections; keep skin dry."
+    },
+    "injury to the leg": {
+        "description": "Trauma to leg bones, joints, muscles, tendons, or ligaments causing pain, swelling, bruising, and functional impairment.",
+        "causes": "Fractures from falls or accidents; sprains or strains from overuse; direct blows; sports injuries; penetrating trauma.",
+        "treatment": "RICE (rest, ice, compression, elevation); NSAIDs for pain; immobilization (casts, braces); physical therapy for rehabilitation; surgical fixation for fractures or severe soft-tissue injuries."
+    },
+    "mitral valve disease": {
+        "description": "Pathology of the mitral valve causing stenosis (narrowing) or regurgitation (leakage), leading to dyspnea, fatigue, and atrial enlargement.",
+        "causes": "Rheumatic fever; degenerative (myxomatous) changes; ischemic heart disease; infective endocarditis; congenital anomalies.",
+        "treatment": "Medical: diuretics, beta-blockers or rate control in atrial fibrillation, anticoagulation if atrial enlargement; percutaneous balloon valvotomy for stenosis; surgical repair or replacement for severe disease."
+    },
+    "parkinson disease": {
+        "description": "Neurodegenerative disorder marked by resting tremor, rigidity, bradykinesia, and postural instability.",
+        "causes": "Loss of dopaminergic neurons in the substantia nigra; genetic mutations (e.g., SNCA, LRRK2) and environmental toxins may contribute.",
+        "treatment": "Levodopa/carbidopa; dopamine agonists; MAO-B inhibitors; physical and occupational therapy; deep brain stimulation in advanced cases."
+    },
+    "gout": {
+        "description": "An inflammatory arthritis characterized by sudden, severe attacks of pain, redness, and swelling in joints, most often the first metatarsophalangeal joint (big toe).",
+        "causes": "Deposition of monosodium urate crystals in joints due to chronic hyperuricemia; risk factors include high-purine diet, alcohol, obesity, renal impairment, and certain medications.",
+        "treatment": "Acute attacks treated with NSAIDs, colchicine, or corticosteroids; long-term management with xanthine oxidase inhibitors (allopurinol, febuxostat) or uricosuric agents, plus lifestyle and dietary modifications."
+    },
+    "otitis media": {
+        "description": "Inflammation or infection of the middle ear, presenting with ear pain, fever, and sometimes hearing loss or effusion.",
+        "causes": "Eustachian tube dysfunction often following viral upper respiratory infection; bacteria such as Streptococcus pneumoniae, Haemophilus influenzae, Moraxella catarrhalis.",
+        "treatment": "Pain control with analgesics; watchful waiting for mild cases; antibiotics (amoxicillin) for severe or persistent symptoms; tympanostomy tubes for recurrent otitis media with effusion."
+    },
+    "drug abuse (opioids)": {
+        "description": "Chronic misuse of opioid medications or illicit opioids leading to dependence, tolerance, and significant impairment or distress.",
+        "causes": "Repeated exposure to opioids causing neuroadaptation; risk factors include personal or family history of substance use disorder, high-dose or prolonged opioid prescriptions, co-occurring psychiatric disorders.",
+        "treatment": "Medication-assisted treatment with buprenorphine, methadone, or naltrexone; behavioral therapies (CBT, contingency management); support groups; overdose prevention with naloxone."
+    },
+    "acute kidney injury": {
+        "description": "Rapid decline in renal function over hours to days, resulting in reduced urine output, fluid overload, and accumulation of waste products.",
+        "causes": "Prerenal: hypovolemia, hypotension; intrinsic: acute tubular necrosis (ischemia, toxins), glomerulonephritis; postrenal: urinary tract obstruction.",
+        "treatment": "Identify and correct underlying cause (restore perfusion, remove obstruction); supportive care including fluid and electrolyte management; renal replacement therapy (dialysis) if severe."
+    },
+    "threatened pregnancy": {
+        "description": "Vaginal bleeding and abdominal pain before 20 weeks’ gestation with a closed cervical os and an intrauterine pregnancy on ultrasound, indicating risk of miscarriage.",
+        "causes": "Often idiopathic; possible causes include subchorionic hematoma, placental abruption, cervical irritation, infection.",
+        "treatment": "Bed rest and pelvic rest; monitor vital signs, serial beta-hCG and ultrasound; manage pain; progesterone supplementation in some protocols; counsel on warning signs."
+    },
+    "gum disease": {
+        "description": "Inflammation of the gingiva (gingivitis) or supporting structures of the teeth (periodontitis), causing bleeding, recession, and potential tooth loss.",
+        "causes": "Accumulation of dental plaque and calculus; poor oral hygiene; smoking; systemic conditions like diabetes; genetic susceptibility.",
+        "treatment": "Professional dental cleaning (scaling and root planing); improved oral hygiene (brushing, flossing); antiseptic mouthwashes; antibiotics in severe cases; surgical periodontal therapy if advanced."
+    },
+    "gastrointestinal hemorrhage": {
+        "description": "Bleeding anywhere in the gastrointestinal tract, presenting with hematemesis, melena, or hematochezia, and may lead to hypovolemia or shock.",
+        "causes": "Upper GI: peptic ulcers, esophageal varices, Mallory-Weiss tears; Lower GI: diverticulosis, angiodysplasia, inflammatory bowel disease, malignancy.",
+        "treatment": "Stabilize with IV fluids, blood transfusion; proton pump inhibitors for upper GI bleeding; endoscopic diagnosis and hemostasis; octreotide or variceal ligation for varices; surgery if refractory."
+    },
+    "seborrheic dermatitis": {
+        "description": "Chronic inflammatory skin disorder affecting sebaceous gland–rich areas, causing erythematous plaques with greasy scales on the scalp, face, or trunk.",
+        "causes": "Malassezia yeast overgrowth; genetic predisposition; hormonal factors; stress and cold, dry weather may exacerbate.",
+        "treatment": "Topical antifungal agents (ketoconazole, ciclopirox); low‐potency topical corticosteroids or calcineurin inhibitors; medicated shampoos containing selenium sulfide, zinc pyrithione, or coal tar."
+    },
+    "labyrinthitis": {
+        "description": "Inflammation of the inner ear (labyrinth) resulting in acute onset of vertigo, hearing loss, tinnitus, and nystagmus.",
+        "causes": "Often viral (e.g., upper respiratory infections); less commonly bacterial spread from middle ear infection or meningitis; autoimmune inner ear disease.",
+        "treatment": "Symptomatic relief with vestibular suppressants (meclizine, dimenhydrinate); antiemetics; corticosteroids in acute phase; vestibular rehabilitation exercises."
+    },
+    "anxiety": {
+        "description": "Excessive, persistent worry or fear about everyday situations, often accompanied by physical symptoms such as restlessness, fatigue, and muscle tension.",
+        "causes": "Genetic predisposition; neurochemical imbalances (serotonin, GABA); stressful life events; medical conditions; learned behavior.",
+        "treatment": "Cognitive Behavioral Therapy (CBT); selective serotonin reuptake inhibitors (SSRIs) or serotonin-norepinephrine reuptake inhibitors (SNRIs); benzodiazepines for short-term relief; relaxation techniques."
+    },
+    "bell palsy": {
+        "description": "Acute, unilateral facial nerve (VII) paralysis causing sudden onset of facial droop, inability to close the eye, and diminished facial expression on one side.",
+        "causes": "Idiopathic inflammation of the facial nerve; often associated with viral infections (e.g., herpes simplex); may follow upper respiratory illness.",
+        "treatment": "High-dose oral corticosteroids within 72 hours of onset; antiviral therapy if viral etiology suspected; eye protection with lubricating drops and patching; facial physiotherapy."
+    },
+    "conjunctivitis due to allergy": {
+        "description": "Inflammation of the conjunctiva characterized by red, itchy, watery eyes often in response to airborne allergens.",
+        "causes": "Type I hypersensitivity reaction to pollen, dust mites, animal dander, or molds.",
+        "treatment": "Topical antihistamine/mast cell stabilizer eye drops; oral second-generation antihistamines; cold compresses; avoidance of known allergens."
+    },
+    "drug reaction": {
+        "description": "Adverse cutaneous or systemic response to a medication, ranging from mild rash to life-threatening reactions like Stevens–Johnson syndrome.",
+        "causes": "Immune-mediated hypersensitivity to drug or its metabolites; risk factors include polypharmacy, genetic predisposition (e.g., HLA alleles).",
+        "treatment": "Immediate discontinuation of offending agent; symptomatic care (antihistamines, topical/systemic steroids); hospitalize for severe reactions; desensitization protocols in selected cases."
+    },
+    "osteoarthritis": {
+        "description": "Degenerative joint disease marked by cartilage erosion, subchondral bone remodeling, osteophyte formation, and joint space narrowing leading to pain and stiffness.",
+        "causes": "Age-related wear and tear; joint overuse or prior injury; obesity; genetic factors affecting cartilage metabolism.",
+        "treatment": "Weight loss and exercise; NSAIDs or acetaminophen for pain control; intra-articular corticosteroid or hyaluronic acid injections; physical therapy; joint replacement for advanced disease."
+    },
+    "macular degeneration": {
+        "description": "Progressive degeneration of the central retina (macula) leading to loss of central vision, distortion, and difficulty reading or recognizing faces.",
+        "causes": "Advanced age (age-related macular degeneration); genetic predisposition; oxidative stress; smoking; drusen accumulation under RPE.",
+        "treatment": "For neovascular (wet) type: intravitreal anti-VEGF injections (e.g., ranibizumab); for atrophic (dry) type: high-dose antioxidant and zinc supplementation; low-vision rehabilitation."
+    },
+    "pneumonia": {
+        "description": "Infection of the pulmonary alveoli causing consolidation, cough, fever, dyspnea, and chest pain.",
+        "causes": "Bacterial pathogens (Streptococcus pneumoniae, Haemophilus influenzae); viruses (influenza, RSV); atypical organisms (Mycoplasma pneumoniae); aspiration.",
+        "treatment": "Empiric antibiotics tailored to outpatient (macrolide or doxycycline) or inpatient (β-lactam plus macrolide) setting; supportive care with oxygen, fluids, antipyretics; vaccination for prevention."
+    },
+    "fracture of the rib": {
+        "description": "Break in one or more rib bones, presenting with localized chest pain worsened by respiration, coughing, or movement.",
+        "causes": "Blunt chest trauma from falls, motor vehicle collisions, or direct blows; severe coughing in osteoporotic patients.",
+        "treatment": "Pain management with NSAIDs or intercostal nerve blocks; encourage deep breathing and coughing to prevent atelectasis; wrap or bind only if necessary; surgical stabilization for flail chest."
+    },
+    "vaginal cyst": {
+        "description": "Benign fluid-filled sac on the vaginal wall (e.g., Gartner’s duct, Bartholin’s gland) often asymptomatic unless large or infected.",
+        "causes": "Obstruction of vaginal gland ducts (Gartner’s duct remnants, Bartholin’s glands); congenital remnants of embryologic structures.",
+        "treatment": "Observation for small, asymptomatic cysts; sitz baths and analgesics; marsupialization or simple excision for symptomatic or recurrent Bartholin’s cysts; antibiotic therapy if infected."
+    },
+    "alcohol abuse": {
+        "description": "Pattern of excessive alcohol consumption leading to health, social, or legal problems, including tolerance, withdrawal, and loss of control.",
+        "causes": "Genetic predisposition; psychosocial stressors; co-occurring mental health disorders; cultural and environmental factors.",
+        "treatment": "Motivational interviewing; cognitive behavioral therapy; support groups (AA); pharmacotherapy with naltrexone, acamprosate, or disulfiram; medical management of withdrawal."
+    },
+    "carpal tunnel syndrome": {
+        "description": "Compression of the median nerve within the carpal tunnel causing numbness, tingling, and pain in the thumb, index, middle, and radial half of the ring finger.",
+        "causes": "Repetitive wrist motions; conditions causing increased tunnel pressure (diabetes, hypothyroidism, pregnancy); wrist fracture or arthritis.",
+        "treatment": "Wrist splinting in neutral position; NSAIDs; corticosteroid injection; nerve gliding exercises; surgical release of the transverse carpal ligament for refractory cases."
+    },
+    "kidney stone": {
+        "description": "Hard deposits of minerals and salts that form in the kidneys, causing severe flank pain, hematuria, and possible urinary obstruction.",
+        "causes": "Supersaturation of urine with calcium, oxalate, uric acid, or cystine; dehydration; dietary factors (high sodium, protein); metabolic disorders.",
+        "treatment": "Pain control with NSAIDs or opioids; increased oral fluids; alpha-blockers to facilitate passage; extracorporeal shock wave lithotripsy; ureteroscopy or percutaneous nephrolithotomy for large stones."
+    },
+    "chronic glaucoma": {
+        "description": "Progressive optic neuropathy characterized by visual field loss and optic disc cupping, often associated with elevated intraocular pressure.",
+        "causes": "Impaired aqueous humor outflow through trabecular meshwork (primary open-angle) or angle closure; risk factors include age, family history, corticosteroid use.",
+        "treatment": "Topical ocular hypotensive agents (prostaglandin analogs, beta-blockers, carbonic anhydrase inhibitors); laser trabeculoplasty; surgical trabeculectomy for uncontrolled cases."
+    },
+    "nose disorder": {
+        "description": "Generic term for conditions affecting nasal structures, presenting with symptoms like congestion, obstruction, epistaxis, or rhinorrhea.",
+        "causes": "May include allergic rhinitis, septal deviation, nasal polyps, sinusitis, trauma, or neoplasm.",
+        "treatment": "Etiology-specific: intranasal corticosteroids for inflammation; antihistamines for allergies; septoplasty for deviation; polypectomy; saline irrigation and surgery for refractory cases."
+    },
+    "dental caries": {
+        "description": "Demineralization and destruction of tooth enamel and dentin by acid-producing bacteria, leading to cavities and toothache.",
+        "causes": "Streptococcus mutans and Lactobacilli metabolizing dietary sugars; poor oral hygiene; low fluoride exposure; frequent snacking.",
+        "treatment": "Fluoride varnish or toothpaste; dental sealants; restoration with fillings; root canal therapy for advanced lesions; dietary counseling and improved oral hygiene."
+    },
+    "muscle spasm": {
+        "description": "Involuntary, sudden contraction of a muscle or group of muscles, causing sharp pain and temporary immobility.",
+        "causes": "Electrolyte imbalances (low potassium, magnesium); dehydration; muscle overuse or fatigue; nerve irritation.",
+        "treatment": "Stretching and massage; hydration and electrolyte repletion; NSAIDs or muscle relaxants; heat application; address underlying metabolic issues."
+    },
+    "itching of unknown cause": {
+        "description": "Pruritus without identifiable dermatologic or systemic origin, often persistent and distressing.",
+        "causes": "Idiopathic; possible small-fiber neuropathy; psychogenic factors; subclinical liver or renal dysfunction.",
+        "treatment": "Emollients and gentle skin care; antihistamines; gabapentin or pregabalin for neuropathic itch; psychosocial support and CBT if psychogenic."
+    },
+    "corneal abrasion": {
+        "description": "Superficial defect of the corneal epithelium causing severe eye pain, photophobia, tearing, and foreign-body sensation.",
+        "causes": "Trauma by fingernail, foreign body; contact lens overuse; chemical exposure.",
+        "treatment": "Topical antibiotic drops to prevent infection; cycloplegic agents for pain relief; avoid patching except in special cases; follow-up to ensure healing."
+    },
+    "hypertensive heart disease": {
+        "description": "Cardiac pathology due to prolonged high blood pressure, including left ventricular hypertrophy, ischemia, and heart failure.",
+        "causes": "Long-standing systemic hypertension causing increased afterload and myocardial remodeling.",
+        "treatment": "Strict blood pressure control with ACE inhibitors, ARBs, beta-blockers, diuretics; lifestyle modifications; routine cardiac monitoring and management of complications."
+    },
+    "alcohol withdrawal": {
+        "description": "Symptoms occurring after abrupt reduction or cessation of heavy and prolonged alcohol use, ranging from tremors to life-threatening delirium tremens.",
+        "causes": "Neuroadaptation to chronic alcohol causing GABA downregulation and NMDA upregulation; sudden withdrawal leads to CNS hyperexcitability.",
+        "treatment": "Benzodiazepines titrated to symptom severity; thiamine and multivitamin supplementation; monitoring for complications; supportive care and gradual taper."
+    },
+    "hemiplegia": {
+        "description": "Paralysis of one side of the body, often resulting from brain injury or lesion affecting motor pathways.",
+        "causes": "Ischemic or hemorrhagic stroke; traumatic brain injury; brain tumor; cerebral palsy.",
+        "treatment": "Acute: treat underlying cause (thrombolysis, surgery); rehabilitative: physical and occupational therapy; spasticity management with botulinum toxin or oral agents; assistive devices."
+    },
+    "seasonal allergies (hay fever)": {
+        "description": "An allergic rhinitis triggered by airborne pollen, causing sneezing, itchy and watery eyes, nasal congestion, and runny nose in seasonal patterns.",
+        "causes": "IgE‐mediated hypersensitivity to tree, grass, or weed pollens; genetic predisposition; environmental exposure to high pollen counts.",
+        "treatment": "Avoidance of known pollen triggers; second‐generation oral antihistamines; intranasal corticosteroid sprays; leukotriene receptor antagonists; allergen immunotherapy (subcutaneous or sublingual)."
+    },
+    "dry eye of unknown cause": {
+        "description": "Insufficient tear production or excessive tear evaporation leading to ocular surface dryness, burning, foreign‐body sensation, and visual fluctuation.",
+        "causes": "Idiopathic lacrimal gland dysfunction; age‐related tear film changes; systemic medications; environmental factors (low humidity); meibomian gland dysfunction.",
+        "treatment": "Frequent use of preservative‐free artificial tears; eyelid hygiene and warm compresses; punctal plugs to reduce tear drainage; topical cyclosporine or lifitegrast; environmental humidification."
+    },
+    "fungal infection of the hair": {
+        "description": "Tinea capitis: a dermatophyte infection of the scalp and hair follicles causing scaly, itchy patches, hair breakage, and sometimes inflammatory “kerion” lesions.",
+        "causes": "Dermatophyte species (Trichophyton tonsurans, Microsporum canis) transmitted via direct contact or fomites (combs, hats).",
+        "treatment": "Oral antifungals (griseofulvin or terbinafine) for 6–8 weeks; adjunctive antifungal shampoos (selenium sulfide or ketoconazole) to reduce spore spread; good hygiene and avoidance of sharing personal items."
+    },
+    "tooth abscess": {
+        "description": "Localized collection of pus in the tooth’s pulp or surrounding periodontal tissues, presenting with severe toothache, swelling, and possible fever.",
+        "causes": "Untreated dental caries or trauma leading to bacterial invasion (often Streptococcus or anaerobes); periodontal disease.",
+        "treatment": "Drainage via root canal treatment or incision and drainage; appropriate antibiotics (amoxicillin with clavulanate or clindamycin) if systemic involvement; pain control; definitive restoration or extraction."
+    },
+    "rectal disorder": {
+        "description": "Generic term for conditions affecting the rectum, potentially causing pain, bleeding, prolapse, or altered bowel habits.",
+        "causes": "May include hemorrhoids, anal fissures, rectal prolapse, inflammatory bowel disease, or neoplastic lesions.",
+        "treatment": "Etiology‐specific: high‐fiber diet and stool softeners for hemorrhoids; topical nitroglycerin or calcium channel blockers for fissures; pelvic floor exercises or surgery for prolapse; medical or surgical therapy for IBD or malignancy."
+    },
+    "stye": {
+        "description": "Acute, painful, localized eyelid swelling at the base of an eyelash (external hordeolum) or within a meibomian gland (internal), often with redness and tenderness.",
+        "causes": "Staphylococcus aureus infection of eyelid gland follicles or meibomian glands; poor eyelid hygiene.",
+        "treatment": "Warm compresses applied several times daily; gentle eyelid scrubs; topical antibiotic ointment if needed; incision and drainage for large or refractory lesions."
+    },
+    "oral mucosal lesion": {
+        "description": "Abnormal area of the oral mucosa, such as ulcer, leukoplakia, or erythroplakia, presenting with changes in color, texture, or integrity.",
+        "causes": "Trauma (biting, sharp tooth), aphthous ulcers; tobacco or alcohol use; viral infections (HSV); premalignant conditions.",
+        "treatment": "Identify and eliminate local irritants; symptomatic relief with topical corticosteroids or anesthetics; antiviral therapy for herpetic lesions; biopsy and referral for any suspicious or non‐healing lesions."
+    },
+    "intracerebral hemorrhage": {
+        "description": "Bleeding within the brain parenchyma leading to sudden headache, focal neurologic deficits, altered consciousness, and increased intracranial pressure.",
+        "causes": "Hypertensive small‐vessel rupture; cerebral amyloid angiopathy; anticoagulant use; vascular malformations or coagulopathy.",
+        "treatment": "Emergency blood pressure control; reversal of anticoagulation; surgical evacuation if large or superficial; supportive intensive care with intracranial pressure management and rehabilitation."
+    },
+    "ganglion cyst": {
+        "description": "Benign, fluid‐filled sac arising from joint or tendon sheath, most commonly on the dorsal wrist, presenting as a smooth, movable lump that may cause discomfort or nerve compression.",
+        "causes": "Unknown exact etiology; believed to result from joint or tendon sheath degeneration with mucinous fluid extrusion.",
+        "treatment": "Observation if asymptomatic; aspiration with or without steroid injection; activity modification; surgical excision if persistent or symptomatic."
+    },
+    "skin disorder": {
+        "description": "Broad category encompassing any pathology of the skin, presenting with rash, lesions, pigmentation changes, or textural abnormalities.",
+        "causes": "Includes infections (bacterial, viral, fungal), inflammatory conditions (eczema, psoriasis), autoimmune (lichen planus), neoplastic (basal cell carcinoma), or genetic disorders.",
+        "treatment": "Etiology‐directed: antimicrobials for infections; topical or systemic corticosteroids and immunomodulators for inflammatory diseases; surgical or topical therapies for neoplasms; supportive skin care."
+    },
+    "tooth disorder": {
+        "description": "Any pathological condition affecting the structure or function of a tooth, presenting with pain, sensitivity, discoloration, or malalignment.",
+        "causes": "Dental caries; trauma; developmental anomalies; erosion from acid exposure; bruxism; periodontal disease affecting tooth support.",
+        "treatment": "Etiology‐specific: fillings or crowns for caries; root canal therapy for pulp involvement; orthodontics for malalignment; protective mouthguards for bruxism; periodontal therapy if supportive tissues are involved."
+    },
+    "heart attack": {
+        "description": "Acute myocardial infarction is necrosis of heart muscle due to sustained ischemia, presenting with chest pain, diaphoresis, dyspnea, and nausea.",
+        "causes": "Atherosclerotic plaque rupture with thrombus formation in a coronary artery; coronary vasospasm; embolism; cocaine use.",
+        "treatment": "Immediate reperfusion with percutaneous coronary intervention (PCI) or thrombolytics; antiplatelet agents (aspirin, P2Y12 inhibitors); anticoagulation; β‐blockers; ACE inhibitors; statins; cardiac rehabilitation."
+    },
+    "fracture of the leg": {
+        "description": "Break in one or more bones of the lower limb (femur, tibia, fibula), presenting with pain, swelling, deformity, and inability to bear weight.",
+        "causes": "Trauma from falls, motor vehicle accidents, sports injuries; pathological fracture from bone lesions or osteoporosis.",
+        "treatment": "Immobilization with cast or splint; traction or external fixation for complex fractures; surgical fixation with plates, screws or intramedullary rods; pain management and physiotherapy."
+    },
+    "oral thrush (yeast infection)": {
+        "description": "Overgrowth of Candida species in the oral cavity causing white, curd‐like plaques on the tongue and mucosa, often with erythema and soreness.",
+        "causes": "Immunosuppression (HIV, chemotherapy); antibiotic or corticosteroid use; diabetes mellitus; denture use; xerostomia.",
+        "treatment": "Topical antifungals (nystatin suspension, clotrimazole lozenges); systemic fluconazole for severe cases; address predisposing factors; maintain good oral hygiene."
+    },
+    "obstructive sleep apnea (osa)": {
+        "description": "Recurrent episodes of upper airway collapse during sleep leading to intermittent hypoxia, sleep fragmentation, and daytime somnolence.",
+        "causes": "Anatomical airway narrowing (obesity, enlarged tonsils, macroglossia); reduced pharyngeal muscle tone; craniofacial abnormalities.",
+        "treatment": "Continuous positive airway pressure (CPAP) therapy; mandibular advancement devices; weight loss and positional therapy; surgical options (UPPP, tonsillectomy) if indicated."
+    },
+    "psoriasis": {
+        "description": "Chronic immune‐mediated skin disease characterized by well‐demarcated erythematous plaques with silvery scale, often on extensor surfaces and scalp.",
+        "causes": "Genetic predisposition; dysregulated T‐cell activation and cytokine release (IL‐17, TNF‐α); triggers include stress, infections, medications.",
+        "treatment": "Topical therapies (corticosteroids, vitamin D analogues); phototherapy; systemic agents (methotrexate, cyclosporine); biologics targeting TNF‐α or IL‐17/23."
+    },
+    "arthritis of the hip": {
+        "description": "Inflammatory or degenerative joint disease affecting the hip joint, causing groin pain, stiffness, and reduced mobility.",
+        "causes": "Osteoarthritis from wear and tear; rheumatoid arthritis; avascular necrosis; congenital hip dysplasia.",
+        "treatment": "Conservative: NSAIDs, physiotherapy, activity modification; intra‐articular corticosteroid injections; hip replacement surgery for advanced cases."
+    },
+    "sensorineural hearing loss": {
+        "description": "Permanent hearing impairment due to dysfunction of the inner ear (cochlea) or auditory nerve, resulting in reduced sound clarity and volume.",
+        "causes": "Age‐related degeneration (presbycusis); noise exposure; ototoxic medications; viral infections; genetic syndromes.",
+        "treatment": "Hearing rehabilitation with hearing aids or cochlear implants; avoidance of ototoxic agents; management of underlying conditions when possible."
+    },
+    "sickle cell crisis": {
+        "description": "Acute painful episodes in sickle cell disease caused by vaso‐occlusion, presenting with severe bone and joint pain, sometimes with acute chest syndrome or stroke.",
+        "causes": "Polymerization of abnormal hemoglobin S under low‐oxygen conditions leading to sickling of red blood cells and microvascular obstruction.",
+        "treatment": "Hydration and oxygenation; analgesia with NSAIDs and opioids; hydroxyurea to reduce crisis frequency; blood transfusions for severe complications; infection prevention."
+    },
+    "prostatitis": {
+        "description": "Inflammation of the prostate gland presenting with pelvic pain, dysuria, urinary frequency, and sometimes fever.",
+        "causes": "Acute bacterial infection (E. coli, Enterococcus); chronic bacterial infection; non‐bacterial inflammatory processes; pelvic floor muscle dysfunction.",
+        "treatment": "Acute: fluoroquinolone or trimethoprim‐sulfamethoxazole for 4–6 weeks; chronic: prolonged antibiotics, alpha‐blockers for urinary symptoms; pelvic floor physical therapy; anti‐inflammatory agents."
+    },
+    "otitis externa (swimmer's ear)": {
+        "description": "Otitis externa, or swimmer’s ear, is an infection of the outer ear canal, often after water exposure. It causes ear pain, redness, swelling, and sometimes discharge. It’s common in swimmers.",
+        "causes": "Caused by bacteria like Pseudomonas aeruginosa, thriving in a moist ear canal. Water from swimming, humidity, or ear canal trauma (e.g., from cotton swabs) increases risk.",
+        "treatment": "Use antibiotic ear drops as prescribed. Keep the ear dry, avoid swimming, and use pain relievers like ibuprofen. Prevent recurrence with earplugs during water activities. See a doctor if symptoms worsen."
+    },
+    "acute bronchiolitis": {
+        "description": "Acute bronchiolitis is a viral lung infection in infants, causing inflammation in the small airways. Symptoms include wheezing, coughing, rapid breathing, and fever. It can be severe in young babies.",
+        "causes": "Caused by respiratory syncytial virus (RSV), spread through droplets or contact. Other viruses like rhinovirus can contribute. Premature infants or those with weakened immunity are at higher risk.",
+        "treatment": "Supportive care: ensure hydration, use a humidifier, and keep the child upright. Severe cases may need hospitalization for oxygen. Avoid smoke exposure. Most cases resolve within 1-2 weeks."
+    },
+    "insect bite": {
+        "description": "Insect bites cause skin reactions like redness, itching, or swelling, from insects such as mosquitoes or bees. They’re usually mild but can transmit diseases like Lyme disease in rare cases.",
+        "causes": "Caused by insects injecting saliva or venom while feeding or defending. Allergic reactions to these substances trigger symptoms. Warm weather and outdoor activities increase exposure to biting insects.",
+        "treatment": "Clean the bite with soap and water, apply a cold compress, and use antihistamine cream for itching. Seek medical care for severe allergic reactions like breathing difficulty. Use insect repellent."
+    },
+    "paroxysmal ventricular tachycardia": {
+        "description": "Paroxysmal ventricular tachycardia (PVT) is a fast, abnormal heart rhythm from the ventricles, causing palpitations, dizziness, or fainting. It can be life-threatening if sustained, requiring immediate medical attention.",
+        "causes": "Caused by heart conditions like coronary artery disease or electrolyte imbalances. Scarring from a prior heart attack or genetic factors may contribute. Stimulants like caffeine can trigger episodes.",
+        "treatment": "Emergency care includes antiarrhythmic drugs or cardioversion. Long-term treatment involves beta-blockers, an implantable defibrillator, or catheter ablation. Managing underlying heart conditions is critical."
+    },
+    "pyogenic skin infection": {
+        "description": "Pyogenic skin infections are bacterial infections producing pus, such as cellulitis or abscesses. They cause redness, swelling, warmth, and pain in the affected area, often requiring prompt treatment.",
+        "causes": "Caused by bacteria like Staphylococcus aureus, entering through skin breaks (cuts, bites). Risk factors include diabetes, poor hygiene, or a weakened immune system. MRSA is a common concern.",
+        "treatment": "Antibiotics, either topical or oral, are prescribed. Abscesses may need drainage. Keep the area clean, avoid sharing items, and monitor for worsening symptoms like fever."
+    },
+    "viral exanthem": {
+        "description": "Viral exanthem is a rash caused by a viral infection, often in children, appearing as red spots or bumps. It’s usually self-limiting but may indicate diseases like measles or roseola.",
+        "causes": "Caused by viruses such as measles or roseola, spread through droplets or contact. Some viruses, like parvovirus B19, cause distinct rashes (e.g., slapped-cheek appearance). Outbreaks occur in close-contact settings.",
+        "treatment": "Supportive care: rest, fluids, and fever management with acetaminophen. The rash resolves on its own. Avoid scratching to prevent infection. Vaccines prevent some causes, like measles."
+    },
+    "noninfectious gastroenteritis": {
+        "description": "Noninfectious gastroenteritis is stomach and intestinal inflammation not caused by infections. It leads to nausea, vomiting, diarrhea, and pain, often triggered by dietary or environmental factors, and isn’t contagious.",
+        "causes": "Caused by food intolerances (e.g., lactose), medications like NSAIDs, or toxins such as alcohol. Stress, autoimmune conditions like Crohn’s disease, or chemical irritants can contribute.",
+        "treatment": "Avoid trigger foods, stay hydrated, and eat bland foods. Anti-diarrheal or anti-nausea medications may help. If symptoms persist, medical evaluation is needed to address underlying causes."
+    },
+    "benign prostatic hyperplasia (bph)": {
+        "description": "Benign prostatic hyperplasia (BPH) is prostate gland enlargement in older men, causing urinary issues like frequent urination or weak stream. It’s non-cancerous but can affect quality of life.",
+        "causes": "Caused by age-related hormonal changes, particularly increased dihydrotestosterone. Family history, obesity, and lack of physical activity increase risk. It’s common in men over 50.",
+        "treatment": "Lifestyle changes (e.g., limiting fluids at night), medications like alpha-blockers, or minimally invasive procedures help. Severe cases may require surgery, such as transurethral resection of the prostate."
+    },
+    "cataract": {
+        "description": "A cataract is clouding of the eye’s lens, causing blurry vision, glare sensitivity, and difficulty seeing at night. It’s common in older adults and can lead to vision loss if untreated.",
+        "causes": "Caused by aging, as lens proteins break down. Risk factors include diabetes, smoking, UV exposure, and eye injuries. Long-term use of corticosteroids or a family history may contribute.",
+        "treatment": "Early on, use brighter lighting or updated glasses. When vision loss impacts daily life, surgery to replace the lens with an artificial one is effective and commonly performed."
+    },
+    "spinal stenosis": {
+        "description": "Spinal stenosis is narrowing of the spinal canal, often in the lower back, pressing on nerves. It causes pain, numbness, or weakness in the legs, often worsening with standing or walking.",
+        "causes": "Caused by aging, as spinal discs or ligaments thicken. Osteoarthritis, herniated discs, or spinal injuries contribute. Some are born with a naturally narrow spinal canal.",
+        "treatment": "Physical therapy, pain relievers, or anti-inflammatory drugs help. Steroid injections may reduce inflammation. Severe cases may require surgery, like a laminectomy, to relieve nerve pressure."
+    },
+    "acute bronchitis": {
+        "description": "Acute bronchitis is inflammation of the bronchial tubes, often after a viral infection, causing a persistent cough, chest discomfort, and mild fever. It typically resolves within a few weeks.",
+        "causes": "Caused by viruses like those causing colds or flu. Rarely, bacteria or irritants like smoke contribute. Spread occurs through droplets or contaminated surfaces, often in colder seasons.",
+        "treatment": "Rest, stay hydrated, and use a humidifier. Over-the-counter cough medicine or pain relievers help. Antibiotics are not effective for viral causes. Avoid irritants like smoke."
+    },
+    "ischemic heart disease": {
+        "description": "Ischemic heart disease involves reduced blood flow to the heart, causing chest pain (angina) or shortness of breath. It can lead to heart attacks and is a major cause of death.",
+        "causes": "Caused by atherosclerosis, where plaque narrows coronary arteries. Risk factors include high cholesterol, smoking, diabetes, and hypertension. Obesity or inactivity also increase likelihood.",
+        "treatment": "Lifestyle changes (e.g., heart-healthy diet, exercise), medications like statins, and procedures like angioplasty improve blood flow. Controlling risk factors is essential to prevent progression."
+    },
+    "croup": {
+        "description": "Croup is a viral respiratory condition in young children, causing a barking cough, hoarse voice, and breathing difficulty. It often worsens at night and typically resolves within days.",
+        "causes": "Caused by viruses, usually parainfluenza, affecting the upper airways. Spread through droplets or contact with contaminated surfaces. It’s common in children aged 6 months to 3 years.",
+        "treatment": "Use a humidifier or steam to ease breathing. Mild cases need rest and fluids. Severe cases may require steroids or hospitalization for breathing support. Symptoms improve quickly."
+    },
+    "idiopathic excessive menstruation": {
+        "description": "Idiopathic excessive menstruation (menorrhagia) involves heavy or prolonged menstrual bleeding without a clear cause. It can cause fatigue, anemia, and disruption of daily activities, requiring medical evaluation.",
+        "causes": "The cause is unknown (idiopathic), but hormonal imbalances, such as excess estrogen, may contribute. It’s not due to structural issues like fibroids or other medical conditions.",
+        "treatment": "Hormonal treatments like birth control pills or progesterone IUDs reduce bleeding. Iron supplements address anemia. In severe cases, procedures like endometrial ablation may be considered."
+    },
+    "ear drum damage": {
+        "description": "Ear drum damage, or perforated eardrum, is a tear in the membrane between the outer and middle ear, causing hearing loss, ear pain, and sometimes discharge. It often heals naturally.",
+        "causes": "Caused by ear infections, loud noises, trauma (e.g., from cotton swabs), or sudden pressure changes (e.g., flying). Untreated infections can lead to perforation by increasing pressure.",
+        "treatment": "Keep the ear dry and avoid inserting objects. Most perforations heal on their own. Antibiotics may be prescribed for infections. Severe cases may require surgery like tympanoplasty."
+    },
+    "erectile dysfunction": {
+        "description": "Erectile dysfunction (ED) is the inability to achieve or maintain an erection for sexual activity, often affecting self-esteem. It can be occasional or chronic, more common in older men.",
+        "causes": "Caused by physical factors like diabetes, heart disease, or low testosterone, and psychological factors like stress or depression. Smoking, obesity, and excessive alcohol use also contribute.",
+        "treatment": "Treat underlying causes, like managing diabetes. Medications like sildenafil (Viagra) help. Lifestyle changes (e.g., exercise, quitting smoking) and counseling for psychological issues are effective. Severe cases may need surgery."
+    },
+    "temporary or benign blood in urine": {
+        "description": "Temporary or benign blood in urine (hematuria) is blood in the urine not due to serious conditions. It may appear pink or red and often resolves on its own, but medical evaluation is recommended.",
+        "causes": "Caused by minor issues like vigorous exercise, urinary tract infections, or medications (e.g., aspirin). Dehydration or mild trauma can contribute. It’s benign when no underlying serious condition is identified.",
+        "treatment": "Stay hydrated and avoid strenuous activity temporarily. If caused by an infection, antibiotics may be needed. Monitor symptoms, and seek medical advice if blood persists or other symptoms develop."
+    },
+    "onychomycosis": {
+        "description": "Onychomycosis is a fungal nail infection, often starting at the nail’s edge. It causes thickened, discolored (yellow or white), and brittle nails, typically in toenails, and can spread if untreated.",
+        "causes": "Caused by fungi like dermatophytes or yeasts, thriving in warm, moist environments. Walking barefoot in public areas (e.g., pools), tight shoes, or a weakened immune system increase risk.",
+        "treatment": "Antifungal treatments, such as oral terbinafine or topical creams, are effective. Keep nails clean and dry. Severe cases may require nail removal. Prevent recurrence with breathable footwear and good hygiene."
+    },
+    "iron deficiency anemia": {
+        "description": "Iron deficiency anemia results from low iron levels, reducing hemoglobin production. It causes fatigue, pale skin, and shortness of breath. It’s common in women due to menstruation and in children with poor diets.",
+        "causes": "Caused by inadequate iron intake, blood loss (e.g., heavy periods, ulcers), or poor absorption (e.g., celiac disease). Pregnancy increases iron needs, raising risk if dietary intake is insufficient.",
+        "treatment": "Take iron supplements as prescribed and eat iron-rich foods like spinach, red meat, and lentils. Vitamin C aids absorption. Treat underlying causes like bleeding. Monitor for side effects like constipation."
+    },
+    "tendinitis": {
+        "description": "Tendinitis is inflammation of a tendon, causing pain and tenderness near a joint, such as the shoulder or knee. It’s common in athletes or those with repetitive motions, like typing or lifting.",
+        "causes": "Caused by overuse, repetitive strain, or sudden injury. Aging reduces tendon elasticity, increasing risk. Poor posture or improper technique during activities (e.g., sports) can also contribute to inflammation.",
+        "treatment": "Rest the affected area and avoid aggravating activities. Apply ice to reduce inflammation, and use pain relievers like ibuprofen. Physical therapy can help. Severe cases may need corticosteroid injections."
+    },
+    "common cold": {
+        "description": "The common cold is a viral infection of the upper respiratory tract, causing runny nose, sneezing, cough, and sore throat. It’s usually mild, resolving within 7-10 days, but can be bothersome.",
+        "causes": "Caused by viruses, primarily rhinoviruses. Spread through respiratory droplets or touching contaminated surfaces and then the face. Colds are more common in colder months due to close contact indoors.",
+        "treatment": "Rest, stay hydrated, and use over-the-counter medications like decongestants to relieve symptoms. Gargling with saltwater can help a sore throat. Good hygiene, like handwashing, prevents spread."
+    },
+    "depression": {
+        "description": "Depression is a mental health disorder causing persistent sadness, loss of interest, and hopelessness. It affects sleep, appetite, and daily functioning, often lasting weeks or months, and requires professional support.",
+        "causes": "Caused by a mix of genetic, biological, and environmental factors. Brain chemical imbalances (e.g., serotonin), trauma, chronic stress, or a family history of depression increase risk. It can occur at any age.",
+        "treatment": "Therapy (e.g., cognitive-behavioral therapy), antidepressants, and lifestyle changes like exercise help. Support from friends or groups can aid recovery. Severe cases may need hospitalization or advanced treatments."
+    },
+    "drug abuse": {
+        "description": "Drug abuse is the harmful use of substances like alcohol, prescription drugs, or illegal drugs, leading to addiction, health issues, or social problems. It can cause physical and mental harm over time.",
+        "causes": "Caused by genetic predisposition, environmental factors (e.g., peer pressure), or mental health issues like anxiety. Stress, trauma, or easy access to substances often triggers use, leading to dependency.",
+        "treatment": "Detoxification, counseling, and support groups (e.g., Narcotics Anonymous) are key. Medications may ease withdrawal. Address underlying mental health issues. Long-term recovery requires ongoing support and lifestyle changes."
+    },
+    "urinary tract obstruction": {
+        "description": "Urinary tract obstruction is a blockage preventing normal urine flow, causing pain, swelling, or infection in the kidneys or bladder. It can range from mild to severe, potentially leading to kidney damage.",
+        "causes": "Caused by kidney stones, tumors, or an enlarged prostate in men. Scar tissue, congenital abnormalities, or blood clots can also block urine flow. Risk increases with age or certain conditions.",
+        "treatment": "Treatment depends on the cause: stones may pass naturally or need surgery; catheters can relieve acute blockages. Address underlying issues like prostate enlargement. Stay hydrated to prevent recurrence."
+    },
+    "varicocele of the testicles": {
+        "description": "Varicocele is an enlargement of veins in the scrotum, often causing a dull ache or swelling. It’s usually painless but can lead to infertility. It’s more common on the left side.",
+        "causes": "Caused by faulty valves in the veins, leading to blood pooling. The exact reason for valve dysfunction isn’t clear, but it often develops during puberty due to rapid growth.",
+        "treatment": "Mild cases need monitoring. For pain or infertility, surgery (varicocelectomy) or embolization can repair the veins. Supportive underwear may reduce discomfort. Fertility may improve after treatment."
+    },
+    "irritable bowel syndrome": {
+        "description": "Irritable bowel syndrome (IBS) is a chronic digestive disorder causing abdominal pain, bloating, and changes in bowel habits (diarrhea or constipation). Symptoms vary and often flare with stress or certain foods.",
+        "causes": "The exact cause is unknown, but triggers include food intolerances, stress, and gut microbiome imbalances. Abnormal gut motility or heightened pain sensitivity may contribute. It’s more common in women.",
+        "treatment": "Dietary changes (e.g., low FODMAP diet), stress management, and medications like antispasmodics help. Fiber supplements can ease constipation; anti-diarrheals may help diarrhea. Work with a doctor for a tailored plan."
+    },
+    "lipoma": {
+        "description": "A lipoma is a benign, soft lump of fatty tissue under the skin, often on the arms, back, or thighs. It’s usually painless, slow-growing, and movable, posing no health risk unless it grows large.",
+        "causes": "The exact cause is unclear, but genetics play a role, as lipomas often run in families. Minor injuries may trigger growth in some cases. They’re more common in middle-aged adults.",
+        "treatment": "No treatment is needed unless the lipoma causes discomfort or cosmetic concerns. Surgical removal is simple and effective. Liposuction can be used for larger lipomas. Recurrence is rare."
+    },
+    "rheumatoid arthritis": {
+        "description": "Rheumatoid arthritis is an autoimmune disorder causing chronic joint inflammation, leading to pain, swelling, and stiffness, often in the hands and feet. It can also affect organs and cause fatigue over time.",
+        "causes": "Caused by the immune system attacking joint tissues. Genetics, smoking, and environmental factors increase risk. Hormonal changes may contribute, as it’s more common in women. The exact trigger is unknown.",
+        "treatment": "Medications like DMARDs (e.g., methotrexate) and biologics reduce inflammation. Physical therapy helps maintain mobility. Lifestyle changes, like a balanced diet, support treatment. Severe cases may require joint surgery."
+    },
+    "impetigo": {
+        "description": "Impetigo is a contagious bacterial skin infection, common in children, causing red sores that burst and form honey-colored crusts, often on the face. It’s itchy but rarely serious if treated promptly.",
+        "causes": "Caused by Staphylococcus aureus or Streptococcus pyogenes, entering through cuts or insect bites. Spread occurs through skin-to-skin contact or shared items. Poor hygiene or warm, humid weather increases risk.",
+        "treatment": "Use topical or oral antibiotics as prescribed. Keep the area clean and avoid scratching. Wash hands frequently and cover sores to prevent spread. Most cases heal within a few weeks."
+    },
+    "idiopathic irregular menstrual cycle": {
+        "description": "Idiopathic irregular menstrual cycle refers to unpredictable periods without a clear cause. Cycles may vary in length, flow, or frequency, potentially affecting fertility or daily life, especially during puberty or perimenopause.",
+        "causes": "The cause is unknown (idiopathic), but stress, weight changes, or hormonal fluctuations may contribute. It’s not linked to structural or medical conditions like polycystic ovary syndrome in these cases.",
+        "treatment": "Track cycles to identify patterns. Hormonal treatments like birth control can regulate periods. Lifestyle changes, such as stress management and healthy weight, help. Consult a doctor if issues persist."
+    },
+    "interstitial lung disease": {
+        "description": "Interstitial lung disease (ILD) refers to a group of disorders causing scarring (fibrosis) of lung tissue, leading to stiffness. This results in shortness of breath, dry cough, and fatigue, often worsening over time.",
+        "causes": "Caused by long-term exposure to irritants like asbestos, certain medications, or autoimmune diseases such as rheumatoid arthritis. Some cases are idiopathic, with no clear cause. Genetics may also play a role.",
+        "treatment": "Treatment focuses on slowing progression: anti-fibrotic drugs or corticosteroids may help. Oxygen therapy eases breathing. Pulmonary rehabilitation improves lung function. In severe cases, a lung transplant may be considered."
+    },
+    "mononeuritis": {
+        "description": "Mononeuritis is damage to a single peripheral nerve, causing pain, numbness, or weakness in the affected area, such as the wrist or foot. It can impact daily activities depending on the nerve involved.",
+        "causes": "Caused by trauma, pressure on the nerve (e.g., from prolonged sitting), or conditions like diabetes. Infections, such as Lyme disease, or vitamin deficiencies (e.g., B12) can also contribute to nerve damage.",
+        "treatment": "Address the underlying cause: manage diabetes or treat infections. Pain relievers or anti-inflammatory drugs help. Physical therapy can restore function. In severe cases, surgery may relieve nerve pressure."
+    },
+    "schizophrenia": {
+        "description": "Schizophrenia is a chronic mental disorder causing hallucinations, delusions, and disorganized thinking. It affects perception of reality, often leading to social withdrawal and difficulty functioning. Symptoms typically start in early adulthood.",
+        "causes": "Caused by a mix of genetic, brain chemistry, and environmental factors. Imbalances in dopamine or serotonin, family history, or prenatal exposure to stress or malnutrition increase risk. Drug use can trigger symptoms.",
+        "treatment": "Antipsychotic medications, such as risperidone, manage symptoms. Psychotherapy and social support help with daily functioning. Long-term care, including family education, is crucial. Hospitalization may be needed during acute episodes."
+    },
+    "sepsis": {
+        "description": "Sepsis is a life-threatening condition caused by the body’s extreme response to infection, leading to organ dysfunction. Symptoms include fever, rapid heart rate, confusion, and low blood pressure, requiring immediate care.",
+        "causes": "Caused by bacterial, viral, or fungal infections, often starting in the lungs, urinary tract, or skin. Risk factors include a weakened immune system, chronic illness, or recent surgery. It can progress rapidly.",
+        "treatment": "Requires urgent hospital care: IV antibiotics, fluids, and oxygen. Intensive care may be needed for organ support. Early treatment improves outcomes. Identifying and treating the infection source is critical."
+    },
+    "cholecystitis": {
+        "description": "Cholecystitis is inflammation of the gallbladder, often causing severe pain in the upper right abdomen, nausea, vomiting, and fever. It can be acute or chronic and may lead to complications if untreated.",
+        "causes": "Caused by gallstones blocking the cystic duct, leading to bile buildup. Infections or tumors can also contribute. Risk factors include obesity, rapid weight loss, and a diet high in fats.",
+        "treatment": "Hospital care may include IV fluids, pain relief, and antibiotics. Surgery to remove the gallbladder (cholecystectomy) is often needed. A low-fat diet can help prevent recurrence in chronic cases."
+    },
+    "social phobia": {
+        "description": "Social phobia, or social anxiety disorder, involves intense fear of social situations, leading to avoidance. Symptoms include blushing, sweating, or trembling during interactions, often impacting work, school, or relationships.",
+        "causes": "Caused by a combination of genetics, brain chemistry (e.g., serotonin imbalance), and environmental factors. Negative social experiences, such as bullying, or a family history of anxiety increase risk. It often starts in adolescence.",
+        "treatment": "Cognitive-behavioral therapy (CBT) helps reframe thoughts. Medications like SSRIs (e.g., sertraline) reduce symptoms. Social skills training and gradual exposure to feared situations can improve confidence over time."
+    },
+    "ear wax impaction": {
+        "description": "Ear wax impaction occurs when earwax builds up, blocking the ear canal. It causes hearing loss, earache, or a feeling of fullness. It’s common in people who use cotton swabs, pushing wax deeper.",
+        "causes": "Caused by overproduction of earwax, narrow ear canals, or improper cleaning (e.g., using cotton swabs). Aging or wearing hearing aids can increase wax buildup, as can certain skin conditions like eczema.",
+        "treatment": "Use ear drops to soften wax, followed by gentle irrigation with warm water. A doctor may remove wax manually. Avoid cotton swabs. Prevent buildup by cleaning ears safely with a washcloth."
+    },
+    "rosacea": {
+        "description": "Rosacea is a chronic skin condition causing facial redness, visible blood vessels, and sometimes acne-like bumps. It often affects the cheeks and nose, flaring with triggers, and can impact self-esteem.",
+        "causes": "The exact cause is unknown, but genetics, immune system reactions, and environmental factors play a role. Triggers include sun exposure, spicy foods, alcohol, or stress. It’s more common in fair-skinned adults.",
+        "treatment": "Avoid triggers and use gentle skincare. Topical or oral antibiotics (e.g., metronidazole) reduce inflammation. Laser therapy can treat visible blood vessels. Sun protection is key to managing flare-ups."
+    },
+    "post-traumatic stress disorder (ptsd)": {
+        "description": "Post-traumatic stress disorder (PTSD) develops after a traumatic event, causing flashbacks, nightmares, and severe anxiety. It can lead to avoidance of triggers and emotional numbness, affecting daily life and relationships.",
+        "causes": "Caused by experiencing or witnessing trauma, such as combat, assault, or disasters. Risk factors include prior mental health issues, lack of support, or intense trauma. Brain chemistry changes also contribute.",
+        "treatment": "Therapy, like cognitive-behavioral therapy (CBT) or EMDR, helps process trauma. Medications like SSRIs (e.g., sertraline) manage symptoms. Support groups and stress management techniques aid recovery over time."
+    },
+    "blepharitis": {
+        "description": "Blepharitis is inflammation of the eyelid margins, causing redness, itching, and crusty eyelashes. It’s often chronic, leading to discomfort or a gritty sensation, and can contribute to recurring styes or dry eyes.",
+        "causes": "Caused by bacterial overgrowth, blocked oil glands, or skin conditions like rosacea. Allergies, poor eyelid hygiene, or seborrheic dermatitis can contribute. It’s more common in older adults or those with oily skin.",
+        "treatment": "Clean eyelids daily with warm compresses and diluted baby shampoo. Antibiotic ointments may be prescribed. Manage underlying conditions like rosacea. Artificial tears can help with associated dry eye symptoms."
+    },
+    "cystitis": {
+        "description": "Cystitis is inflammation of the bladder, often causing painful urination, frequent urges, and lower abdominal discomfort. It’s usually due to infection and is more common in women due to their anatomy.",
+        "causes": "Caused by bacterial infections, typically E. coli, entering the bladder via the urethra. Risk factors include sexual activity, poor hygiene, or urinary retention. Non-infectious causes include certain medications or irritants.",
+        "treatment": "Antibiotics (e.g., nitrofurantoin) treat bacterial cystitis. Drink plenty of water and avoid irritants like caffeine. Pain relievers help discomfort. Prevent recurrence with good hygiene and frequent urination."
+    },
+    "hemorrhoids": {
+        "description": "Hemorrhoids are swollen veins in the rectum or anus, causing pain, itching, or bleeding during bowel movements. They can be internal or external and often resolve with self-care, though some persist.",
+        "causes": "Caused by increased pressure in the lower rectum, often from straining during bowel movements, pregnancy, or prolonged sitting. Obesity, chronic constipation, or a low-fiber diet also increase the risk.",
+        "treatment": "Increase fiber intake, stay hydrated, and use over-the-counter creams for relief. Sitz baths reduce swelling. Severe cases may require procedures like rubber band ligation or surgery (hemorrhoidectomy)."
+    },
+    "contact dermatitis": {
+        "description": "Contact dermatitis is a skin reaction causing redness, itching, and sometimes blisters, triggered by direct contact with irritants or allergens. It can appear hours after exposure and usually resolves with avoidance.",
+        "causes": "Caused by irritants like soaps, detergents, or allergens such as poison ivy, nickel, or fragrances. Occupational exposure (e.g., to chemicals) or frequent handwashing increases risk. It’s not contagious.",
+        "treatment": "Avoid the irritant or allergen. Wash the area with mild soap and water. Use corticosteroid creams for inflammation and antihistamines for itching. Moisturizers can help. Severe cases may need prescription medication."
+    },
+    "sinus bradycardia": {
+        "description": "Sinus bradycardia is a slower-than-normal heart rate (under 60 beats per minute) originating from the sinus node. It may cause fatigue, dizziness, or fainting, though some people have no symptoms.",
+        "causes": "Caused by aging, high fitness levels (in athletes), or conditions like hypothyroidism. Medications (e.g., beta-blockers), electrolyte imbalances, or heart damage can also contribute. It may be normal in healthy individuals.",
+        "treatment": "Often no treatment is needed if asymptomatic. If symptomatic, treat underlying causes (e.g., adjust medications, correct hypothyroidism). In severe cases, a pacemaker may be required to regulate heart rate."
+    },
+    "pelvic inflammatory disease": {
+        "description": "Pelvic inflammatory disease (PID) is an infection of the female reproductive organs, causing lower abdominal pain, fever, and abnormal vaginal discharge. It can lead to infertility if untreated.",
+        "causes": "Caused by sexually transmitted bacteria, such as Chlamydia or Gonorrhea, spreading from the vagina to the uterus or fallopian tubes. Risk factors include multiple sexual partners or a history of STIs.",
+        "treatment": "Antibiotics (e.g., doxycycline and ceftriaxone) treat the infection. Complete the full course to prevent recurrence. Pain relievers help discomfort. Avoid sexual activity until treated. Severe cases may need surgery."
+    },
+    "liver disease": {
+        "description": "Liver disease encompasses conditions affecting liver function, like hepatitis or cirrhosis, causing symptoms such as jaundice, fatigue, and abdominal swelling. Severity varies, and advanced disease can lead to liver failure.",
+        "causes": "Caused by viruses (e.g., hepatitis), excessive alcohol use, obesity (leading to fatty liver), or toxins. Autoimmune disorders or genetic conditions like hemochromatosis can also contribute to liver damage.",
+        "treatment": "Depends on the cause: antiviral drugs for hepatitis, lifestyle changes for fatty liver (e.g., weight loss), or alcohol cessation. Advanced cases may need a liver transplant. Regular monitoring is essential."
+    },
+    "chronic constipation": {
+        "description": "Chronic constipation involves infrequent, difficult bowel movements persisting for weeks or longer. It causes discomfort, bloating, and straining, often impacting quality of life, and can lead to complications like hemorrhoids.",
+        "causes": "Caused by low fiber intake, dehydration, or lack of physical activity. Medications (e.g., opioids), medical conditions like hypothyroidism, or ignoring the urge to defecate can contribute. It’s common in older adults.",
+        "treatment": "Increase fiber intake (e.g., fruits, vegetables), drink more water, and exercise regularly. Laxatives or stool softeners may help. Address underlying conditions. Establish a regular bathroom routine to improve bowel habits."
+    },
+    "flu": {
+        "description": "Flu is a contagious respiratory illness caused by influenza viruses, affecting the nose, throat, and lungs. Symptoms include fever, cough, sore throat, body aches, and fatigue, and can be severe in some cases.",
+        "causes": "Caused by influenza viruses (types A, B, or C), spread through respiratory droplets or contaminated surfaces. It’s more common in colder months, with higher risk in crowded settings.",
+        "treatment": "Rest, stay hydrated, and use over-the-counter medications for symptoms. Antiviral drugs (e.g., oseltamivir) may be prescribed. Annual flu vaccination is the best prevention. Avoid contact with others to prevent spread."
+    },
+    "skin polyp": {
+        "description": "A skin polyp, or skin tag, is a small, benign growth of skin, often on the neck, armpits, or groin. It’s usually painless but can be irritated by friction or clothing, causing discomfort.",
+        "causes": "The exact cause is unclear, but friction (e.g., skin rubbing) is a factor. Obesity, diabetes, or hormonal changes (e.g., pregnancy) increase risk. They’re more common in older adults and may be genetic.",
+        "treatment": "No treatment is needed unless irritated or cosmetically bothersome. Removal options include freezing, cutting, or burning by a doctor. Avoid home removal to prevent infection or scarring."
+    },
+    "brachial neuritis": {
+        "description": "Brachial neuritis is sudden inflammation of the brachial plexus nerves in the shoulder, causing severe pain, weakness, or numbness in the arm. It often resolves over time but can be debilitating initially.",
+        "causes": "The exact cause is often unclear, but it may follow infections, vaccinations, or trauma. Autoimmune reactions or genetic predisposition may contribute. It’s more common in adults and often occurs suddenly.",
+        "treatment": "Pain relievers (e.g., NSAIDs) and corticosteroids reduce inflammation. Physical therapy helps restore strength and mobility. Most cases improve within months, though severe cases may require ongoing rehabilitation."
+    },
+    "esophagitis": {
+        "description": "Esophagitis is inflammation of the esophagus, causing pain when swallowing, heartburn, or chest discomfort. It can lead to difficulty eating and, if chronic, may cause scarring or narrowing of the esophagus.",
+        "causes": "Caused by acid reflux (GERD), infections (e.g., Candida), or medications (e.g., NSAIDs) irritating the esophagus. Allergies (eosinophilic esophagitis) or excessive vomiting can also contribute. Risk increases with smoking or alcohol use.",
+        "treatment": "Treat the cause: proton pump inhibitors for GERD, antifungals for infections. Avoid irritants like spicy foods. Elevate the head during sleep. Severe cases may need dilation for esophageal narrowing."
+    },
+    "diverticulitis": {
+        "description": "Diverticulitis is inflammation or infection of small pouches (diverticula) in the colon, causing abdominal pain, fever, and nausea. It can lead to complications like abscesses or perforation if untreated.",
+        "causes": "Caused by diverticula becoming blocked with stool or bacteria, leading to infection. Risk factors include low-fiber diet, obesity, and aging. Lack of exercise or smoking may also increase likelihood.",
+        "treatment": "Mild cases need rest, a clear liquid diet, and antibiotics. Severe cases may require hospitalization, IV antibiotics, or surgery for complications. Increase fiber intake to prevent recurrence."
+    },
+    "psychotic disorder": {
+        "description": "Psychotic disorders involve distorted thinking, such as hallucinations or delusions, impairing reality perception. Schizophrenia is a common type. Symptoms can disrupt daily life, often requiring long-term management.",
+        "causes": "Caused by genetic factors, brain chemistry imbalances (e.g., dopamine), or environmental stressors like trauma. Substance use (e.g., methamphetamine) or brain injuries can trigger episodes. Family history increases risk.",
+        "treatment": "Antipsychotic medications (e.g., olanzapine) manage symptoms. Psychotherapy and social support help with coping. Hospitalization may be needed during acute episodes. Ongoing care and family education improve outcomes."
+    },
+    "smoking or tobacco addiction": {
+        "description": "Smoking or tobacco addiction is a dependency on nicotine, causing repeated use despite health risks like lung cancer or heart disease. It’s a leading cause of preventable death, affecting multiple organ systems.",
+        "causes": "Caused by nicotine’s addictive properties, which stimulate dopamine release. Social factors, stress, or family history of smoking increase risk. Starting at a young age makes quitting harder due to habit formation.",
+        "treatment": "Nicotine replacement therapies (e.g., patches), medications like bupropion, and counseling help. Support groups or quitlines provide encouragement. Identify triggers and replace smoking with healthy habits. Relapse is common but manageable."
+    },
+    "sprain or strain": {
+        "description": "A sprain or strain involves injury to ligaments (sprain) or muscles/tendons (strain), causing pain, swelling, and limited movement. Common in ankles, wrists, or back, they often occur during physical activity.",
+        "causes": "Caused by overstretching or tearing from sudden movements, falls, or overuse. Sports, improper lifting, or uneven surfaces increase risk. Lack of warm-up or poor conditioning can also contribute.",
+        "treatment": "Rest, ice, compression, and elevation (RICE) reduce swelling and pain. Over-the-counter pain relievers help. Physical therapy aids recovery. Severe cases may need immobilization or, rarely, surgery for complete tears."
+    },
+    "idiopathic painful menstruation": {
+        "description": "Idiopathic painful menstruation, or primary dysmenorrhea, involves severe menstrual cramps without an underlying condition. Pain in the lower abdomen may radiate to the back, often accompanied by nausea or fatigue.",
+        "causes": "Caused by excess prostaglandins, chemicals that cause uterine contractions. It’s not linked to structural issues like endometriosis. Risk factors include younger age, heavy periods, or a family history of dysmenorrhea.",
+        "treatment": "Use NSAIDs (e.g., ibuprofen) to reduce pain and prostaglandins. Heat pads help relax muscles. Hormonal birth control can lessen symptoms. Lifestyle changes like exercise and stress reduction may also help."
+    },
+    "eustachian tube dysfunction (ear disorder)": {
+        "description": "Eustachian tube dysfunction occurs when the tube connecting the middle ear to the throat doesn’t open properly, causing ear pressure, muffled hearing, or pain. It’s often temporary but can be chronic.",
+        "causes": "Caused by colds, allergies, or sinus infections leading to inflammation. Altitude changes (e.g., flying) or anatomical issues (e.g., narrow tubes) can contribute. Children are more prone due to smaller tubes.",
+        "treatment": "Decongestants or antihistamines can reduce inflammation. Valsalva maneuver (pinching nose and blowing gently) may help. Chronic cases may need ear tubes. Avoid irritants like smoke to prevent worsening."
+    },
+    "appendicitis": {
+        "description": "Appendicitis is inflammation of the appendix, causing sharp pain in the lower right abdomen, nausea, fever, and vomiting. It’s a medical emergency, as a ruptured appendix can lead to serious infection.",
+        "causes": "Caused by a blockage in the appendix, often by stool, infections, or growths, leading to bacterial buildup. The exact reason for blockage isn’t always clear. Risk is higher in younger individuals.",
+        "treatment": "Surgery (appendectomy) is the standard treatment to remove the appendix. Antibiotics may be used pre-surgery or for mild cases. Prompt treatment prevents rupture. Recovery typically takes a few weeks."
+    },
+    "hyperemesis gravidarum": {
+        "description": "Hyperemesis gravidarum is severe nausea and vomiting during pregnancy, leading to dehydration, weight loss, and electrolyte imbalances. It’s more intense than typical morning sickness and may persist beyond the first trimester.",
+        "causes": "Caused by high levels of pregnancy hormones (e.g., hCG) or rapid hormonal changes. Risk factors include first pregnancies, multiple gestations (e.g., twins), or a history of motion sickness. The exact cause is unclear.",
+        "treatment": "IV fluids and electrolytes correct dehydration. Anti-nausea medications (e.g., ondansetron) help. Small, frequent meals and ginger may ease symptoms. Severe cases may require hospitalization until symptoms stabilize."
+    },
+    "pleural effusion": {
+        "description": "Pleural effusion is fluid buildup between the lung and chest wall, causing shortness of breath, chest pain, or cough. It can be a symptom of various conditions, ranging from mild to severe.",
+        "causes": "Caused by infections (e.g., pneumonia), heart failure, liver cirrhosis, or cancers like lung cancer. Injuries, kidney disease, or autoimmune disorders (e.g., lupus) can also lead to fluid accumulation.",
+        "treatment": "Treat the underlying cause: antibiotics for infections, diuretics for heart failure. Thoracentesis (fluid drainage) relieves symptoms. Recurrent effusions may need a chest tube or surgery to prevent reaccumulation."
+    },
+    "sialoadenitis": {
+        "description": "Sialoadenitis is inflammation of the salivary glands, often causing swelling, pain, and dryness in the mouth. It typically affects the parotid or submandibular glands and may lead to difficulty swallowing or fever.",
+        "causes": "Caused by bacterial infections (e.g., Staphylococcus aureus), often due to reduced saliva flow from dehydration, salivary stones, or poor oral hygiene. Viral infections like mumps or autoimmune conditions can also contribute.",
+        "treatment": "Antibiotics treat bacterial infections. Stay hydrated, use warm compresses, and massage the gland to stimulate saliva flow. Sialogogues (e.g., lemon drops) help. Surgery may be needed for stones or chronic cases."
+    },
+    "urinary tract infection": {
+        "description": "Urinary tract infection (UTI) is an infection in the urinary system, causing painful urination, frequent urges, and lower abdominal pain. It’s more common in women and can lead to kidney infection if untreated.",
+        "causes": "Caused by bacteria, typically E. coli, entering the urinary tract via the urethra. Risk factors include sexual activity, poor hygiene, or urinary retention. Women’s shorter urethras increase susceptibility.",
+        "treatment": "Antibiotics (e.g., nitrofurantoin) clear the infection. Drink plenty of water and avoid irritants like caffeine. Pain relievers ease discomfort. Prevent recurrence with good hygiene and frequent urination."
+    },
+    "ankylosing spondylitis": {
+        "description": "Ankylosing spondylitis is a chronic inflammatory arthritis affecting the spine, causing stiffness and pain in the lower back or hips. It can lead to spinal fusion, posture changes, and fatigue over time.",
+        "causes": "Caused by genetic factors, particularly the HLA-B27 gene, combined with immune system dysfunction. Environmental triggers may play a role, but the exact cause is unclear. It’s more common in men.",
+        "treatment": "Anti-inflammatory drugs (e.g., NSAIDs) reduce pain and inflammation. Physical therapy maintains mobility. Biologics like TNF inhibitors help severe cases. Exercise and good posture prevent progression. Surgery is rare."
+    },
+    "peripheral nerve disorder": {
+        "description": "Peripheral nerve disorders affect nerves outside the brain and spinal cord, causing numbness, tingling, or weakness, often in the hands or feet. They can impact movement or sensation, varying in severity.",
+        "causes": "Caused by diabetes (leading to neuropathy), infections, trauma, or vitamin deficiencies (e.g., B12). Toxins, alcohol, or autoimmune diseases like Guillain-Barré syndrome can also damage nerves.",
+        "treatment": "Treat the underlying cause: manage diabetes, correct deficiencies, or address infections. Pain relievers or medications like gabapentin help symptoms. Physical therapy improves strength. Severe cases may need surgery for nerve compression."
+    },
+    "sebaceous cyst": {
+        "description": "A sebaceous cyst is a benign, closed sac under the skin filled with oily material, often on the face, neck, or back. It’s usually painless but can become inflamed or infected, causing discomfort.",
+        "causes": "Caused by blocked sebaceous glands or hair follicles, often due to trauma or excessive oil production. Genetics or skin conditions like acne increase risk. They’re more common in adults.",
+        "treatment": "No treatment is needed unless bothersome. Infected cysts require antibiotics or drainage. Surgical removal prevents recurrence. Apply warm compresses for minor inflammation. Avoid squeezing to prevent infection."
+    },
+    "neurosis": {
+        "description": "Neurosis refers to mental disorders involving anxiety, obsessive thoughts, or phobias, without loss of reality. Symptoms include excessive worry, irritability, or compulsive behaviors, often interfering with daily life.",
+        "causes": "Caused by a mix of genetic, environmental, and psychological factors. Stress, trauma, or unresolved conflicts contribute. Personality traits like perfectionism or a family history of anxiety increase risk.",
+        "treatment": "Psychotherapy, such as cognitive-behavioral therapy, helps manage symptoms. Relaxation techniques like mindfulness reduce stress. Medications like anti-anxiety drugs may be used short-term. Support groups can aid coping."
+    },
+    "seborrheic keratosis": {
+        "description": "Seborrheic keratosis is a benign skin growth, often appearing as a warty, waxy, or pigmented spot on the face, chest, or back. It’s common in older adults and doesn’t turn cancerous.",
+        "causes": "The exact cause is unknown, but aging and genetics play a role. Sun exposure may contribute, though they can occur on covered areas. They’re not related to viral infections.",
+        "treatment": "No treatment is needed unless irritated or cosmetically bothersome. Removal options include cryotherapy, scraping, or laser therapy. Monitor for changes, though they’re typically harmless and don’t recur after removal."
+    },
+    "spontaneous abortion": {
+        "description": "Spontaneous abortion, or miscarriage, is the loss of a pregnancy before 20 weeks, often causing vaginal bleeding, cramping, and tissue passage. It’s common, affecting about 10-20% of known pregnancies.",
+        "causes": "Caused by chromosomal abnormalities in the fetus, hormonal imbalances, or maternal health issues like uncontrolled diabetes. Infections, smoking, or excessive alcohol use increase risk. Often, the cause is unknown.",
+        "treatment": "Monitor mild cases with rest; severe cases may need a D&C procedure to remove tissue. Emotional support is key. Address underlying health issues to reduce future risk. Follow-up care ensures recovery."
+    },
+    "adjustment reaction": {
+        "description": "Adjustment reaction, or adjustment disorder, is an excessive emotional response to a stressful event, like divorce or job loss. Symptoms include sadness, anxiety, or behavioral changes, lasting less than six months.",
+        "causes": "Caused by significant life stressors, such as relationship issues, financial problems, or major transitions. Vulnerability increases with a history of mental health issues or lack of support systems.",
+        "treatment": "Psychotherapy, particularly cognitive-behavioral therapy, helps cope with stress. Support groups or counseling provide emotional support. Medications may address severe anxiety or depression. Most cases resolve with time and support."
+    },
+    "gallstone": {
+        "description": "Gallstones are hardened deposits in the gallbladder, causing pain in the upper right abdomen, nausea, or vomiting, especially after fatty meals. They can be asymptomatic or lead to complications like infection.",
+        "causes": "Caused by imbalances in bile components, such as excess cholesterol or bilirubin. Risk factors include obesity, rapid weight loss, diabetes, or a family history. They’re more common in women.",
+        "treatment": "Asymptomatic gallstones need monitoring. Painful cases may require surgery (cholecystectomy). Medications to dissolve stones are rarely used. A low-fat diet helps manage symptoms and prevent further stone formation."
+    },
+    "multiple sclerosis": {
+        "description": "Multiple sclerosis (MS) is a chronic autoimmune disease affecting the central nervous system, causing fatigue, numbness, vision problems, and difficulty walking. Symptoms vary and may flare up or improve over time.",
+        "causes": "Caused by the immune system attacking myelin, the protective covering of nerves. Genetics, environmental factors (e.g., low vitamin D), and viral infections may contribute. It’s more common in women.",
+        "treatment": "Disease-modifying therapies (e.g., interferon beta) slow progression. Corticosteroids treat flare-ups. Physical therapy helps mobility. Symptom management includes medications for fatigue or pain. Lifestyle changes support overall health."
+    },
+    "angina": {
+        "description": "Angina is chest pain or discomfort caused by reduced blood flow to the heart, often triggered by exertion or stress. It may feel like pressure or squeezing and can signal underlying heart disease.",
+        "causes": "Caused by coronary artery disease, where plaque narrows arteries. Risk factors include high cholesterol, smoking, diabetes, and hypertension. Emotional stress or physical exertion can trigger episodes.",
+        "treatment": "Nitroglycerin relieves acute episodes. Long-term treatment includes beta-blockers, statins, and lifestyle changes (e.g., heart-healthy diet). Procedures like angioplasty may be needed. Manage risk factors to prevent worsening."
+    },
+    "skin pigmentation disorder": {
+        "description": "Skin pigmentation disorders, like vitiligo or melasma, involve abnormal skin color changes, such as light or dark patches. They can affect any area and may impact self-esteem, though they’re often harmless.",
+        "causes": "Caused by melanin production issues: vitiligo from melanocyte loss, melasma from hormonal changes (e.g., pregnancy). Sun exposure, genetics, or autoimmune conditions contribute. Certain medications can also trigger changes.",
+        "treatment": "Treatments vary: topical steroids or light therapy for vitiligo; hydroquinone for melasma. Sun protection is key. Cosmetic camouflage can help. Underlying conditions should be addressed. Some cases improve spontaneously."
+    },
+    "diabetic ketoacidosis": {
+        "description": "Diabetic ketoacidosis (DKA) is a serious complication of diabetes, causing high blood sugar, ketone buildup, and acidosis. Symptoms include nausea, thirst, rapid breathing, and confusion, requiring urgent medical care.",
+        "causes": "Caused by insufficient insulin, often in type 1 diabetes, leading to fat breakdown and ketone production. Triggers include illness, missed insulin doses, or undiagnosed diabetes. Stress can also contribute.",
+        "treatment": "Hospital care includes IV fluids, insulin, and electrolyte replacement (e.g., potassium). Monitor blood sugar and ketones. Prevent recurrence by adhering to insulin therapy and managing illness promptly."
+    },
+    "personality disorder": {
+        "description": "Personality disorders involve enduring patterns of behavior, like borderline or narcissistic types, causing distress or impaired functioning. Symptoms include emotional instability, impulsivity, or difficulty with relationships.",
+        "causes": "Caused by a mix of genetics, childhood trauma, and environmental factors. Brain chemistry abnormalities or a family history of mental illness increase risk. Early life experiences shape personality development.",
+        "treatment": "Psychotherapy, such as dialectical behavior therapy (DBT), is the main treatment. Medications may help symptoms like anxiety. Long-term therapy and support improve coping and relationship skills."
+    },
+    "strep throat": {
+        "description": "Strep throat is a bacterial infection causing sore throat, fever, and swollen lymph nodes. It’s common in children, often with white patches on the tonsils, and can lead to complications if untreated.",
+        "causes": "Caused by Streptococcus pyogenes (group A strep), spread through respiratory droplets or direct contact. Crowded settings, like schools, increase risk. It’s more common in colder months.",
+        "treatment": "Antibiotics (e.g., penicillin) clear the infection. Rest, hydrate, and use throat lozenges for relief. Complete the antibiotic course to prevent complications like rheumatic fever. Avoid spreading by isolating."
+    },
+    "gastritis": {
+        "description": "Gastritis is inflammation of the stomach lining, causing upper abdominal pain, nausea, or bloating. It can be acute or chronic, sometimes leading to ulcers or increased risk of stomach cancer if untreated.",
+        "causes": "Caused by H. pylori infection, excessive alcohol, NSAIDs (e.g., ibuprofen), or stress. Autoimmune disorders or bile reflux can also contribute. Spicy foods or smoking may worsen symptoms.",
+        "treatment": "Antacids or proton pump inhibitors (e.g., omeprazole) reduce acid. Antibiotics treat H. pylori. Avoid irritants like alcohol or NSAIDs. Eat small, bland meals. Chronic cases need monitoring for complications."
+    },
+    "skin cancer": {
+        "description": "Skin cancer involves abnormal skin cell growth, often as melanoma, basal cell, or squamous cell carcinoma. It appears as changing moles, sores, or scaly patches, primarily on sun-exposed areas.",
+        "causes": "Caused by UV exposure from sunlight or tanning beds, damaging DNA. Fair skin, family history, or many moles increase risk. Immune suppression or genetic mutations also contribute.",
+        "treatment": "Surgical removal is common for most types. Melanoma may need immunotherapy or radiation. Early detection improves outcomes. Prevent with sun protection (e.g., sunscreen, hats) and regular skin checks."
+    },
+    "developmental disability": {
+        "description": "Developmental disabilities are chronic conditions impairing physical, learning, or behavioral development, like autism or Down syndrome. They begin in childhood, affecting daily functioning, and often persist lifelong.",
+        "causes": "Caused by genetic factors (e.g., Down syndrome), prenatal exposure to toxins (e.g., alcohol), or infections. Premature birth or birth complications can contribute. Some causes remain unknown.",
+        "treatment": "Early intervention with therapies (e.g., speech, occupational) improves outcomes. Special education and behavioral support help. Family education and community resources provide long-term support. Individualized plans are key."
+    },
+    "acute stress reaction": {
+        "description": "Acute stress reaction is a short-term response to a traumatic event, causing anxiety, irritability, or detachment. Symptoms like flashbacks or insomnia usually resolve within a month but can be distressing.",
+        "causes": "Caused by sudden stressors, such as accidents, assaults, or disasters. Pre-existing mental health issues or lack of support increase vulnerability. It’s a normal reaction but can lead to PTSD if prolonged.",
+        "treatment": "Supportive care includes rest, reassurance, and avoiding further stress. Counseling or cognitive-behavioral therapy helps process the event. Medications may manage severe anxiety short-term. Most recover with time."
+    },
+    "delirium": {
+        "description": "Delirium is a sudden state of confusion, causing difficulty focusing, disorientation, or hallucinations. It often occurs in older adults, especially during hospitalization, and can fluctuate rapidly, requiring prompt attention.",
+        "causes": "Caused by infections, medication side effects, dehydration, or surgery. Underlying conditions like dementia, alcohol withdrawal, or electrolyte imbalances increase risk. It’s often triggered by acute illness.",
+        "treatment": "Treat the underlying cause: correct dehydration, adjust medications, or manage infections. Provide a calm environment, reorientation, and support. Sedatives may be used cautiously. Recovery depends on addressing the trigger."
+    },
+    "callus": {
+        "description": "A callus is a thickened, hardened area of skin, often on the feet or hands, caused by repeated pressure or friction. It’s usually painless but can become uncomfortable if it grows too thick.",
+        "causes": "Caused by repetitive pressure, such as from tight shoes, walking barefoot, or manual labor. Poor footwear, foot deformities, or improper walking patterns increase risk. It’s a protective response.",
+        "treatment": "Soak in warm water and file down with a pumice stone. Use moisturizers to soften skin. Wear properly fitted shoes with padding. Severe cases may need removal by a doctor."
+    },
+    "deviated nasal septum": {
+        "description": "A deviated nasal septum occurs when the cartilage dividing the nostrils is misaligned, causing breathing difficulty, nasal congestion, or frequent sinus infections. It may also lead to headaches or snoring.",
+        "causes": "Caused by congenital misalignment, trauma (e.g., a broken nose), or aging changes in nasal structure. Some cases develop during growth in childhood. Injury is a common trigger in adults.",
+        "treatment": "Mild cases need no treatment. Nasal decongestants or antihistamines manage symptoms. Severe cases may require septoplasty surgery to straighten the septum, improving airflow and reducing infections."
+    },
+    "hemangioma": {
+        "description": "A hemangioma is a benign growth of blood vessels, often appearing as a red or purple birthmark in infants. It typically grows rapidly, then shrinks over time, usually resolving by adolescence.",
+        "causes": "The exact cause is unknown, but it may involve abnormal blood vessel development during fetal growth. Premature birth, low birth weight, or family history slightly increase risk.",
+        "treatment": "Most require no treatment and fade naturally. Beta-blockers (e.g., propranolol) or laser therapy treat problematic cases (e.g., affecting vision). Surgery is rare. Monitor for complications like ulceration."
+    },
+    "chronic back pain": {
+        "description": "Chronic back pain persists for over 12 weeks, often in the lower back, causing discomfort, stiffness, or limited mobility. It can stem from various causes and significantly impact daily activities.",
+        "causes": "Caused by muscle strain, herniated discs, arthritis, or poor posture. Obesity, stress, or sedentary lifestyle increase risk. Injuries or aging-related spinal changes (e.g., degeneration) can also contribute.",
+        "treatment": "Physical therapy, exercise, and stretching improve strength. Pain relievers or anti-inflammatories help. Lifestyle changes (e.g., weight loss) reduce strain. Severe cases may need injections or surgery like spinal fusion."
+    },
+    "heart failure": {
+        "description": "Heart failure occurs when the heart can’t pump blood effectively, causing fatigue, shortness of breath, and swelling in the legs. It’s a chronic condition often linked to other heart problems.",
+        "causes": "Caused by conditions like coronary artery disease, hypertension, or previous heart attacks. Diabetes, obesity, or valve disorders also contribute. Lifestyle factors like smoking or excessive alcohol increase risk.",
+        "treatment": "Medications like ACE inhibitors, beta-blockers, and diuretics manage symptoms. Lifestyle changes (e.g., low-salt diet, exercise) help. Severe cases may need devices like pacemakers or, rarely, a heart transplant."
+    },
+    "conjunctivitis": {
+        "description": "Conjunctivitis, or pink eye, is inflammation of the eye’s conjunctiva, causing redness, itching, and discharge. It can be viral, bacterial, or allergic, and is often contagious if infectious in nature.",
+        "causes": "Caused by viruses (e.g., adenovirus), bacteria (e.g., Staphylococcus), or allergens (e.g., pollen). Spread occurs through contact with discharge or contaminated objects. Poor hygiene increases risk.",
+        "treatment": "Bacterial cases need antibiotic drops; viral cases resolve on their own. Allergic conjunctivitis is treated with antihistamine drops. Avoid touching eyes and wash hands to prevent spread."
+    },
+    "herniated disk": {
+        "description": "A herniated disk occurs when the inner material of a spinal disk bulges out, pressing on nerves. It causes back pain, numbness, or weakness, often in the lower back or neck.",
+        "causes": "Caused by disk degeneration with age, injury, or repetitive strain (e.g., heavy lifting). Obesity, poor posture, or sudden movements increase risk. Smoking may also weaken disk tissue.",
+        "treatment": "Rest, ice, and pain relievers help initially. Physical therapy improves mobility. Severe cases may need steroid injections or surgery (e.g., discectomy). Maintain good posture to prevent recurrence."
+    },
+    "breast infection (mastitis)": {
+        "description": "Mastitis is a breast infection, common in breastfeeding women, causing breast pain, swelling, redness, and fever. It can make breastfeeding difficult and may lead to an abscess if untreated.",
+        "causes": "Caused by bacteria (e.g., Staphylococcus aureus) entering through cracked nipples during breastfeeding. Milk stasis from infrequent feeding or clogged ducts increases risk. Non-lactational cases can occur.",
+        "treatment": "Antibiotics clear the infection. Continue breastfeeding or pumping to drain milk. Apply warm compresses and take pain relievers. Rest and hydration help. Abscesses may need surgical drainage."
+    },
+    "pulmonary embolism": {
+        "description": "Pulmonary embolism (PE) is a blockage in a lung artery, often from a blood clot, causing sudden shortness of breath, chest pain, and coughing. It’s life-threatening and requires immediate care.",
+        "causes": "Caused by blood clots, usually from the legs (deep vein thrombosis), traveling to the lungs. Risk factors include surgery, prolonged immobility, cancer, or clotting disorders. Pregnancy increases risk.",
+        "treatment": "Anticoagulants (e.g., heparin) prevent further clotting. Severe cases may need thrombolytic therapy or surgery (embolectomy). Oxygen therapy helps breathing. Long-term anticoagulation reduces recurrence risk."
+    },
+    "conduct disorder": {
+        "description": "Conduct disorder is a behavioral condition in children and teens, involving persistent aggression, rule-breaking, or deceit. It includes behaviors like bullying, stealing, or vandalism, often affecting social and academic functioning.",
+        "causes": "Caused by a mix of genetic, environmental, and social factors. Family history of mental illness, trauma, abuse, or inconsistent parenting increase risk. Brain chemistry imbalances may also contribute.",
+        "treatment": "Behavioral therapy, such as cognitive-behavioral therapy, helps manage behavior. Family therapy improves parenting skills. Medications may address co-occurring issues like ADHD. Early intervention and school support are key."
+    },
+    "epididymitis": {
+        "description": "Epididymitis is inflammation of the epididymis, a tube behind the testicle, causing scrotal pain, swelling, and sometimes fever. It’s often linked to infection and can affect one or both testicles.",
+        "causes": "Caused by bacterial infections, often from sexually transmitted infections (e.g., Chlamydia) or urinary tract infections. Trauma or urinary reflux can also contribute. Risk increases with unprotected sex or catheterization.",
+        "treatment": "Antibiotics (e.g., doxycycline) treat the infection. Pain relievers and scrotal elevation reduce discomfort. Apply ice packs. Avoid irritants and rest. Treat sexual partners to prevent recurrence."
+    },
+    "molluscum contagiosum": {
+        "description": "Molluscum contagiosum is a viral skin infection causing small, pearly, painless bumps with a central dimple. It’s common in children, often on the face or trunk, and spreads through contact.",
+        "causes": "Caused by a poxvirus, spread through skin-to-skin contact, sharing towels, or touching contaminated surfaces. It’s more common in warm, humid climates and among those with weakened immune systems.",
+        "treatment": "Often resolves without treatment within 6-12 months. For persistent cases, cryotherapy, scraping, or topical treatments (e.g., imiquimod) remove lesions. Avoid scratching to prevent spread. Practice good hygiene."
+    },
+    "benign vaginal discharge (leukorrhea)": {
+        "description": "Benign vaginal discharge, or leukorrhea, is a normal, thin, white discharge without odor, often increasing during pregnancy or ovulation. It helps maintain vaginal health but can be bothersome if excessive.",
+        "causes": "Caused by hormonal changes, such as increased estrogen during pregnancy, ovulation, or puberty. It’s a natural response to keep the vagina clean. Infections or irritants can mimic it but have other symptoms.",
+        "treatment": "No treatment is needed if normal. Maintain hygiene with mild soap and water, avoid douches, and wear breathable cotton underwear. See a doctor if discharge changes color, smell, or causes itching."
+    },
+    "laryngitis": {
+        "description": "Laryngitis is inflammation of the voice box, causing hoarseness, voice loss, or a sore throat. It’s often temporary, lasting a few days, but chronic cases can persist and affect speech long-term.",
+        "causes": "Caused by viral infections (e.g., colds), vocal strain from shouting, or irritants like smoke. Acid reflux or allergies can contribute. Chronic laryngitis may stem from smoking or excessive alcohol use.",
+        "treatment": "Rest the voice, stay hydrated, and avoid irritants like smoke. Humidifiers or steam inhalation help. Treat underlying causes like reflux. Chronic cases may need voice therapy or medical evaluation."
+    },
+    "diaper rash": {
+        "description": "Diaper rash is a common skin irritation in infants, causing redness, soreness, or bumps in the diaper area. It’s usually mild but can lead to discomfort or infection if not addressed.",
+        "causes": "Caused by prolonged exposure to wet or soiled diapers, friction, or sensitivity to diaper materials. Yeast infections (e.g., Candida) or bacterial overgrowth can worsen it. Infrequent diaper changes increase risk.",
+        "treatment": "Keep the area clean and dry, change diapers frequently, and use barrier creams (e.g., zinc oxide). Avoid irritants. For yeast infections, antifungal creams help. Air exposure speeds healing."
+    },
+    "gastroduodenal ulcer": {
+        "description": "Gastroduodenal ulcers are sores in the stomach or duodenum, causing burning abdominal pain, bloating, or nausea, often after eating. They can lead to bleeding or perforation if untreated.",
+        "causes": "Caused by H. pylori infection or prolonged NSAID use (e.g., ibuprofen), which erode the stomach lining. Stress, spicy foods, or excessive alcohol can worsen symptoms. Smoking increases risk.",
+        "treatment": "Proton pump inhibitors (e.g., omeprazole) reduce acid. Antibiotics treat H. pylori. Avoid NSAIDs and irritants like alcohol. Eat small, frequent meals. Severe cases with bleeding may need endoscopic treatment."
+    },
+    "eczema": {
+        "description": "Eczema, or atopic dermatitis, is a chronic skin condition causing itchy, red, and inflamed patches, often on the arms or behind knees. It’s common in children but can persist into adulthood.",
+        "causes": "Caused by a combination of genetics, immune system dysfunction, and environmental triggers like allergens (e.g., pollen), irritants (e.g., soaps), or stress. Dry skin or infections can worsen flares.",
+        "treatment": "Use moisturizers to hydrate skin, avoid triggers, and apply topical corticosteroids for flares. Antihistamines reduce itching. For severe cases, phototherapy or immunosuppressants may help. Maintain a consistent skincare routine."
+    },
+    "white blood cell disease": {
+        "description": "White blood cell diseases affect the body’s immune cells, causing conditions like leukemia or leukopenia. Symptoms vary, including frequent infections, fatigue, or bruising, depending on whether counts are too high or low.",
+        "causes": "Caused by bone marrow disorders, infections, or chemotherapy. Genetic mutations (e.g., in leukemia) or autoimmune diseases can contribute. Vitamin deficiencies or severe infections may also affect white cell production.",
+        "treatment": "Treatment depends on the type: chemotherapy or targeted therapies for leukemia; growth factors for low counts. Address underlying causes like infections. Bone marrow transplants may be needed in severe cases."
+    },
+    "spondylolisthesis": {
+        "description": "Spondylolisthesis occurs when a vertebra slips forward over another, often in the lower back, causing pain, stiffness, or nerve symptoms like leg numbness. It can range from mild to severe.",
+        "causes": "Caused by a defect or fracture in the vertebra, often from trauma, repetitive stress (e.g., in athletes), or aging. Congenital abnormalities or arthritis can contribute. Genetics may increase risk.",
+        "treatment": "Physical therapy, pain relievers, and bracing help mild cases. Avoid aggravating activities. Severe cases with nerve compression may need surgery (e.g., spinal fusion). Maintain core strength to prevent progression."
+    },
+    "conjunctivitis due to virus": {
+        "description": "Viral conjunctivitis, or pink eye, is inflammation of the eye’s conjunctiva caused by a virus, leading to redness, itching, and watery discharge. It’s highly contagious and often accompanies a cold.",
+        "causes": "Caused by viruses like adenovirus, often spread through respiratory droplets or contact with infected surfaces. Poor hygiene, crowded settings, or sharing items like towels increase risk.",
+        "treatment": "It resolves on its own within 1-2 weeks. Use cool compresses and artificial tears for relief. Avoid touching eyes and wash hands frequently to prevent spread. Don’t share personal items."
+    }
+}

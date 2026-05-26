@@ -1,0 +1,3772 @@
+{
+  "anxiety and nervousness": [
+      "anxiety and nervousness",
+      "constant worry thoughts",
+      "racing heart stress",
+      "restless mind chatter",
+      "on edge sensation",
+      "nervous sweating palms",
+      "anxious stomach knots",
+      "tense muscles anxiety"
+  ],
+  "depression": [
+      "depression",
+      "persistent sadness mood",
+      "lost hobby enjoyment",
+      "hopeless future outlook",
+      "unexplained tearfulness",
+      "social isolation tendency",
+      "low daily energy",
+      "worthless self perception"
+  ],
+  "shortness of breath": [
+      "shortness of breath",
+      "hard to breathe",
+      "breathlessness",
+      "trouble breathing",
+      "gasping for air",
+      "cannot breathe deeply",
+      "tight breathing",
+      "shallow breaths"
+  ],
+  "depressive or psychotic symptoms": [
+      "depressive or psychotic symptoms",
+      "severe mood swings",
+      "hallucinations or delusions",
+      "deep emotional distress",
+      "disconnected reality feeling",
+      "extreme sadness episodes",
+      "irrational fear thoughts",
+      "unstable mental state"
+  ],
+  "sharp chest pain": [
+      "sharp chest pain",
+      "painful chest",
+      "stabbing chest pain",
+      "chest hurts sharply",
+      "sharp pain chest",
+      "chest stabbing sensation",
+      "acute chest pain",
+      "chest pain stab"
+  ],
+  "dizziness": [
+      "dizziness",
+      "feeling dizzy",
+      "lightheaded",
+      "spinning sensation",
+      "unsteady feeling",
+      "vertigo",
+      "faint feeling",
+      "woozy sensation"
+  ],
+  "insomnia": [
+      "insomnia",
+      "trouble sleeping",
+      "sleepless nights",
+      "cannot fall asleep",
+      "restless sleep",
+      "waking up often",
+      "poor sleep quality",
+      "no sleep onset"
+  ],
+  "abnormal involuntary movements": [
+      "abnormal involuntary movements",
+      "uncontrolled body jerks",
+      "twitching muscles",
+      "sudden limb spasms",
+      "involuntary shaking",
+      "erratic body motions",
+      "unwanted muscle tremors",
+      "spontaneous body twitches"
+  ],
+  "chest tightness": [
+      "chest tightness",
+      "tight chest",
+      "chest feels tight",
+      "pressure in chest",
+      "constricted chest",
+      "heavy chest sensation",
+      "chest constriction",
+      "chest pressure"
+  ],
+  "palpitations": [
+      "palpitations",
+      "heart racing",
+      "heart pounding",
+      "irregular heartbeat",
+      "heart fluttering",
+      "rapid heartbeats",
+      "heart skipping beats",
+      "heart thumping"
+  ],
+  "irregular heartbeat": [
+      "irregular heartbeat",
+      "uneven heart rhythm",
+      "skipping heartbeats",
+      "erratic pulse",
+      "heart rhythm issues",
+      "abnormal heart beats",
+      "fluttering heart rhythm",
+      "inconsistent heartbeat"
+  ],
+  "breathing fast": [
+      "breathing fast",
+      "rapid breathing",
+      "quick shallow breaths",
+      "fast breath pace",
+      "hurried breathing",
+      "accelerated breaths",
+      "panting sensation",
+      "speedy breathing"
+  ],
+  "hoarse voice": [
+      "hoarse voice",
+      "raspy voice",
+      "rough voice tone",
+      "scratchy voice",
+      "voice sounds strained",
+      "husky vocal quality",
+      "croaky voice",
+      "weakened voice"
+  ],
+  "sore throat": [
+      "sore throat",
+      "throat pain",
+      "painful throat",
+      "throat hurts",
+      "scratchy throat",
+      "raw throat",
+      "throat discomfort",
+      "throat soreness"
+  ],
+  "difficulty speaking": [
+      "difficulty speaking",
+      "trouble talking",
+      "speech difficulty",
+      "hard to speak",
+      "stumbling words",
+      "voice faltering",
+      "speech struggle",
+      "talking issues"
+  ],
+  "cough": [
+      "cough",
+      "coughing",
+      "persistent cough",
+      "dry cough",
+      "wet cough",
+      "hacking cough",
+      "coughing fits",
+      "chronic cough"
+  ],
+  "nasal congestion": [
+      "nasal congestion",
+      "stuffy nose",
+      "blocked nose",
+      "clogged nasal passages",
+      "nose feels stuffed",
+      "nasal blockage",
+      "congested sinuses",
+      "stuffed up nose"
+  ],
+  "throat swelling": [
+      "throat swelling",
+      "swollen throat",
+      "throat feels swollen",
+      "puffy throat",
+      "enlarged throat area",
+      "throat puffiness",
+      "swelling in throat",
+      "bulging throat"
+  ],
+  "diminished hearing": [
+      "diminished hearing",
+      "hearing loss",
+      "reduced hearing",
+      "muffled sounds",
+      "poor hearing ability",
+      "faint hearing",
+      "hearing difficulty",
+      "weakened hearing"
+  ],
+  "lump in throat": [
+      "lump in throat",
+      "throat lump sensation",
+      "feeling throat blockage",
+      "throat feels stuck",
+      "globus sensation",
+      "something in throat",
+      "throat obstruction feeling",
+      "choking throat sensation"
+  ],
+  "throat feels tight": [
+      "throat feels tight",
+      "tight throat",
+      "constricted throat",
+      "throat tightness",
+      "choking throat feeling",
+      "restricted throat",
+      "throat pressure",
+      "tense throat"
+  ],
+  "difficulty in swallowing": [
+      "difficulty in swallowing",
+      "trouble swallowing",
+      "hard to swallow",
+      "swallowing difficulty",
+      "painful swallowing",
+      "choking when swallowing",
+      "swallowing struggle",
+      "gulping issues"
+  ],
+  "skin swelling": [
+      "skin swelling",
+      "swollen skin",
+      "puffy skin",
+      "skin puffiness",
+      "raised skin areas",
+      "skin inflammation",
+      "swelling on skin",
+      "bloated skin"
+  ],
+  "retention of urine": [
+      "retention of urine",
+      "cannot urinate",
+      "urine holding",
+      "trouble urinating",
+      "blocked urine flow",
+      "urine retention",
+      "difficulty passing urine",
+      "stuck urine"
+  ],
+  "groin mass": [
+      "groin mass",
+      "lump in groin",
+      "groin swelling",
+      "mass in groin",
+      "groin bulge",
+      "swollen groin area",
+      "groin growth",
+      "bump in groin"
+  ],
+  "leg pain": [
+      "leg pain",
+      "pain in leg",
+      "leg hurts",
+      "aching leg",
+      "leg discomfort",
+      "sharp leg pain",
+      "leg soreness",
+      "throbbing leg"
+  ],
+  "hip pain": [
+      "hip pain",
+      "pain in hip",
+      "hip hurts",
+      "aching hip",
+      "hip discomfort",
+      "sharp hip pain",
+      "hip soreness",
+      "throbbing hip"
+  ],
+  "suprapubic pain": [
+      "suprapubic pain",
+      "pain above pubis",
+      "lower pelvic pain",
+      "suprapubic discomfort",
+      "aching pubic area",
+      "pubic region pain",
+      "sharp suprapubic pain",
+      "pubic area soreness"
+  ],
+  "blood in stool": [
+      "blood in stool",
+      "bloody stool",
+      "red stool",
+      "blood with bowel",
+      "stool with blood",
+      "rectal bleeding",
+      "blood in feces",
+      "bloody bowel movement"
+  ],
+  "lack of growth": [
+      "lack of growth",
+      "stunted growth",
+      "slow growth",
+      "delayed development",
+      "poor growth rate",
+      "growth failure",
+      "not growing",
+      "underdeveloped size"
+  ],
+  "emotional symptoms": [
+      "emotional symptoms",
+      "mood swings",
+      "emotional distress",
+      "unstable emotions",
+      "sudden mood changes",
+      "feeling overwhelmed",
+      "emotional ups downs",
+      "intense feelings"
+  ],
+  "elbow weakness": [
+      "elbow weakness",
+      "weak elbow",
+      "elbow lacks strength",
+      "feeble elbow",
+      "elbow fatigue",
+      "reduced elbow power",
+      "shaky elbow",
+      "elbow instability"
+  ],
+  "back weakness": [
+      "back weakness",
+      "weak back",
+      "back lacks strength",
+      "feeble back",
+      "back fatigue",
+      "reduced back power",
+      "shaky back",
+      "back instability"
+  ],
+  "pus in sputum": [
+      "pus in sputum",
+      "sputum with pus",
+      "yellow sputum",
+      "infected sputum",
+      "pus filled sputum",
+      "thick sputum pus",
+      "greenish sputum",
+      "sputum infection"
+  ],
+  "symptoms of the scrotum and testes": [
+      "symptoms of the scrotum and testes",
+      "scrotum discomfort",
+      "testes issues",
+      "scrotal abnormalities",
+      "testicular problems",
+      "scrotum pain",
+      "testes sensitivity",
+      "scrotal irregularities"
+  ],
+  "swelling of scrotum": [
+      "swelling of scrotum",
+      "swollen scrotum",
+      "puffy scrotum",
+      "scrotum enlargement",
+      "bloated scrotum",
+      "scrotal swelling",
+      "swollen testicles",
+      "scrotum puffiness"
+  ],
+  "pain in testicles": [
+      "pain in testicles",
+      "testicular pain",
+      "testicles hurt",
+      "aching testicles",
+      "sharp testicular pain",
+      "testicle discomfort",
+      "sore testicles",
+      "testicular soreness"
+  ],
+  "flatulence": [
+      "flatulence",
+      "excessive gas",
+      "passing gas",
+      "bloated feeling",
+      "gassy stomach",
+      "frequent farting",
+      "abdominal gas",
+      "gas discomfort"
+  ],
+  "pus draining from ear": [
+      "pus draining from ear",
+      "ear pus discharge",
+      "yellow ear drainage",
+      "infected ear fluid",
+      "pus from ear",
+      "ear infection drainage",
+      "oozing ear pus",
+      "ear discharge pus"
+  ],
+  "jaundice": [
+      "jaundice",
+      "yellow skin",
+      "yellow eyes",
+      "skin yellowing",
+      "yellowish complexion",
+      "eye yellowing",
+      "jaundiced appearance",
+      "yellow tinted skin"
+  ],
+  "mass in scrotum": [
+      "mass in scrotum",
+      "scrotum lump",
+      "lump in scrotum",
+      "scrotal mass",
+      "scrotum bulge",
+      "growth in scrotum",
+      "scrotal growth",
+      "bump in scrotum"
+  ],
+  "white discharge from eye": [
+      "white discharge from eye",
+      "eye white discharge",
+      "pus from eye",
+      "white eye fluid",
+      "eye discharge",
+      "sticky eye pus",
+      "white eye secretion",
+      "eye mucus"
+  ],
+  "irritable infant": [
+      "irritable infant",
+      "fussy baby",
+      "cranky infant",
+      "restless baby",
+      "irritable baby",
+      "crying infant",
+      "unsettled infant",
+      "agitated baby"
+  ],
+  "abusing alcohol": [
+      "abusing alcohol",
+      "excessive drinking",
+      "alcohol misuse",
+      "heavy drinking",
+      "binge drinking",
+      "alcohol dependence",
+      "drinking problem",
+      "overuse alcohol"
+  ],
+  "fainting": [
+      "fainting",
+      "passing out",
+      "losing consciousness",
+      "blacking out",
+      "sudden collapse",
+      "faint spell",
+      "syncope episode",
+      "brief unconsciousness"
+  ],
+  "hostile behavior": [
+      "hostile behavior",
+      "aggressive actions",
+      "angry outbursts",
+      "confrontational attitude",
+      "violent tendencies",
+      "hostility displays",
+      "belligerent behavior",
+      "irritable aggression"
+  ],
+  "drug abuse": [
+      "drug abuse",
+      "substance misuse",
+      "drug addiction",
+      "illegal drug use",
+      "overusing drugs",
+      "drug dependency",
+      "substance abuse",
+      "narcotic overuse"
+  ],
+  "sharp abdominal pain": [
+      "sharp abdominal pain",
+      "stabbing stomach pain",
+      "sharp belly pain",
+      "acute abdominal pain",
+      "stomach hurts sharply",
+      "abdominal stabbing sensation",
+      "severe stomach pain",
+      "sharp gut pain"
+  ],
+  "feeling ill": [
+      "feeling ill",
+      "feeling sick",
+      "unwell sensation",
+      "general malaise",
+      "sickly feeling",
+      "poor health sensation",
+      "feeling under weather",
+      "overall sickness"
+  ],
+  "bones are painful": [
+      "bones are painful",
+      "painful bones",
+      "bone pain",
+      "aching bones",
+      "bone discomfort",
+      "sharp bone pain",
+      "sore bones",
+      "throbbing bones"
+  ],
+  "vomiting": [
+      "vomiting",
+      "throwing up",
+      "nauseous vomiting",
+      "stomach ejection",
+      "puking sensation",
+      "regurgitating food",
+      "violent vomiting",
+      "sick stomach"
+  ],
+  "headache": [
+      "headache",
+      "pain in head",
+      "head hurts",
+      "aching head",
+      "throbbing head",
+      "head pain",
+      "pounding head",
+      "head discomfort"
+  ],
+  "nausea": [
+      "nausea",
+      "feeling nauseous",
+      "queasy stomach",
+      "sick feeling",
+      "stomach upset",
+      "nauseated sensation",
+      "gagging feeling",
+      "dizzy nausea"
+  ],
+  "diarrhea": [
+      "diarrhea",
+      "loose stools",
+      "frequent bowel movements",
+      "runny stool",
+      "watery stool",
+      "urgent bowel",
+      "diarrheal episodes",
+      "loose bowel"
+  ],
+  "vaginal itching": [
+      "vaginal itching",
+      "itchy vagina",
+      "vaginal irritation",
+      "itching in vagina",
+      "vaginal discomfort",
+      "scratchy vaginal area",
+      "vaginal itch sensation",
+      "irritated vaginal skin"
+  ],
+  "vaginal dryness": [
+      "vaginal dryness",
+      "dry vagina",
+      "vaginal discomfort",
+      "lack vaginal moisture",
+      "vaginal aridness",
+      "dry vaginal sensation",
+      "vaginal lubrication lack",
+      "parched vaginal area"
+  ],
+  "painful urination": [
+      "painful urination",
+      "burning urination",
+      "pain when urinating",
+      "stinging urination",
+      "urine pain",
+      "discomfort urinating",
+      "sharp urine pain",
+      "urination burning"
+  ],
+  "involuntary urination": [
+      "involuntary urination",
+      "urine leakage",
+      "uncontrolled urination",
+      "bladder leakage",
+      "accidental urination",
+      "urine dribbling",
+      "incontinence issues",
+      "unintentional peeing"
+  ],
+  "pain during intercourse": [
+      "pain during intercourse",
+      "painful sex",
+      "discomfort during sex",
+      "sexual intercourse pain",
+      "aching during intimacy",
+      "sore intercourse",
+      "painful intimacy",
+      "sex discomfort"
+  ],
+  "frequent urination": [
+      "frequent urination",
+      "urinating often",
+      "constant urination",
+      "frequent bathroom trips",
+      "overactive bladder",
+      "regular urination",
+      "persistent urination need",
+      "often peeing"
+  ],
+  "lower abdominal pain": [
+      "lower abdominal pain",
+      "pain in lower abdomen",
+      "lower belly pain",
+      "lower stomach hurts",
+      "cramping lower abdomen",
+      "lower abdomen discomfort",
+      "sharp lower belly",
+      "aching lower stomach"
+  ],
+  "vaginal discharge": [
+      "vaginal discharge",
+      "abnormal vaginal fluid",
+      "vaginal secretion",
+      "unusual vaginal discharge",
+      "vaginal mucus",
+      "discharge from vagina",
+      "vaginal flow",
+      "odd vaginal fluid"
+  ],
+  "blood in urine": [
+      "blood in urine",
+      "bloody urine",
+      "red urine",
+      "urine with blood",
+      "hematuria",
+      "blood tinged urine",
+      "pink urine",
+      "urine blood streaks"
+  ],
+  "hot flashes": [
+      "hot flashes",
+      "sudden heat waves",
+      "body heat surges",
+      "flushing sensation",
+      "warmth bursts",
+      "hot flush episodes",
+      "sweating heat waves",
+      "intense warmth"
+  ],
+  "intermenstrual bleeding": [
+      "intermenstrual bleeding",
+      "bleeding between periods",
+      "mid-cycle bleeding",
+      "spotting between periods",
+      "irregular menstrual blood",
+      "unexpected period blood",
+      "cycle bleeding",
+      "non-period bleeding"
+  ],
+  "hand or finger pain": [
+      "hand or finger pain",
+      "pain in hand",
+      "finger pain",
+      "aching hand",
+      "sore fingers",
+      "hand discomfort",
+      "sharp finger pain",
+      "throbbing hand"
+  ],
+  "wrist pain": [
+      "wrist pain",
+      "pain in wrist",
+      "wrist hurts",
+      "aching wrist",
+      "sore wrist",
+      "wrist discomfort",
+      "sharp wrist pain",
+      "throbbing wrist"
+  ],
+  "hand or finger swelling": [
+      "hand or finger swelling",
+      "swollen hand",
+      "puffy fingers",
+      "hand puffiness",
+      "finger swelling",
+      "bloated hand",
+      "swollen fingers",
+      "hand inflammation"
+  ],
+  "arm pain": [
+      "arm pain",
+      "pain in arm",
+      "arm hurts",
+      "aching arm",
+      "sore arm",
+      "arm discomfort",
+      "sharp arm pain",
+      "throbbing arm"
+  ],
+  "wrist swelling": [
+      "wrist swelling",
+      "swollen wrist",
+      "puffy wrist",
+      "wrist puffiness",
+      "bloated wrist",
+      "wrist inflammation",
+      "swelling in wrist",
+      "enlarged wrist"
+  ],
+  "arm stiffness or tightness": [
+      "arm stiffness or tightness",
+      "stiff arm",
+      "tight arm",
+      "arm rigidity",
+      "restricted arm movement",
+      "arm tension",
+      "rigid arm",
+      "arm inflexibility"
+  ],
+  "arm swelling": [
+      "arm swelling",
+      "swollen arm",
+      "puffy arm",
+      "arm puffiness",
+      "bloated arm",
+      "arm inflammation",
+      "swelling in arm",
+      "enlarged arm"
+  ],
+  "hand or finger stiffness or tightness": [
+      "hand or finger stiffness or tightness",
+      "stiff hand",
+      "tight fingers",
+      "hand rigidity",
+      "finger stiffness",
+      "restricted hand movement",
+      "tense fingers",
+      "rigid hand"
+  ],
+  "wrist stiffness or tightness": [
+      "wrist stiffness or tightness",
+      "stiff wrist",
+      "tight wrist",
+      "wrist rigidity",
+      "restricted wrist movement",
+      "tense wrist",
+      "rigid wrist",
+      "wrist inflexibility"
+  ],
+  "lip swelling": [
+      "lip swelling",
+      "swollen lips",
+      "puffy lips",
+      "lip puffiness",
+      "bloated lips",
+      "lip inflammation",
+      "swelling on lips",
+      "enlarged lips"
+  ],
+  "toothache": [
+      "toothache",
+      "pain in tooth",
+      "tooth pain",
+      "aching tooth",
+      "sore tooth",
+      "tooth discomfort",
+      "sharp tooth pain",
+      "throbbing tooth"
+  ],
+  "abnormal appearing skin": [
+      "abnormal appearing skin",
+      "unusual skin look",
+      "odd skin texture",
+      "irregular skin",
+      "strange skin appearance",
+      "abnormal skin color",
+      "weird skin pattern",
+      "unhealthy skin look"
+  ],
+  "skin lesion": [
+      "skin lesion",
+      "skin abnormality",
+      "unusual skin mark",
+      "skin sore",
+      "abnormal skin spot",
+      "skin growth",
+      "irregular skin patch",
+      "skin damage"
+  ],
+  "acne or pimples": [
+      "acne or pimples",
+      "facial acne",
+      "skin pimples",
+      "breakouts on skin",
+      "facial blemishes",
+      "pimple outbreaks",
+      "skin zits",
+      "acne spots"
+  ],
+  "dry lips": [
+      "dry lips",
+      "chapped lips",
+      "cracked lips",
+      "parched lips",
+      "lip dryness",
+      "flaky lips",
+      "dry mouth lips",
+      "rough lips"
+  ],
+  "facial pain": [
+      "facial pain",
+      "pain in face",
+      "face hurts",
+      "aching face",
+      "sore face",
+      "face discomfort",
+      "sharp facial pain",
+      "throbbing face"
+  ],
+  "mouth ulcer": [
+      "mouth ulcer",
+      "oral sore",
+      "mouth sore",
+      "ulcer in mouth",
+      "painful mouth sore",
+      "canker sore",
+      "sore inside mouth",
+      "oral ulcer"
+  ],
+  "skin growth": [
+      "skin growth",
+      "unusual skin bump",
+      "skin protrusion",
+      "growth on skin",
+      "skin mass",
+      "abnormal skin growth",
+      "skin lump",
+      "raised skin area"
+  ],
+  "eye deviation": [
+      "eye deviation",
+      "misaligned eyes",
+      "eyes off center",
+      "uneven eye position",
+      "eye misalignment",
+      "strabismus",
+      "crooked eye look",
+      "eyes not aligned"
+  ],
+  "diminished vision": [
+      "diminished vision",
+      "blurry vision",
+      "poor eyesight",
+      "reduced vision",
+      "fuzzy sight",
+      "weak vision",
+      "vision loss",
+      "unclear sight"
+  ],
+  "double vision": [
+      "double vision",
+      "seeing double",
+      "dual images",
+      "overlapping vision",
+      "double sight",
+      "diplopia",
+      "twin images",
+      "split vision"
+  ],
+  "cross-eyed": [
+      "cross-eyed",
+      "eyes crossed",
+      "misaligned eye gaze",
+      "strabismus condition",
+      "crossed eye look",
+      "eyes inward",
+      "crooked eye alignment",
+      "eye crossing"
+  ],
+  "symptoms of eye": [
+      "symptoms of eye",
+      "eye discomfort",
+      "unusual eye feeling",
+      "eye issues",
+      "odd eye sensation",
+      "eye abnormalities",
+      "vision problems",
+      "eye irritation"
+  ],
+  "pain in eye": [
+      "pain in eye",
+      "eye pain",
+      "aching eye",
+      "sore eye",
+      "eye hurts",
+      "sharp eye pain",
+      "eye discomfort",
+      "throbbing eye"
+  ],
+  "eye moves abnormally": [
+      "eye moves abnormally",
+      "uncontrolled eye movement",
+      "erratic eye motion",
+      "eye twitching",
+      "abnormal eye drift",
+      "jerky eye movement",
+      "unsteady eye motion",
+      "eye shaking"
+  ],
+  "abnormal movement of eyelid": [
+      "abnormal movement of eyelid",
+      "eyelid twitching",
+      "uncontrolled eyelid motion",
+      "eyelid spasms",
+      "erratic eyelid movement",
+      "eyelid fluttering",
+      "jerky eyelid",
+      "spasming eyelid"
+  ],
+  "foreign body sensation in eye": [
+      "foreign body sensation in eye",
+      "something in eye",
+      "eye irritation",
+      "gritty eye feeling",
+      "foreign eye sensation",
+      "scratchy eye",
+      "eye debris feeling",
+      "irritated eye"
+  ],
+  "irregular appearing scalp": [
+      "irregular appearing scalp",
+      "unusual scalp look",
+      "odd scalp texture",
+      "abnormal scalp",
+      "strange scalp appearance",
+      "scalp irregularities",
+      "unhealthy scalp look",
+      "weird scalp pattern"
+  ],
+  "swollen lymph nodes": [
+      "swollen lymph nodes",
+      "puffy lymph nodes",
+      "enlarged lymph glands",
+      "swollen glands",
+      "lymph node swelling",
+      "bloated lymph nodes",
+      "raised lymph nodes",
+      "lymph gland puffiness"
+  ],
+  "back pain": [
+      "back pain",
+      "pain in back",
+      "back hurts",
+      "aching back",
+      "sore back",
+      "back discomfort",
+      "sharp back pain",
+      "throbbing back"
+  ],
+  "neck pain": [
+      "neck pain",
+      "pain in neck",
+      "neck hurts",
+      "aching neck",
+      "sore neck",
+      "neck discomfort",
+      "sharp neck pain",
+      "throbbing neck"
+  ],
+  "low back pain": [
+      "low back pain",
+      "pain in lower back",
+      "lower back hurts",
+      "aching lower back",
+      "sore lower back",
+      "lower back discomfort",
+      "sharp lower back",
+      "throbbing lower back"
+  ],
+  "pain of the anus": [
+      "pain of the anus",
+      "anal pain",
+      "anus hurts",
+      "aching anus",
+      "sore anus",
+      "anal discomfort",
+      "sharp anal pain",
+      "throbbing anus"
+  ],
+  "pain during pregnancy": [
+      "pain during pregnancy",
+      "pregnancy discomfort",
+      "pregnant belly pain",
+      "pain while pregnant",
+      "pregnancy aches",
+      "sharp pregnancy pain",
+      "sore pregnant abdomen",
+      "pregnancy pelvic pain"
+  ],
+  "pelvic pain": [
+      "pelvic pain",
+      "pain in pelvis",
+      "pelvis hurts",
+      "aching pelvis",
+      "sore pelvis",
+      "pelvic discomfort",
+      "sharp pelvic pain",
+      "throbbing pelvis"
+  ],
+  "impotence": [
+      "impotence",
+      "erectile dysfunction",
+      "difficulty maintaining erection",
+      "no erection",
+      "weak erection",
+      "sexual performance issues",
+      "failure to erect",
+      "loss of erection"
+  ],
+  "infant spitting up": [
+      "infant spitting up",
+      "baby spit up",
+      "infant regurgitation",
+      "baby vomiting milk",
+      "spitting after feeding",
+      "infant milk reflux",
+      "baby burping fluid",
+      "infant spit episodes"
+  ],
+  "vomiting blood": [
+      "vomiting blood",
+      "bloody vomit",
+      "blood in vomit",
+      "hematemesis",
+      "red vomit",
+      "vomiting red fluid",
+      "blood tinged vomit",
+      "coughing up blood"
+  ],
+  "regurgitation": [
+      "regurgitation",
+      "food coming up",
+      "stomach contents reflux",
+      "undigested food return",
+      "backward food flow",
+      "esophageal reflux",
+      "spitting up food",
+      "gastric regurgitation"
+  ],
+  "burning abdominal pain": [
+      "burning abdominal pain",
+      "stomach burning pain",
+      "burning belly sensation",
+      "fiery abdominal pain",
+      "gut burning",
+      "abdominal heat pain",
+      "stinging stomach pain",
+      "burning gut discomfort"
+  ],
+  "restlessness": [
+      "restlessness",
+      "feeling restless",
+      "cannot stay still",
+      "agitated state",
+      "fidgety behavior",
+      "uneasy sensation",
+      "constant movement urge",
+      "nervous agitation"
+  ],
+  "symptoms of infants": [
+      "symptoms of infants",
+      "baby discomfort",
+      "infant distress",
+      "unusual baby behavior",
+      "infant health issues",
+      "baby fussiness",
+      "newborn symptoms",
+      "infant irregularities"
+  ],
+  "wheezing": [
+      "wheezing",
+      "whistling breath",
+      "high pitched breathing",
+      "wheezy respiration",
+      "breathing noise",
+      "chest whistling",
+      "noisy breath sound",
+      "respiratory wheeze"
+  ],
+  "peripheral edema": [
+      "peripheral edema",
+      "swollen limbs",
+      "leg swelling",
+      "ankle puffiness",
+      "fluid in limbs",
+      "edema in legs",
+      "puffy feet",
+      "swollen extremities"
+  ],
+  "neck mass": [
+      "neck mass",
+      "lump in neck",
+      "neck swelling",
+      "mass on neck",
+      "neck bulge",
+      "swollen neck area",
+      "neck growth",
+      "bump in neck"
+  ],
+  "ear pain": [
+      "ear pain",
+      "pain in ear",
+      "ear hurts",
+      "aching ear",
+      "sore ear",
+      "ear discomfort",
+      "sharp ear pain",
+      "throbbing ear"
+  ],
+  "jaw swelling": [
+      "jaw swelling",
+      "swollen jaw",
+      "puffy jaw",
+      "jaw puffiness",
+      "bloated jaw",
+      "jaw inflammation",
+      "swelling in jaw",
+      "enlarged jaw"
+  ],
+  "mouth dryness": [
+      "mouth dryness",
+      "dry mouth",
+      "parched mouth",
+      "no saliva",
+      "thirsty mouth",
+      "mouth feels dry",
+      "sticky mouth",
+      "arid mouth"
+  ],
+  "neck swelling": [
+      "neck swelling",
+      "swollen neck",
+      "puffy neck",
+      "neck puffiness",
+      "bloated neck",
+      "neck inflammation",
+      "swelling on neck",
+      "enlarged neck"
+  ],
+  "knee pain": [
+      "knee pain",
+      "pain in knee",
+      "knee hurts",
+      "aching knee",
+      "sore knee",
+      "knee discomfort",
+      "sharp knee pain",
+      "throbbing knee"
+  ],
+  "foot or toe pain": [
+      "foot or toe pain",
+      "pain in foot",
+      "toe pain",
+      "aching foot",
+      "sore toes",
+      "foot discomfort",
+      "sharp toe pain",
+      "throbbing foot"
+  ],
+  "bowlegged or knock-kneed": [
+      "bowlegged or knock-kneed",
+      "legs curved outward",
+      "knees touching inward",
+      "bowed legs",
+      "knock knee condition",
+      "curved leg alignment",
+      "legs bent inward",
+      "abnormal leg shape"
+  ],
+  "ankle pain": [
+      "ankle pain",
+      "pain in ankle",
+      "ankle hurts",
+      "aching ankle",
+      "sore ankle",
+      "ankle discomfort",
+      "sharp ankle pain",
+      "throbbing ankle"
+  ],
+  "knee weakness": [
+      "knee weakness",
+      "weak knee",
+      "knee lacks strength",
+      "feeble knee",
+      "knee fatigue",
+      "shaky knee",
+      "reduced knee power",
+      "knee instability"
+  ],
+  "elbow pain": [
+      "elbow pain",
+      "pain in elbow",
+      "elbow hurts",
+      "aching elbow",
+      "sore elbow",
+      "elbow discomfort",
+      "sharp elbow pain",
+      "throbbing elbow"
+  ],
+  "knee swelling": [
+      "knee swelling",
+      "swollen knee",
+      "puffy knee",
+      "knee puffiness",
+      "bloated knee",
+      "knee inflammation",
+      "swelling in knee",
+      "enlarged knee"
+  ],
+  "skin moles": [
+      "skin moles",
+      "unusual skin spots",
+      "dark skin marks",
+      "moles on skin",
+      "pigmented skin spots",
+      "skin blemishes",
+      "brown skin dots",
+      "abnormal moles"
+  ],
+  "knee lump or mass": [
+      "knee lump or mass",
+      "lump on knee",
+      "knee swelling",
+      "mass in knee",
+      "knee bulge",
+      "swollen knee area",
+      "knee growth",
+      "bump on knee"
+  ],
+  "weight gain": [
+      "weight gain",
+      "gaining weight",
+      "increased body weight",
+      "body mass increase",
+      "extra pounds",
+      "weight increase",
+      "heavier body",
+      "added weight"
+  ],
+  "problems with movement": [
+      "problems with movement",
+      "difficulty moving",
+      "movement issues",
+      "restricted motion",
+      "trouble walking",
+      "impaired mobility",
+      "motion problems",
+      "limited movement"
+  ],
+  "knee stiffness or tightness": [
+      "knee stiffness or tightness",
+      "stiff knee",
+      "tight knee",
+      "knee rigidity",
+      "restricted knee movement",
+      "tense knee",
+      "rigid knee",
+      "knee inflexibility"
+  ],
+  "leg swelling": [
+      "leg swelling",
+      "swollen leg",
+      "puffy leg",
+      "leg puffiness",
+      "bloated leg",
+      "leg inflammation",
+      "swelling in leg",
+      "enlarged leg"
+  ],
+  "foot or toe swelling": [
+      "foot or toe swelling",
+      "swollen foot",
+      "puffy toes",
+      "foot puffiness",
+      "toe swelling",
+      "bloated foot",
+      "swollen toes",
+      "foot inflammation"
+  ],
+  "heartburn": [
+      "heartburn",
+      "chest burning",
+      "acid reflux",
+      "burning throat",
+      "stomach acid burn",
+      "esophageal burning",
+      "heartburn sensation",
+      "reflux discomfort"
+  ],
+  "smoking problems": [
+      "smoking problems",
+      "smoking addiction",
+      "nicotine dependence",
+      "trouble quitting smoking",
+      "smoking cravings",
+      "cigarette overuse",
+      "smoking health issues",
+      "tobacco addiction"
+  ],
+  "muscle pain": [
+      "muscle pain",
+      "pain in muscles",
+      "muscle hurts",
+      "aching muscles",
+      "sore muscles",
+      "muscle discomfort",
+      "sharp muscle pain",
+      "throbbing muscles"
+  ],
+  "infant feeding problem": [
+      "infant feeding problem",
+      "baby feeding issues",
+      "difficulty feeding baby",
+      "infant not eating",
+      "feeding trouble",
+      "baby refuses food",
+      "poor infant feeding",
+      "newborn feeding difficulty"
+  ],
+  "recent weight loss": [
+      "recent weight loss",
+      "losing weight",
+      "unexplained weight drop",
+      "sudden weight loss",
+      "body mass decrease",
+      "rapid weight reduction",
+      "weight dropping",
+      "unintentional weight loss"
+  ],
+  "problems with shape or size of breast": [
+      "problems with shape or size of breast",
+      "breast shape issues",
+      "unusual breast size",
+      "breast asymmetry",
+      "irregular breast shape",
+      "breast size concerns",
+      "abnormal breast form",
+      "breast deformity"
+  ],
+  "underweight": [
+      "underweight",
+      "low body weight",
+      "too thin",
+      "insufficient weight",
+      "skinny frame",
+      "below normal weight",
+      "thin physique",
+      "weight too low"
+  ],
+  "difficulty eating": [
+      "difficulty eating",
+      "trouble eating",
+      "hard to eat",
+      "eating difficulty",
+      "painful eating",
+      "choking while eating",
+      "eating struggle",
+      "swallowing food issues"
+  ],
+  "scanty menstrual flow": [
+      "scanty menstrual flow",
+      "light periods",
+      "minimal menstrual bleeding",
+      "sparse period flow",
+      "low menstrual volume",
+      "thin period blood",
+      "reduced menstrual flow",
+      "light menstruation"
+  ],
+  "vaginal pain": [
+      "vaginal pain",
+      "pain in vagina",
+      "vagina hurts",
+      "aching vagina",
+      "sore vagina",
+      "vaginal discomfort",
+      "sharp vaginal pain",
+      "throbbing vagina"
+  ],
+  "vaginal redness": [
+      "vaginal redness",
+      "red vagina",
+      "vaginal inflammation",
+      "irritated vaginal skin",
+      "red vaginal area",
+      "vaginal irritation",
+      "inflamed vagina",
+      "redness in vagina"
+  ],
+  "vulvar irritation": [
+      "vulvar irritation",
+      "itchy vulva",
+      "vulvar discomfort",
+      "irritated vulvar skin",
+      "vulva soreness",
+      "vulvar redness",
+      "scratchy vulva",
+      "vulvar itch sensation"
+  ],
+  "weakness": [
+      "weakness",
+      "feeling weak",
+      "body weakness",
+      "lack of strength",
+      "weak limbs",
+      "general weakness",
+      "physical fatigue",
+      "low energy strength"
+  ],
+  "decreased heart rate": [
+      "decreased heart rate",
+      "slow heartbeat",
+      "low pulse rate",
+      "bradycardia",
+      "sluggish heart rhythm",
+      "reduced heartbeats",
+      "slow heart pace",
+      "weak pulse"
+  ],
+  "increased heart rate": [
+      "increased heart rate",
+      "fast heartbeat",
+      "rapid pulse",
+      "tachycardia",
+      "racing heart",
+      "quick heart rhythm",
+      "speedy heartbeats",
+      "high pulse rate"
+  ],
+  "bleeding or discharge from nipple": [
+      "bleeding or discharge from nipple",
+      "nipple bleeding",
+      "nipple discharge",
+      "blood from nipple",
+      "unusual nipple fluid",
+      "nipple secretion",
+      "leaking nipple",
+      "bloody nipple discharge"
+  ],
+  "ringing in ear": [
+      "ringing in ear",
+      "ear ringing",
+      "tinnitus",
+      "buzzing in ear",
+      "humming ear sound",
+      "ear noise",
+      "persistent ear ringing",
+      "whistling ear"
+  ],
+  "plugged feeling in ear": [
+      "plugged feeling in ear",
+      "blocked ear",
+      "clogged ear sensation",
+      "ear feels full",
+      "muffled ear",
+      "stuffed ear",
+      "ear congestion",
+      "full ear feeling"
+  ],
+  "itchy ear(s)": [
+      "itchy ear(s)",
+      "ear itching",
+      "scratchy ear",
+      "itch in ear",
+      "irritated ear",
+      "ear tickling",
+      "itchy ear canal",
+      "ear irritation"
+  ],
+  "frontal headache": [
+      "frontal headache",
+      "forehead pain",
+      "pain in forehead",
+      "frontal head ache",
+      "throbbing forehead",
+      "forehead discomfort",
+      "sharp forehead pain",
+      "aching forehead"
+  ],
+  "fluid in ear": [
+      "fluid in ear",
+      "ear fluid",
+      "liquid in ear",
+      "ear drainage",
+      "wet ear sensation",
+      "fluid behind eardrum",
+      "ear fullness",
+      "ear liquid buildup"
+  ],
+  "neck stiffness or tightness": [
+      "neck stiffness or tightness",
+      "stiff neck",
+      "tight neck",
+      "neck rigidity",
+      "restricted neck movement",
+      "tense neck",
+      "rigid neck",
+      "neck inflexibility"
+  ],
+  "spots or clouds in vision": [
+      "spots or clouds in vision",
+      "floaters in eyes",
+      "vision spots",
+      "cloudy vision",
+      "dark eye spots",
+      "vision clouds",
+      "specks in sight",
+      "blurry eye patches"
+  ],
+  "eye redness": [
+      "eye redness",
+      "red eyes",
+      "bloodshot eyes",
+      "irritated red eyes",
+      "eye inflammation",
+      "red eye appearance",
+      "pink eyes",
+      "inflamed eye redness"
+  ],
+  "lacrimation": [
+      "lacrimation",
+      "tearing eyes",
+      "watery eyes",
+      "excessive tears",
+      "eye watering",
+      "constant tearing",
+      "runny eyes",
+      "tearful eyes"
+  ],
+  "itchiness of eye": [
+      "itchiness of eye",
+      "itchy eyes",
+      "eye itching",
+      "scratchy eyes",
+      "irritated eye itch",
+      "eye discomfort itch",
+      "itchy eye sensation",
+      "eye irritation"
+  ],
+  "blindness": [
+      "blindness",
+      "loss of vision",
+      "no sight",
+      "complete vision loss",
+      "blind eyes",
+      "total darkness",
+      "vision absence",
+      "sightless condition"
+  ],
+  "eye burns or stings": [
+      "eye burns or stings",
+      "burning eyes",
+      "stinging eyes",
+      "eye burning sensation",
+      "eyes feel burnt",
+      "sharp eye sting",
+      "irritated eye burn",
+      "eye sting pain"
+  ],
+  "itchy eyelid": [
+      "itchy eyelid",
+      "eyelid itching",
+      "scratchy eyelid",
+      "itch on eyelid",
+      "irritated eyelid",
+      "eyelid tickling",
+      "itchy lid sensation",
+      "eyelid irritation"
+  ],
+  "feeling cold": [
+      "feeling cold",
+      "chilly sensation",
+      "cold body feeling",
+      "shivering feeling",
+      "freezing sensation",
+      "body feels cold",
+      "cold discomfort",
+      "icy feeling"
+  ],
+  "decreased appetite": [
+      "decreased appetite",
+      "loss of appetite",
+      "no hunger",
+      "reduced food desire",
+      "low appetite",
+      "not wanting food",
+      "appetite drop",
+      "poor hunger"
+  ],
+  "excessive appetite": [
+      "excessive appetite",
+      "increased hunger",
+      "constant hunger",
+      "overactive appetite",
+      "craving food",
+      "high food desire",
+      "ravenous feeling",
+      "insatiable hunger"
+  ],
+  "excessive anger": [
+      "excessive anger",
+      "intense anger",
+      "uncontrolled rage",
+      "extreme irritability",
+      "frequent anger outbursts",
+      "overwhelming anger",
+      "severe temper",
+      "angry episodes"
+  ],
+  "loss of sensation": [
+      "loss of sensation",
+      "numbness",
+      "no feeling",
+      "sensation absence",
+      "tingling loss",
+      "deadened nerves",
+      "feeling loss",
+      "numb sensation"
+  ],
+  "focal weakness": [
+      "focal weakness",
+      "localized weakness",
+      "specific muscle weakness",
+      "weak spot",
+      "targeted weak area",
+      "partial weakness",
+      "isolated fatigue",
+      "regional weakness"
+  ],
+  "slurring words": [
+      "slurring words",
+      "slurred speech",
+      "unclear speech",
+      "mumbled words",
+      "speech slurring",
+      "garbled talking",
+      "blurred speech",
+      "incoherent words"
+  ],
+  "symptoms of the face": [
+      "symptoms of the face",
+      "facial discomfort",
+      "unusual face feeling",
+      "face issues",
+      "odd facial sensation",
+      "facial abnormalities",
+      "face irritation",
+      "facial problems"
+  ],
+  "disturbance of memory": [
+      "disturbance of memory",
+      "memory issues",
+      "forgetfulness",
+      "memory lapses",
+      "trouble remembering",
+      "impaired memory",
+      "memory problems",
+      "poor recall"
+  ],
+  "paresthesia": [
+      "paresthesia",
+      "tingling sensation",
+      "pins and needles",
+      "numb tingling",
+      "prickling feeling",
+      "burning tingling",
+      "skin crawling",
+      "electric sensation"
+  ],
+  "side pain": [
+      "side pain",
+      "pain in side",
+      "side hurts",
+      "aching side",
+      "sore side",
+      "side discomfort",
+      "sharp side pain",
+      "throbbing side"
+  ],
+  "fever": [
+      "fever",
+      "high temperature",
+      "feeling feverish",
+      "hot body",
+      "elevated temperature",
+      "feverish sensation",
+      "body heat",
+      "running fever"
+  ],
+  "shoulder pain": [
+      "shoulder pain",
+      "pain in shoulder",
+      "shoulder hurts",
+      "aching shoulder",
+      "sore shoulder",
+      "shoulder discomfort",
+      "sharp shoulder pain",
+      "throbbing shoulder"
+  ],
+  "shoulder stiffness or tightness": [
+      "shoulder stiffness or tightness",
+      "stiff shoulder",
+      "tight shoulder",
+      "shoulder rigidity",
+      "restricted shoulder movement",
+      "tense shoulder",
+      "rigid shoulder",
+      "shoulder inflexibility"
+  ],
+  "shoulder weakness": [
+      "shoulder weakness",
+      "weak shoulder",
+      "shoulder lacks strength",
+      "feeble shoulder",
+      "shaky shoulder",
+      "reduced shoulder power",
+      "shoulder fatigue",
+      "shoulder instability"
+  ],
+  "arm cramps or spasms": [
+      "arm cramps or spasms",
+      "arm muscle cramps",
+      "spasming arm",
+      "arm muscle spasms",
+      "cramping arm",
+      "arm twitching",
+      "sudden arm cramps",
+      "arm muscle tightening"
+  ],
+  "shoulder swelling": [
+      "shoulder swelling",
+      "swollen shoulder",
+      "puffy shoulder",
+      "shoulder puffiness",
+      "bloated shoulder",
+      "shoulder inflammation",
+      "swelling in shoulder",
+      "enlarged shoulder"
+  ],
+  "tongue lesions": [
+      "tongue lesions",
+      "tongue sores",
+      "lesions on tongue",
+      "tongue ulcers",
+      "sore tongue spots",
+      "tongue abnormalities",
+      "tongue blisters",
+      "irregular tongue patches"
+  ],
+  "leg cramps or spasms": [
+      "leg cramps or spasms",
+      "leg muscle cramps",
+      "spasming leg",
+      "leg muscle spasms",
+      "cramping leg",
+      "leg twitching",
+      "sudden leg cramps",
+      "leg muscle tightening"
+  ],
+  "abnormal appearing tongue": [
+      "abnormal appearing tongue",
+      "unusual tongue look",
+      "odd tongue texture",
+      "irregular tongue",
+      "strange tongue appearance",
+      "abnormal tongue color",
+      "weird tongue pattern",
+      "unhealthy tongue"
+  ],
+  "ache all over": [
+      "ache all over",
+      "body wide ache",
+      "general body pain",
+      "whole body hurts",
+      "total body soreness",
+      "full body discomfort",
+      "widespread aching",
+      "everywhere pain"
+  ],
+  "lower body pain": [
+      "lower body pain",
+      "pain in lower body",
+      "lower body hurts",
+      "aching lower body",
+      "sore lower body",
+      "lower body discomfort",
+      "sharp lower pain",
+      "throbbing lower body"
+  ],
+  "problems during pregnancy": [
+      "problems during pregnancy",
+      "pregnancy complications",
+      "pregnant health issues",
+      "pregnancy discomfort",
+      "issues while pregnant",
+      "pregnancy problems",
+      "abnormal pregnancy symptoms",
+      "pregnant complications"
+  ],
+  "spotting or bleeding during pregnancy": [
+      "spotting or bleeding during pregnancy",
+      "pregnancy spotting",
+      "bleeding while pregnant",
+      "pregnancy blood spots",
+      "vaginal bleeding pregnancy",
+      "light pregnancy bleeding",
+      "unexpected pregnant bleeding",
+      "pregnancy blood flow"
+  ],
+  "cramps and spasms": [
+      "cramps and spasms",
+      "muscle cramps",
+      "sudden muscle spasms",
+      "cramping sensation",
+      "spasming muscles",
+      "muscle tightening",
+      "painful cramps",
+      "twitching muscles"
+  ],
+  "upper abdominal pain": [
+      "upper abdominal pain",
+      "pain in upper abdomen",
+      "upper belly pain",
+      "upper stomach hurts",
+      "aching upper abdomen",
+      "upper abdomen discomfort",
+      "sharp upper belly",
+      "throbbing upper stomach"
+  ],
+  "stomach bloating": [
+      "stomach bloating",
+      "bloated stomach",
+      "swollen belly",
+      "stomach puffiness",
+      "abdominal bloating",
+      "belly distention",
+      "puffy stomach",
+      "bloated abdomen"
+  ],
+  "changes in stool appearance": [
+      "changes in stool appearance",
+      "unusual stool look",
+      "odd stool color",
+      "abnormal stool texture",
+      "strange bowel movement",
+      "altered stool form",
+      "irregular stool",
+      "weird stool appearance"
+  ],
+  "unusual color or odor to urine": [
+      "unusual color or odor to urine",
+      "odd urine color",
+      "strange urine smell",
+      "abnormal urine hue",
+      "weird urine odor",
+      "discolored urine",
+      "foul urine smell",
+      "unusual urine appearance"
+  ],
+  "kidney mass": [
+      "kidney mass",
+      "lump in kidney",
+      "kidney swelling",
+      "mass on kidney",
+      "kidney bulge",
+      "swollen kidney area",
+      "kidney growth",
+      "bump in kidney"
+  ],
+  "swollen abdomen": [
+      "swollen abdomen",
+      "bloated abdomen",
+      "puffy belly",
+      "abdominal swelling",
+      "swollen stomach",
+      "abdomen puffiness",
+      "enlarged abdomen",
+      "distended belly"
+  ],
+  "symptoms of prostate": [
+      "symptoms of prostate",
+      "prostate discomfort",
+      "unusual prostate feeling",
+      "prostate issues",
+      "odd prostate sensation",
+      "prostate abnormalities",
+      "prostate irritation",
+      "prostate problems"
+  ],
+  "leg stiffness or tightness": [
+      "leg stiffness or tightness",
+      "stiff leg",
+      "tight leg",
+      "leg rigidity",
+      "restricted leg movement",
+      "tense leg",
+      "rigid leg",
+      "leg inflexibility"
+  ],
+  "difficulty breathing": [
+      "difficulty breathing",
+      "trouble breathing",
+      "hard to breathe",
+      "breathing difficulty",
+      "struggling to breathe",
+      "labored breathing",
+      "breathless feeling",
+      "breathing struggle"
+  ],
+  "rib pain": [
+      "rib pain",
+      "pain in ribs",
+      "rib hurts",
+      "aching rib",
+      "sore rib",
+      "rib discomfort",
+      "sharp rib pain",
+      "throbbing rib"
+  ],
+  "joint pain": [
+      "joint pain",
+      "pain in joints",
+      "joint hurts",
+      "aching joint",
+      "sore joint",
+      "joint discomfort",
+      "sharp joint pain",
+      "throbbing joint"
+  ],
+  "muscle stiffness or tightness": [
+      "muscle stiffness or tightness",
+      "stiff muscles",
+      "tight muscles",
+      "muscle rigidity",
+      "restricted muscle movement",
+      "tense muscles",
+      "rigid muscles",
+      "muscle inflexibility"
+  ],
+  "pallor": [
+      "pallor",
+      "pale skin",
+      "wan complexion",
+      "colorless skin",
+      "blanched skin",
+      "pale appearance",
+      "skin paleness",
+      "ashen skin"
+  ],
+  "hand or finger lump or mass": [
+      "hand or finger lump or mass",
+      "lump on hand",
+      "finger lump",
+      "hand swelling",
+      "mass in finger",
+      "hand bulge",
+      "finger growth",
+      "bump on hand"
+  ],
+  "chills": [
+      "chills",
+      "shivering",
+      "cold shivers",
+      "body trembling",
+      "chilly shakes",
+      "shaking cold",
+      "cold chills",
+      "trembling sensation"
+  ],
+  "groin pain": [
+      "groin pain",
+      "pain in groin",
+      "groin hurts",
+      "aching groin",
+      "sore groin",
+      "groin discomfort",
+      "sharp groin pain",
+      "throbbing groin"
+  ],
+  "fatigue": [
+      "fatigue",
+      "feeling tired",
+      "chronic tiredness",
+      "exhausted feeling",
+      "low energy",
+      "worn out",
+      "persistent fatigue",
+      "mental exhaustion"
+  ],
+  "abdominal distention": [
+      "abdominal distention",
+      "swollen belly",
+      "distended abdomen",
+      "bloated abdomen",
+      "puffy stomach",
+      "abdomen expansion",
+      "belly swelling",
+      "enlarged abdomen"
+  ],
+  "regurgitation.1": [
+      "regurgitation.1",
+      "food backflow",
+      "stomach contents up",
+      "undigested food reflux",
+      "esophageal backflow",
+      "spitting up contents",
+      "gastric backflow",
+      "regurgitating sensation"
+  ],
+  "symptoms of the kidneys": [
+      "symptoms of the kidneys",
+      "kidney discomfort",
+      "unusual kidney feeling",
+      "kidney issues",
+      "odd kidney sensation",
+      "kidney abnormalities",
+      "renal problems",
+      "kidney irritation"
+  ],
+  "melena": [
+      "melena",
+      "black stool",
+      "tarry stool",
+      "dark bloody stool",
+      "black bowel movement",
+      "sticky black stool",
+      "blood in stool",
+      "dark stool"
+  ],
+  "flushing": [
+      "flushing",
+      "face redness",
+      "skin flushing",
+      "sudden face warmth",
+      "red hot face",
+      "flushed skin",
+      "warm skin flush",
+      "facial heat"
+  ],
+  "coughing up sputum": [
+      "coughing up sputum",
+      "sputum cough",
+      "phlegm coughing",
+      "mucus from cough",
+      "coughing mucus",
+      "thick sputum",
+      "productive cough",
+      "sputum expulsion"
+  ],
+  "seizures": [
+      "seizures",
+      "convulsions",
+      "uncontrolled shaking",
+      "body spasms",
+      "seizure episodes",
+      "sudden tremors",
+      "fit episodes",
+      "jerking movements"
+  ],
+  "delusions or hallucinations": [
+      "delusions or hallucinations",
+      "false beliefs",
+      "seeing unreal things",
+      "hearing voices",
+      "imagined sights",
+      "unreal perceptions",
+      "hallucinatory experiences",
+      "delusional thoughts"
+  ],
+  "shoulder cramps or spasms": [
+      "shoulder cramps or spasms",
+      "shoulder muscle cramps",
+      "spasming shoulder",
+      "shoulder muscle spasms",
+      "cramping shoulder",
+      "shoulder twitching",
+      "sudden shoulder cramps",
+      "shoulder tightening"
+  ],
+  "joint stiffness or tightness": [
+      "joint stiffness or tightness",
+      "stiff joints",
+      "tight joints",
+      "joint rigidity",
+      "restricted joint movement",
+      "tense joints",
+      "rigid joints",
+      "joint inflexibility"
+  ],
+  "pain or soreness of breast": [
+      "pain or soreness of breast",
+      "breast pain",
+      "sore breast",
+      "aching breast",
+      "breast discomfort",
+      "tender breast",
+      "sharp breast pain",
+      "throbbing breast"
+  ],
+  "excessive urination at night": [
+      "excessive urination at night",
+      "nighttime urination",
+      "frequent night peeing",
+      "nocturia",
+      "overactive night bladder",
+      "night urine urgency",
+      "constant night urination",
+      "nighttime bladder issues"
+  ],
+  "bleeding from eye": [
+      "bleeding from eye",
+      "blood in eye",
+      "eye bleeding",
+      "red eye discharge",
+      "bloody eye",
+      "eye blood flow",
+      "hemorrhagic eye",
+      "eye blood leak"
+  ],
+  "rectal bleeding": [
+      "rectal bleeding",
+      "blood from rectum",
+      "bloody anus",
+      "rectal blood",
+      "anal bleeding",
+      "red stool blood",
+      "blood in rectum",
+      "rectal hemorrhage"
+  ],
+  "constipation": [
+      "constipation",
+      "hard stools",
+      "difficulty passing stool",
+      "infrequent bowel",
+      "blocked bowels",
+      "stuck stool",
+      "bowel obstruction",
+      "strained bowel"
+  ],
+  "temper problems": [
+      "temper problems",
+      "anger issues",
+      "irritable temper",
+      "short temper",
+      "mood outbursts",
+      "temper tantrums",
+      "aggressive mood",
+      "uncontrolled temper"
+  ],
+  "coryza": [
+      "coryza",
+      "runny nose",
+      "nasal drip",
+      "stuffy runny nose",
+      "nose discharge",
+      "watery nose",
+      "nasal congestion",
+      "cold nose symptoms"
+  ],
+  "wrist weakness": [
+      "wrist weakness",
+      "weak wrist",
+      "wrist lacks strength",
+      "feeble wrist",
+      "shaky wrist",
+      "reduced wrist power",
+      "wrist fatigue",
+      "wrist instability"
+  ],
+  "eye strain": [
+      "eye strain",
+      "tired eyes",
+      "eye fatigue",
+      "strained vision",
+      "eye discomfort",
+      "overworked eyes",
+      "eye tension",
+      "fatigued eyesight"
+  ],
+  "hemoptysis": [
+      "hemoptysis",
+      "coughing blood",
+      "blood in cough",
+      "bloody sputum",
+      "red sputum",
+      "blood coughed up",
+      "coughing red fluid",
+      "pulmonary bleeding"
+  ],
+  "lymphedema": [
+      "lymphedema",
+      "lymph swelling",
+      "fluid buildup",
+      "swollen limbs lymph",
+      "lymphatic edema",
+      "puffy lymph areas",
+      "lymph fluid retention",
+      "swollen lymph tissue"
+  ],
+  "skin on leg or foot looks infected": [
+      "skin on leg or foot looks infected",
+      "infected leg skin",
+      "red leg skin",
+      "leg skin infection",
+      "foot skin redness",
+      "infected foot skin",
+      "swollen leg skin",
+      "pus on leg"
+  ],
+  "allergic reaction": [
+      "allergic reaction",
+      "allergy symptoms",
+      "itchy allergic rash",
+      "allergic swelling",
+      "hives from allergy",
+      "allergic skin reaction",
+      "breathing allergy issues",
+      "allergy irritation"
+  ],
+  "congestion in chest": [
+      "congestion in chest",
+      "chest congestion",
+      "tight chest feeling",
+      "mucus in chest",
+      "clogged chest",
+      "heavy chest mucus",
+      "chest stuffiness",
+      "blocked chest"
+  ],
+  "muscle swelling": [
+      "muscle swelling",
+      "swollen muscles",
+      "puffy muscle",
+      "muscle puffiness",
+      "bloated muscle",
+      "muscle inflammation",
+      "swelling in muscle",
+      "enlarged muscle"
+  ],
+  "pus in urine": [
+      "pus in urine",
+      "cloudy urine",
+      "urine with pus",
+      "infected urine",
+      "white urine discharge",
+      "purulent urine",
+      "murky urine",
+      "urine infection"
+  ],
+  "abnormal size or shape of ear": [
+      "abnormal size or shape of ear",
+      "unusual ear shape",
+      "odd ear size",
+      "deformed ear",
+      "irregular ear form",
+      "abnormal ear structure",
+      "weird ear appearance",
+      "misshapen ear"
+  ],
+  "low back weakness": [
+      "low back weakness",
+      "weak lower back",
+      "lower back fatigue",
+      "feeble lower back",
+      "shaky lower back",
+      "reduced back strength",
+      "lower back instability",
+      "weak lumbar"
+  ],
+  "sleepiness": [
+      "sleepiness",
+      "feeling sleepy",
+      "drowsiness",
+      "constant yawning",
+      "tired all time",
+      "sleepy sensation",
+      "lethargic feeling",
+      "daytime drowsiness"
+  ],
+  "apnea": [
+      "apnea",
+      "stopped breathing",
+      "breathing pauses",
+      "sleep apnea",
+      "interrupted breathing",
+      "no breath moments",
+      "breath cessation",
+      "respiratory pauses"
+  ],
+  "abnormal breathing sounds": [
+      "abnormal breathing sounds",
+      "strange breath noises",
+      "unusual breathing",
+      "noisy respiration",
+      "odd breath sounds",
+      "breathing rattles",
+      "irregular breath noise",
+      "weird lung sounds"
+  ],
+  "excessive growth": [
+      "excessive growth",
+      "abnormal growth",
+      "overgrowth",
+      "unusual body growth",
+      "rapid growth rate",
+      "excess body size",
+      "overdeveloped growth",
+      "unnatural growth"
+  ],
+  "elbow cramps or spasms": [
+      "elbow cramps or spasms",
+      "elbow muscle cramps",
+      "spasming elbow",
+      "elbow muscle spasms",
+      "cramping elbow",
+      "elbow twitching",
+      "sudden elbow cramps",
+      "elbow tightening"
+  ],
+  "feeling hot and cold": [
+      "feeling hot and cold",
+      "hot cold flashes",
+      "temperature swings",
+      "chills and warmth",
+      "hot cold sensation",
+      "body temp changes",
+      "alternating temperatures",
+      "hot chilly feeling"
+  ],
+  "blood clots during menstrual periods": [
+      "blood clots during menstrual periods",
+      "menstrual blood clots",
+      "clotted period blood",
+      "heavy period clots",
+      "blood clumps menstruation",
+      "thick menstrual blood",
+      "clots in period",
+      "menstrual clotting"
+  ],
+  "absence of menstruation": [
+      "absence of menstruation",
+      "missed periods",
+      "no menstruation",
+      "amenorrhea",
+      "period absence",
+      "stopped periods",
+      "no menstrual flow",
+      "lacking periods"
+  ],
+  "pulling at ears": [
+      "pulling at ears",
+      "tugging ears",
+      "ear pulling",
+      "grabbing ears",
+      "yanking at ear",
+      "ear tugging behavior",
+      "pulling ear lobes",
+      "ear scratching pull"
+  ],
+  "gum pain": [
+      "gum pain",
+      "pain in gums",
+      "gum hurts",
+      "aching gums",
+      "sore gums",
+      "gum discomfort",
+      "sharp gum pain",
+      "throbbing gums"
+  ],
+  "redness in ear": [
+      "redness in ear",
+      "red ear",
+      "ear inflammation",
+      "irritated ear skin",
+      "red ear canal",
+      "ear redness",
+      "inflamed ear",
+      "red ear appearance"
+  ],
+  "fluid retention": [
+      "fluid retention",
+      "body fluid buildup",
+      "water retention",
+      "swelling from fluid",
+      "bloated feeling",
+      "fluid in tissues",
+      "edema sensation",
+      "retained water"
+  ],
+  "flu-like syndrome": [
+      "flu-like syndrome",
+      "flu symptoms",
+      "feverish feeling",
+      "body aches flu",
+      "chills and fever",
+      "flu fatigue",
+      "sick flu sensation",
+      "influenza symptoms"
+  ],
+  "sinus congestion": [
+      "sinus congestion",
+      "stuffy sinuses",
+      "blocked sinuses",
+      "sinus pressure",
+      "clogged sinus",
+      "sinus stuffiness",
+      "nasal sinus block",
+      "sinus fullness"
+  ],
+  "painful sinuses": [
+      "painful sinuses",
+      "sinus pain",
+      "aching sinuses",
+      "sore sinuses",
+      "sinus discomfort",
+      "sharp sinus pain",
+      "throbbing sinuses",
+      "sinus tenderness"
+  ],
+  "fears and phobias": [
+      "fears and phobias",
+      "intense fear",
+      "irrational fears",
+      "phobic reactions",
+      "extreme anxiety",
+      "fearful thoughts",
+      "persistent phobias",
+      "overwhelming fear"
+  ],
+  "recent pregnancy": [
+      "recent pregnancy",
+      "newly pregnant",
+      "early pregnancy",
+      "just pregnant",
+      "pregnancy onset",
+      "fresh pregnancy",
+      "new pregnancy state",
+      "recent conception"
+  ],
+  "uterine contractions": [
+      "uterine contractions",
+      "womb tightening",
+      "uterus spasms",
+      "contraction pains",
+      "uterine cramping",
+      "labor contractions",
+      "womb contractions",
+      "uterus tightening"
+  ],
+  "burning chest pain": [
+      "burning chest pain",
+      "chest burning",
+      "burning sensation chest",
+      "chest feels burning",
+      "heartburn sensation",
+      "chest burning pain",
+      "fiery chest pain",
+      "chest heat pain"
+  ],
+  "back cramps or spasms": [
+      "back cramps or spasms",
+      "back muscle cramps",
+      "spasming back",
+      "back muscle spasms",
+      "cramping back",
+      "back twitching",
+      "sudden back cramps",
+      "back tightening"
+  ],
+  "stiffness all over": [
+      "stiffness all over",
+      "whole body stiffness",
+      "body rigidity",
+      "tight body",
+      "general body tension",
+      "full body inflexibility",
+      "widespread stiffness",
+      "body tightening"
+  ],
+  "muscle cramps, contractures, or spasms": [
+      "muscle cramps, contractures, or spasms",
+      "muscle spasms",
+      "sudden muscle cramps",
+      "muscle tightening",
+      "cramping muscles",
+      "muscle contractures",
+      "twitching muscles",
+      "painful muscle spasms"
+  ],
+  "low back cramps or spasms": [
+      "low back cramps or spasms",
+      "lower back cramps",
+      "spasming lower back",
+      "lower back spasms",
+      "cramping lower back",
+      "lower back twitching",
+      "sudden back cramps",
+      "lower back tightening"
+  ],
+  "back mass or lump": [
+      "back mass or lump",
+      "lump on back",
+      "back swelling",
+      "mass in back",
+      "back bulge",
+      "swollen back area",
+      "back growth",
+      "bump on back"
+  ],
+  "nosebleed": [
+      "nosebleed",
+      "bleeding nose",
+      "nasal bleeding",
+      "blood from nose",
+      "nose hemorrhage",
+      "runny nose blood",
+      "nasal blood flow",
+      "bloody nose"
+  ],
+  "long menstrual periods": [
+      "long menstrual periods",
+      "prolonged periods",
+      "extended menstruation",
+      "lengthy period flow",
+      "overlong periods",
+      "persistent menstrual bleeding",
+      "drawn-out periods",
+      "long period duration"
+  ],
+  "heavy menstrual flow": [
+      "heavy menstrual flow",
+      "heavy periods",
+      "excessive menstrual bleeding",
+      "strong period flow",
+      "intense menstruation",
+      "abundant period blood",
+      "severe menstrual flow",
+      "flooding periods"
+  ],
+  "unpredictable menstruation": [
+      "unpredictable menstruation",
+      "irregular periods",
+      "erratic menstruation",
+      "unstable period cycle",
+      "random periods",
+      "inconsistent menstruation",
+      "unreliable period timing",
+      "variable periods"
+  ],
+  "painful menstruation": [
+      "painful menstruation",
+      "period pain",
+      "menstrual cramps",
+      "painful periods",
+      "aching menstruation",
+      "sore period",
+      "sharp menstrual pain",
+      "cramping periods"
+  ],
+  "infertility": [
+      "infertility",
+      "trouble conceiving",
+      "cannot get pregnant",
+      "fertility issues",
+      "conception problems",
+      "barren condition",
+      "difficulty reproducing",
+      "inability to conceive"
+  ],
+  "frequent menstruation": [
+      "frequent menstruation",
+      "often periods",
+      "regular menstruation",
+      "short cycle periods",
+      "frequent period bleeding",
+      "constant menstruation",
+      "recurring periods",
+      "rapid period cycles"
+  ],
+  "sweating": [
+      "sweating",
+      "excessive sweat",
+      "profuse sweating",
+      "sweaty skin",
+      "heavy perspiration",
+      "constant sweating",
+      "wet skin",
+      "overactive sweat"
+  ],
+  "mass on eyelid": [
+      "mass on eyelid",
+      "lump on eyelid",
+      "eyelid swelling",
+      "mass in eyelid",
+      "eyelid bulge",
+      "swollen eyelid area",
+      "eyelid growth",
+      "bump on eyelid"
+  ],
+  "swollen eye": [
+      "swollen eye",
+      "puffy eye",
+      "eye swelling",
+      "bloated eye",
+      "eye puffiness",
+      "swollen eyeball",
+      "inflamed eye",
+      "enlarged eye"
+  ],
+  "eyelid swelling": [
+      "eyelid swelling",
+      "puffy eyelid",
+      "swollen eyelid",
+      "eyelid puffiness",
+      "bloated eyelid",
+      "eyelid inflammation",
+      "swelling on eyelid",
+      "enlarged eyelid"
+  ],
+  "eyelid lesion or rash": [
+      "eyelid lesion or rash",
+      "eyelid sore",
+      "rash on eyelid",
+      "eyelid irritation",
+      "sore eyelid patch",
+      "eyelid skin lesion",
+      "red eyelid rash",
+      "eyelid abnormality"
+  ],
+  "unwanted hair": [
+      "unwanted hair",
+      "excessive hair",
+      "unusual hair growth",
+      "extra body hair",
+      "hairy patches",
+      "abnormal hair",
+      "overgrown hair",
+      "unwelcome hair"
+  ],
+  "symptoms of bladder": [
+      "symptoms of bladder",
+      "bladder discomfort",
+      "unusual bladder feeling",
+      "bladder issues",
+      "odd bladder sensation",
+      "bladder abnormalities",
+      "bladder irritation",
+      "bladder problems"
+  ],
+  "irregular appearing nails": [
+      "irregular appearing nails",
+      "unusual nail look",
+      "odd nail texture",
+      "abnormal nails",
+      "strange nail appearance",
+      "irregular nail color",
+      "weird nail pattern",
+      "unhealthy nails"
+  ],
+  "itching of skin": [
+      "itching of skin",
+      "itchy skin",
+      "skin itching",
+      "scratchy skin",
+      "irritated skin",
+      "skin tickling",
+      "itchy sensation",
+      "skin irritation"
+  ],
+  "hurts to breathe": [
+      "hurts to breathe",
+      "painful breathing",
+      "breath pain",
+      "aching breaths",
+      "sore breathing",
+      "breathing discomfort",
+      "sharp breath pain",
+      "throbbing breaths"
+  ],
+  "nailbiting": [
+      "nailbiting",
+      "biting nails",
+      "chewing nails",
+      "nail chewing habit",
+      "gnawing nails",
+      "nail biting behavior",
+      "compulsive nail biting",
+      "nail nibbling"
+  ],
+  "skin dryness, peeling, scaliness, or roughness": [
+      "skin dryness, peeling, scaliness, or roughness",
+      "dry skin",
+      "peeling skin",
+      "scaly skin",
+      "rough skin",
+      "flaky skin",
+      "cracked skin",
+      "parched skin"
+  ],
+  "skin on arm or hand looks infected": [
+      "skin on arm or hand looks infected",
+      "infected arm skin",
+      "red arm skin",
+      "arm skin infection",
+      "hand skin redness",
+      "infected hand skin",
+      "swollen arm skin",
+      "pus on hand"
+  ],
+  "skin irritation": [
+      "skin irritation",
+      "irritated skin",
+      "itchy irritation",
+      "red irritated skin",
+      "sore skin",
+      "skin discomfort",
+      "inflamed skin",
+      "skin sensitivity"
+  ],
+  "itchy scalp": [
+      "itchy scalp",
+      "scalp itching",
+      "scratchy scalp",
+      "itch on scalp",
+      "irritated scalp",
+      "scalp tickling",
+      "itchy scalp sensation",
+      "scalp irritation"
+  ],
+  "hip swelling": [
+      "hip swelling",
+      "swollen hip",
+      "puffy hip",
+      "hip puffiness",
+      "bloated hip",
+      "hip inflammation",
+      "swelling in hip",
+      "enlarged hip"
+  ],
+  "incontinence of stool": [
+      "incontinence of stool",
+      "fecal incontinence",
+      "uncontrolled stool",
+      "bowel leakage",
+      "accidental stool",
+      "stool dribbling",
+      "loss of bowel control",
+      "unintentional stool"
+  ],
+  "foot or toe cramps or spasms": [
+      "foot or toe cramps or spasms",
+      "foot muscle cramps",
+      "toe spasms",
+      "cramping foot",
+      "spasming toes",
+      "foot twitching",
+      "sudden toe cramps",
+      "foot tightening"
+  ],
+  "warts": [
+      "warts",
+      "skin warts",
+      "rough skin bumps",
+      "wart growths",
+      "bumpy skin",
+      "viral warts",
+      "hard skin spots",
+      "wart lesions"
+  ],
+  "bumps on penis": [
+      "bumps on penis",
+      "penis lumps",
+      "penile bumps",
+      "swelling on penis",
+      "penis growths",
+      "bumpy penis skin",
+      "penile lesions",
+      "penis protrusions"
+  ],
+  "too little hair": [
+      "too little hair",
+      "hair loss",
+      "thinning hair",
+      "sparse hair",
+      "bald patches",
+      "reduced hair growth",
+      "hair scarcity",
+      "low hair volume"
+  ],
+  "foot or toe lump or mass": [
+      "foot or toe lump or mass",
+      "lump on foot",
+      "toe lump",
+      "foot swelling",
+      "mass in toe",
+      "foot bulge",
+      "toe growth",
+      "bump on foot"
+  ],
+  "skin rash": [
+      "skin rash",
+      "itchy rash",
+      "red skin rash",
+      "skin eruption",
+      "rashy skin",
+      "irritated rash",
+      "skin redness",
+      "bumpy rash"
+  ],
+  "mass or swelling around the anus": [
+      "mass or swelling around the anus",
+      "anal lump",
+      "swelling near anus",
+      "mass in anus",
+      "anal bulge",
+      "swollen anal area",
+      "anal growth",
+      "bump near anus"
+  ],
+  "low back swelling": [
+      "low back swelling",
+      "swollen lower back",
+      "puffy lower back",
+      "lower back puffiness",
+      "bloated lower back",
+      "lower back inflammation",
+      "swelling in back",
+      "enlarged lower back"
+  ],
+  "ankle swelling": [
+      "ankle swelling",
+      "swollen ankle",
+      "puffy ankle",
+      "ankle puffiness",
+      "bloated ankle",
+      "ankle inflammation",
+      "swelling in ankle",
+      "enlarged ankle"
+  ],
+  "hip lump or mass": [
+      "hip lump or mass",
+      "lump on hip",
+      "hip swelling",
+      "mass in hip",
+      "hip bulge",
+      "swollen hip area",
+      "hip growth",
+      "bump on hip"
+  ],
+  "drainage in throat": [
+      "drainage in throat",
+      "throat drip",
+      "postnasal drip",
+      "mucus in throat",
+      "throat discharge",
+      "runny throat",
+      "throat mucus",
+      "nasal throat drainage"
+  ],
+  "dry or flaky scalp": [
+      "dry or flaky scalp",
+      "flaky scalp",
+      "dry scalp",
+      "scaly scalp",
+      "peeling scalp",
+      "crusty scalp",
+      "rough scalp",
+      "parched scalp"
+  ],
+  "premenstrual tension or irritability": [
+      "premenstrual tension or irritability",
+      "PMS tension",
+      "premenstrual irritability",
+      "period mood swings",
+      "menstrual tension",
+      "pre-period stress",
+      "irritable before period",
+      "PMS moodiness"
+  ],
+  "feeling hot": [
+      "feeling hot",
+      "overheated sensation",
+      "hot body feeling",
+      "warmth sensation",
+      "body feels hot",
+      "hot discomfort",
+      "burning feeling",
+      "heated sensation"
+  ],
+  "feet turned in": [
+      "feet turned in",
+      "inward feet",
+      "pigeon toes",
+      "feet pointing inward",
+      "turned-in feet",
+      "inverted foot position",
+      "inward foot alignment",
+      "curved feet"
+  ],
+  "foot or toe stiffness or tightness": [
+      "foot or toe stiffness or tightness",
+      "stiff foot",
+      "tight toes",
+      "foot rigidity",
+      "toe stiffness",
+      "restricted foot movement",
+      "tense toes",
+      "rigid foot"
+  ],
+  "pelvic pressure": [
+      "pelvic pressure",
+      "pelvic heaviness",
+      "pressure in pelvis",
+      "heavy pelvic feeling",
+      "pelvic tension",
+      "pelvis discomfort",
+      "pelvic fullness",
+      "weighted pelvis"
+  ],
+  "elbow swelling": [
+      "elbow swelling",
+      "swollen elbow",
+      "puffy elbow",
+      "elbow puffiness",
+      "bloated elbow",
+      "elbow inflammation",
+      "swelling in elbow",
+      "enlarged elbow"
+  ],
+  "elbow stiffness or tightness": [
+      "elbow stiffness or tightness",
+      "stiff elbow",
+      "tight elbow",
+      "elbow rigidity",
+      "restricted elbow movement",
+      "tense elbow",
+      "rigid elbow",
+      "elbow inflexibility"
+  ],
+  "early or late onset of menopause": [
+      "early or late onset of menopause",
+      "premature menopause",
+      "delayed menopause",
+      "early period end",
+      "late menopause start",
+      "unusual menopause timing",
+      "irregular menopause",
+      "abnormal menopause onset"
+  ],
+  "mass on ear": [
+      "mass on ear",
+      "lump on ear",
+      "ear swelling",
+      "mass in ear",
+      "ear bulge",
+      "swollen ear area",
+      "ear growth",
+      "bump on ear"
+  ],
+  "bleeding from ear": [
+      "bleeding from ear",
+      "blood from ear",
+      "ear bleeding",
+      "bloody ear discharge",
+      "red ear fluid",
+      "ear blood flow",
+      "hemorrhagic ear",
+      "ear blood leak"
+  ],
+  "hand or finger weakness": [
+      "hand or finger weakness",
+      "weak hand",
+      "finger weakness",
+      "hand lacks strength",
+      "feeble fingers",
+      "shaky hand",
+      "reduced finger power",
+      "hand instability"
+  ],
+  "low self-esteem": [
+      "low self-esteem",
+      "poor self-worth",
+      "feeling inadequate",
+      "lack of confidence",
+      "self-doubt",
+      "low self-image",
+      "inferiority feelings",
+      "negative self-view"
+  ],
+  "throat irritation": [
+      "throat irritation",
+      "itchy throat",
+      "scratchy throat",
+      "irritated throat",
+      "throat tickling",
+      "sore throat feeling",
+      "throat discomfort",
+      "raw throat sensation"
+  ],
+  "itching of the anus": [
+      "itching of the anus",
+      "itchy anus",
+      "anal itching",
+      "scratchy anus",
+      "irritated anal area",
+      "anal tickling",
+      "itchy anal sensation",
+      "anal irritation"
+  ],
+  "swollen or red tonsils": [
+      "swollen or red tonsils",
+      "puffy tonsils",
+      "red tonsils",
+      "swollen throat tonsils",
+      "inflamed tonsils",
+      "tonsil redness",
+      "enlarged tonsils",
+      "sore red tonsils"
+  ],
+  "irregular belly button": [
+      "irregular belly button",
+      "unusual navel",
+      "odd belly button",
+      "abnormal navel shape",
+      "strange belly button",
+      "irregular umbilical",
+      "weird navel look",
+      "deformed belly button"
+  ],
+  "swollen tongue": [
+      "swollen tongue",
+      "puffy tongue",
+      "tongue swelling",
+      "bloated tongue",
+      "enlarged tongue",
+      "tongue puffiness",
+      "swollen tongue tissue",
+      "inflamed tongue"
+  ],
+  "lip sore": [
+      "lip sore",
+      "sore on lip",
+      "lip lesion",
+      "painful lip",
+      "lip ulcer",
+      "irritated lip",
+      "lip soreness",
+      "raw lip spot"
+  ],
+  "vulvar sore": [
+      "vulvar sore",
+      "sore vulva",
+      "vulvar lesion",
+      "painful vulva",
+      "vulvar ulcer",
+      "irritated vulva",
+      "vulvar soreness",
+      "raw vulvar spot"
+  ],
+  "hip stiffness or tightness": [
+      "hip stiffness or tightness",
+      "stiff hip",
+      "tight hip",
+      "hip rigidity",
+      "restricted hip movement",
+      "tense hip",
+      "rigid hip",
+      "hip inflexibility"
+  ],
+  "mouth pain": [
+      "mouth pain",
+      "pain in mouth",
+      "mouth hurts",
+      "aching mouth",
+      "sore mouth",
+      "mouth discomfort",
+      "sharp mouth pain",
+      "throbbing mouth"
+  ],
+  "arm weakness": [
+      "arm weakness",
+      "weak arm",
+      "arm lacks strength",
+      "feeble arm",
+      "shaky arm",
+      "reduced arm power",
+      "arm fatigue",
+      "arm instability"
+  ],
+  "leg lump or mass": [
+      "leg lump or mass",
+      "lump on leg",
+      "leg swelling",
+      "mass in leg",
+      "leg bulge",
+      "swollen leg area",
+      "leg growth",
+      "bump on leg"
+  ],
+  "disturbance of smell or taste": [
+      "disturbance of smell or taste",
+      "loss of smell",
+      "loss of taste",
+      "impaired smell",
+      "altered taste",
+      "no smell sensation",
+      "no taste sensation",
+      "sensory disturbance"
+  ],
+  "discharge in stools": [
+      "discharge in stools",
+      "mucus in stool",
+      "stool discharge",
+      "unusual stool fluid",
+      "bowel mucus",
+      "stool secretion",
+      "odd stool discharge",
+      "fecal mucus"
+  ],
+  "penis pain": [
+      "penis pain",
+      "pain in penis",
+      "penis hurts",
+      "aching penis",
+      "sore penis",
+      "penis discomfort",
+      "sharp penis pain",
+      "throbbing penis"
+  ],
+  "loss of sex drive": [
+      "loss of sex drive",
+      "low libido",
+      "no sexual desire",
+      "reduced sex interest",
+      "lack of libido",
+      "sexual apathy",
+      "decreased sex drive",
+      "no sexual urge"
+  ],
+  "obsessions and compulsions": [
+      "obsessions and compulsions",
+      "obsessive thoughts",
+      "compulsive behaviors",
+      "unwanted thoughts",
+      "repetitive actions",
+      "intrusive thoughts",
+      "compulsive urges",
+      "obsessive compulsions"
+  ],
+  "antisocial behavior": [
+      "antisocial behavior",
+      "isolated behavior",
+      "avoiding social contact",
+      "hostile social actions",
+      "social withdrawal",
+      "uncooperative attitude",
+      "antisocial tendencies",
+      "social avoidance"
+  ],
+  "neck cramps or spasms": [
+      "neck cramps or spasms",
+      "neck muscle cramps",
+      "spasming neck",
+      "neck muscle spasms",
+      "cramping neck",
+      "neck twitching",
+      "sudden neck cramps",
+      "neck tightening"
+  ],
+  "pupils unequal": [
+      "pupils unequal",
+      "uneven pupils",
+      "asymmetrical pupils",
+      "different pupil size",
+      "irregular pupils",
+      "unequal eye pupils",
+      "pupil size mismatch",
+      "abnormal pupil symmetry"
+  ],
+  "poor circulation": [
+      "poor circulation",
+      "bad blood flow",
+      "circulation issues",
+      "cold extremities",
+      "numb limbs",
+      "tingling from circulation",
+      "weak blood flow",
+      "circulatory problems"
+  ],
+  "thirst": [
+      "thirst",
+      "feeling thirsty",
+      "dry mouth thirst",
+      "constant thirst",
+      "strong thirst urge",
+      "parched feeling",
+      "need for water",
+      "intense thirst"
+  ],
+  "sleepwalking": [
+      "sleepwalking",
+      "walking in sleep",
+      "nocturnal wandering",
+      "sleep movement",
+      "unconscious walking",
+      "nighttime walking",
+      "somnambulism",
+      "sleep walk episodes"
+  ],
+  "skin oiliness": [
+      "skin oiliness",
+      "oily skin",
+      "greasy skin",
+      "shiny skin",
+      "excess skin oil",
+      "overactive skin glands",
+      "slick skin",
+      "oily complexion"
+  ],
+  "sneezing": [
+      "sneezing",
+      "frequent sneezes",
+      "sudden sneezing",
+      "nasal sneezing",
+      "allergic sneezes",
+      "sneezing fits",
+      "uncontrolled sneezing",
+      "nasal irritation sneeze"
+  ],
+  "bladder mass": [
+      "bladder mass",
+      "lump in bladder",
+      "bladder swelling",
+      "mass in bladder",
+      "bladder bulge",
+      "swollen bladder area",
+      "bladder growth",
+      "bump in bladder"
+  ],
+  "knee cramps or spasms": [
+      "knee cramps or spasms",
+      "knee muscle cramps",
+      "spasming knee",
+      "knee muscle spasms",
+      "cramping knee",
+      "knee twitching",
+      "sudden knee cramps",
+      "knee tightening"
+  ],
+  "premature ejaculation": [
+      "premature ejaculation",
+      "early ejaculation",
+      "quick ejaculation",
+      "uncontrolled ejaculation",
+      "rapid climax",
+      "short sexual duration",
+      "fast ejaculation",
+      "premature climax"
+  ],
+  "leg weakness": [
+      "leg weakness",
+      "weak leg",
+      "leg lacks strength",
+      "feeble leg",
+      "shaky leg",
+      "reduced leg power",
+      "leg fatigue",
+      "leg instability"
+  ],
+  "posture problems": [
+      "posture problems",
+      "bad posture",
+      "slouching",
+      "poor body alignment",
+      "hunched back",
+      "incorrect posture",
+      "stooped posture",
+      "postural issues"
+  ],
+  "bleeding in mouth": [
+      "bleeding in mouth",
+      "blood from mouth",
+      "mouth bleeding",
+      "oral bleeding",
+      "bloody saliva",
+      "mouth blood",
+      "oral hemorrhage",
+      "blood in saliva"
+  ],
+  "tongue bleeding": [
+      "tongue bleeding",
+      "blood from tongue",
+      "tongue hemorrhage",
+      "bleeding tongue",
+      "red tongue blood",
+      "tongue blood flow",
+      "bloody tongue",
+      "tongue blood leak"
+  ],
+  "change in skin mole size or color": [
+      "change in skin mole size or color",
+      "mole size change",
+      "mole color change",
+      "altered mole",
+      "growing mole",
+      "darkening mole",
+      "irregular mole",
+      "abnormal mole change"
+  ],
+  "penis redness": [
+      "penis redness",
+      "red penis",
+      "penile inflammation",
+      "irritated penis skin",
+      "red penile area",
+      "penis irritation",
+      "inflamed penis",
+      "redness on penis"
+  ],
+  "penile discharge": [
+      "penile discharge",
+      "penis fluid",
+      "unusual penile discharge",
+      "penile secretion",
+      "discharge from penis",
+      "penis mucus",
+      "odd penile fluid",
+      "penile leakage"
+  ],
+  "shoulder lump or mass": [
+      "shoulder lump or mass",
+      "lump on shoulder",
+      "shoulder swelling",
+      "mass in shoulder",
+      "shoulder bulge",
+      "swollen shoulder area",
+      "shoulder growth",
+      "bump on shoulder"
+  ],
+  "polyuria": [
+      "polyuria",
+      "excessive urination",
+      "frequent peeing",
+      "overactive bladder",
+      "too much urine",
+      "constant urination",
+      "high urine output",
+      "urinating excessively"
+  ],
+  "cloudy eye": [
+      "cloudy eye",
+      "hazy eye",
+      "foggy vision",
+      "clouded eyesight",
+      "murky eye",
+      "unclear eye",
+      "blurred eye appearance",
+      "milky eye"
+  ],
+  "hysterical behavior": [
+      "hysterical behavior",
+      "extreme emotional outbursts",
+      "uncontrolled emotions",
+      "hysterical episodes",
+      "overreactive behavior",
+      "intense emotional reactions",
+      "frantic behavior",
+      "emotional hysteria"
+  ],
+  "arm lump or mass": [
+      "arm lump or mass",
+      "lump on arm",
+      "arm swelling",
+      "mass in arm",
+      "arm bulge",
+      "swollen arm area",
+      "arm growth",
+      "bump on arm"
+  ],
+  "nightmares": [
+      "nightmares",
+      "bad dreams",
+      "scary dreams",
+      "night terrors",
+      "disturbing dreams",
+      "frightful sleep",
+      "horrific dreams",
+      "terrifying nightmares"
+  ],
+  "bleeding gums": [
+      "bleeding gums",
+      "blood from gums",
+      "gum bleeding",
+      "bloody gums",
+      "red gum blood",
+      "gum hemorrhage",
+      "gums bleed easily",
+      "gum blood flow"
+  ],
+  "pain in gums": [
+      "pain in gums",
+      "gum pain",
+      "aching gums",
+      "sore gums",
+      "gum discomfort",
+      "sharp gum pain",
+      "throbbing gums",
+      "tender gums"
+  ],
+  "bedwetting": [
+      "bedwetting",
+      "nighttime urination",
+      "wet bed",
+      "involuntary bed urination",
+      "nocturnal enuresis",
+      "sleep urination",
+      "bedtime urine leak",
+      "uncontrolled bedwetting"
+  ],
+  "diaper rash": [
+      "diaper rash",
+      "rash from diaper",
+      "irritated diaper area",
+      "red diaper skin",
+      "diaper skin irritation",
+      "sore diaper area",
+      "diaper dermatitis",
+      "itchy diaper rash"
+  ],
+  "lump or mass of breast": [
+      "lump or mass of breast",
+      "breast lump",
+      "breast swelling",
+      "mass in breast",
+      "breast bulge",
+      "swollen breast area",
+      "breast growth",
+      "bump in breast"
+  ],
+  "vaginal bleeding after menopause": [
+      "vaginal bleeding after menopause",
+      "postmenopausal bleeding",
+      "bleeding after menopause",
+      "vaginal blood postmenopause",
+      "late vaginal bleeding",
+      "unexpected vaginal blood",
+      "menopause vaginal bleed",
+      "abnormal late bleeding"
+  ],
+  "infrequent menstruation": [
+      "infrequent menstruation",
+      "rare periods",
+      "irregular periods",
+      "few menstrual cycles",
+      "sparse menstruation",
+      "occasional periods",
+      "limited period frequency",
+      "uncommon periods"
+  ],
+  "mass on vulva": [
+      "mass on vulva",
+      "lump on vulva",
+      "vulvar swelling",
+      "mass in vulva",
+      "vulva bulge",
+      "swollen vulvar area",
+      "vulvar growth",
+      "bump on vulva"
+  ],
+  "jaw pain": [
+      "jaw pain",
+      "pain in jaw",
+      "jaw hurts",
+      "aching jaw",
+      "sore jaw",
+      "jaw discomfort",
+      "sharp jaw pain",
+      "throbbing jaw"
+  ],
+  "itching of scrotum": [
+      "itching of scrotum",
+      "itchy scrotum",
+      "scrotal itching",
+      "scratchy scrotum",
+      "irritated scrotum",
+      "scrotum tickling",
+      "itchy scrotal sensation",
+      "scrotum irritation"
+  ],
+  "postpartum problems of the breast": [
+      "postpartum problems of the breast",
+      "breast issues postpartum",
+      "postpartum breast pain",
+      "breast discomfort after birth",
+      "sore postpartum breast",
+      "breast problems postdelivery",
+      "postpartum breast swelling",
+      "breast irritation postbirth"
+  ],
+  "eyelid retracted": [
+      "eyelid retracted",
+      "pulled back eyelid",
+      "eyelid drawn up",
+      "retracted eyelid position",
+      "eyelid pulled upward",
+      "abnormal eyelid retraction",
+      "exposed eye lid",
+      "eyelid retraction"
+  ],
+  "hesitancy": [
+      "hesitancy",
+      "urination delay",
+      "trouble starting urine",
+      "hesitant urination",
+      "slow urine start",
+      "delayed pee",
+      "urine flow hesitation",
+      "starting urination issue"
+  ],
+  "elbow lump or mass": [
+      "elbow lump or mass",
+      "lump on elbow",
+      "elbow swelling",
+      "mass in elbow",
+      "elbow bulge",
+      "swollen elbow area",
+      "elbow growth",
+      "bump on elbow"
+  ],
+  "muscle weakness": [
+      "muscle weakness",
+      "weak muscles",
+      "muscle fatigue",
+      "lack muscle strength",
+      "feeble muscles",
+      "shaky muscles",
+      "reduced muscle power",
+      "muscle instability"
+  ],
+  "throat redness": [
+      "throat redness",
+      "red throat",
+      "inflamed throat",
+      "irritated throat skin",
+      "red throat lining",
+      "throat irritation",
+      "sore red throat",
+      "throat inflammation"
+  ],
+  "joint swelling": [
+      "joint swelling",
+      "swollen joint",
+      "puffy joint",
+      "joint puffiness",
+      "bloated joint",
+      "joint inflammation",
+      "swelling in joint",
+      "enlarged joint"
+  ],
+  "tongue pain": [
+      "tongue pain",
+      "pain in tongue",
+      "tongue hurts",
+      "aching tongue",
+      "sore tongue",
+      "tongue discomfort",
+      "sharp tongue pain",
+      "throbbing tongue"
+  ],
+  "redness in or around nose": [
+      "redness in or around nose",
+      "red nose",
+      "nose inflammation",
+      "irritated nose skin",
+      "red nasal area",
+      "nose redness",
+      "inflamed nose",
+      "redness near nose"
+  ],
+  "wrinkles on skin": [
+      "wrinkles on skin",
+      "skin wrinkles",
+      "facial lines",
+      "skin creases",
+      "aged skin",
+      "wrinkled skin",
+      "skin folds",
+      "deep skin lines"
+  ],
+  "foot or toe weakness": [
+      "foot or toe weakness",
+      "weak foot",
+      "toe weakness",
+      "foot lacks strength",
+      "feeble toes",
+      "shaky foot",
+      "reduced toe power",
+      "foot instability"
+  ],
+  "hand or finger cramps or spasms": [
+      "hand or finger cramps or spasms",
+      "hand muscle cramps",
+      "finger spasms",
+      "cramping hand",
+      "spasming fingers",
+      "hand twitching",
+      "sudden finger cramps",
+      "hand tightening"
+  ],
+  "back stiffness or tightness": [
+      "back stiffness or tightness",
+      "stiff back",
+      "tight back",
+      "back rigidity",
+      "restricted back movement",
+      "tense back",
+      "rigid back",
+      "back inflexibility"
+  ],
+  "wrist lump or mass": [
+      "wrist lump or mass",
+      "lump on wrist",
+      "wrist swelling",
+      "mass in wrist",
+      "wrist bulge",
+      "swollen wrist area",
+      "wrist growth",
+      "bump on wrist"
+  ],
+  "skin pain": [
+      "skin pain",
+      "painful skin",
+      "skin hurts",
+      "aching skin",
+      "sore skin",
+      "skin discomfort",
+      "sharp skin pain",
+      "throbbing skin"
+  ],
+  "low back stiffness or tightness": [
+      "low back stiffness or tightness",
+      "stiff lower back",
+      "tight lower back",
+      "lower back rigidity",
+      "restricted back movement",
+      "tense lower back",
+      "rigid lower back",
+      "back inflexibility"
+  ],
+  "low urine output": [
+      "low urine output",
+      "reduced urination",
+      "little urine",
+      "scanty urine",
+      "decreased urine flow",
+      "minimal urination",
+      "low pee volume",
+      "poor urine output"
+  ],
+  "skin on head or neck looks infected": [
+      "skin on head or neck looks infected",
+      "infected scalp skin",
+      "red neck skin",
+      "head skin infection",
+      "neck skin redness",
+      "infected neck skin",
+      "swollen head skin",
+      "pus on neck"
+  ],
+  "stuttering or stammering": [
+      "stuttering or stammering",
+      "speech stuttering",
+      "stammering words",
+      "speech hesitation",
+      "broken speech",
+      "repeating sounds",
+      "speech stumbling",
+      "halting speech"
+  ],
+  "problems with orgasm": [
+      "problems with orgasm",
+      "orgasm difficulty",
+      "no orgasm",
+      "trouble climaxing",
+      "delayed orgasm",
+      "orgasm issues",
+      "sexual climax problem",
+      "inability to climax"
+  ],
+  "nose deformity": [
+      "nose deformity",
+      "misshapen nose",
+      "unusual nose shape",
+      "deformed nose",
+      "irregular nose",
+      "abnormal nose form",
+      "weird nose structure",
+      "crooked nose"
+  ],
+  "lump over jaw": [
+      "lump over jaw",
+      "jaw lump",
+      "swelling on jaw",
+      "mass in jaw",
+      "jaw bulge",
+      "swollen jaw area",
+      "jaw growth",
+      "bump on jaw"
+  ],
+  "sore in nose": [
+      "sore in nose",
+      "nasal sore",
+      "painful nose",
+      "nose lesion",
+      "sore nasal lining",
+      "irritated nose",
+      "nose soreness",
+      "raw nose spot"
+  ],
+  "hip weakness": [
+      "hip weakness",
+      "weak hip",
+      "hip lacks strength",
+      "feeble hip",
+      "shaky hip",
+      "reduced hip power",
+      "hip fatigue",
+      "hip instability"
+  ],
+  "back swelling": [
+      "back swelling",
+      "swollen back",
+      "puffy back",
+      "back puffiness",
+      "bloated back",
+      "back inflammation",
+      "swelling in back",
+      "enlarged back"
+  ],
+  "ankle stiffness or tightness": [
+      "ankle stiffness or tightness",
+      "stiff ankle",
+      "tight ankle",
+      "ankle rigidity",
+      "restricted ankle movement",
+      "tense ankle",
+      "rigid ankle",
+      "ankle inflexibility"
+  ],
+  "ankle weakness": [
+      "ankle weakness",
+      "weak ankle",
+      "ankle lacks strength",
+      "feeble ankle",
+      "shaky ankle",
+      "reduced ankle power",
+      "ankle fatigue",
+      "ankle instability"
+  ],
+  "neck weakness": [
+      "neck weakness",
+      "weak neck",
+      "neck lacks strength",
+      "feeble neck",
+      "shaky neck",
+      "reduced neck power",
+      "neck fatigue",
+      "neck instability"
+  ]
+}

@@ -1,0 +1,112 @@
+{
+    "greeting": [
+        "hello",
+        "hi",
+        "hey",
+        "greetings",
+        "welcome",
+        "good day",
+        "good morning",
+        "good afternoon",
+        "good evening",
+        "howdy",
+        "what's up",
+        "nice to meet you",
+        "pleased to meet you"
+    ],
+    "thank_you": [
+        "thank you",
+        "thanks",
+        "thank you very much",
+        "thanks a lot",
+        "thanks a million",
+        "i appreciate it",
+        "i appreciate your help",
+        "i appreciate your assistance",
+        "i appreciate your support",
+        "i appreciate your time",
+        "i appreciate your effort",
+        "love you",
+        "thanks for your help",
+        "thanks for your assistance",
+        "thanks for your support"
+    ],
+    "sorry": [
+        "you wrong",
+        "that's not right",
+        "that's incorrect",
+        "that's not true",
+        "that's not accurate",
+        "that's not what I meant",
+        "that's not what I said",
+        "that's not what I intended",
+        "that's not what I was trying to say",
+        "wrong answer",
+        "that's not what I meant to say",
+        "i don't believe that",
+        "i don't think that's right",
+        "i don't think that's correct",
+        "i don't think that's true",
+        "i don't trust that information",
+        "i don't trust that source"
+    ],
+    "goodbye": [
+        "goodbye! take care!",
+        "see you later! have a great day!",
+        "farewell! wishing you all the best!",
+        "bye! don't hesitate to reach out again!",
+        "take care! until next time!",
+        "bye",
+        "see you soon",
+        "catch you later",
+        "take it easy",
+        "have a good one",
+        "see you next time"
+    ],
+    "get_chatbot_information": [
+        "what's your name",
+        "who are you",
+        "what are you",
+        "what can you do",
+        "tell me about yourself",
+        "what can you do",
+        "how can you assist me",
+        "what's your purpose",
+        "how do you work",
+        "who created you",
+        "what are your features",
+        "what can I ask you"
+    ],
+    "predict_disease": [
+        "i have",
+        "i feel",
+        "i am having",
+        "i am feeling",
+        "i am experiencing",
+        "i suffer from"
+    ],
+    "ask_disease_info": [
+        "tell me about stroke",
+        "what is gout",
+        "give me information about anxiety",
+        "explain drug reaction to me",
+        "what is this",
+        "i don't know",
+        "what does depression it mean",
+        "it's weird"
+    ],
+    "ask_disease_causes": [
+        "causes stroke",
+        "the causes of gout",
+        "why does anxiety",
+        "the risk factors for drug reaction",
+        "how does occur depression"
+    ],
+    "ask_treatment": [
+        "how to treat stroke",
+        "the treatments for gout",
+        "how can I manage anxiety",
+        "to prevent drug reaction",
+        "the treatment options for depression"
+    ]
+}

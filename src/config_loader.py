@@ -8,4 +8,7 @@ def load_paths():
         return yaml.safe_load(f)
 
 
-PATHS = load_paths()
+try:
+    PATHS = load_paths()
+except Exception as e:
+    print("Error loading PATHS:", str(e))
